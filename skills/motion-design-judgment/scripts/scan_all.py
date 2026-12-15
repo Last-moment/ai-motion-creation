@@ -15,8 +15,8 @@ WORK = os.environ.get("MOTION_WORK") or os.path.join(os.getcwd(), "motion_work")
 
 
 def run(script, *args):
-    cmd = [sys.executable, "-I", os.path.join(HERE, script), *args]
-    print(">", script, " ".join(args), flush=True)
+    cmd = [sys.executable, "-I", "-X", "utf8", os.path.join(HERE, script), *args]
+    print(">", script, flush=True)
     return subprocess.run(cmd, env=dict(os.environ, MOTION_WORK=WORK)).returncode
 
 
@@ -28,13 +28,23 @@ def main():
     os.makedirs(WORK, exist_ok=True)
     if run("scan_video.py", video, WORK, vid):
         sys.exit("scan_video.py failed")
-    if run("scan_audio.py", video, WORK, vid):
-        print("没有可用的音轨，或音频扫描失败：跳过 report.py 和 audit.py。")
+    ff = os.environ.get("FFMPEG_DIR")
+    probe = os.path.join(ff, "ffprobe") if ff else "ffprobe"
+    streams = subprocess.run(
+        [probe, "-v", "error", "-select_streams", "a:0",
+         "-show_entries", "stream=index", "-of", "csv=p=0", video],
+        stdout=subprocess.PIPE, check=True,
+    )
+    if not streams.stdout.strip():
+        print("视频无音轨，已完成画面扫描。")
         return
+    if run("scan_audio.py", video, WORK, vid):
+        sys.exit("scan_audio.py failed")
     if run("report.py", vid):
         sys.exit("report.py failed")
     if bpm:
-        run("audit.py", vid, bpm)
+        if run("audit.py", vid, bpm):
+            sys.exit("audit.py failed")
     else:
         print("没有给 bpm：先看 report.py 输出里的速度候选，用 acf.py 核对倍数关系，再运行 audit.py <编号> <bpm>。")
 

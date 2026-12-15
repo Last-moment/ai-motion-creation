@@ -19,7 +19,7 @@ WORK = os.environ.get("MOTION_WORK") or os.path.join(os.getcwd(), "motion_work")
 
 
 def font(sz):
-    for name in (r"C:\Windows\Fonts\consolab.ttf", r"C:\Windows\Fonts\arial.ttf", "/System/Library/Fonts/Menlo.ttc",
+    for name in (os.path.join(os.getenv("WINDIR", "C:" + os.sep + "Windows"), "Fonts", "consolab.ttf"), os.path.join(os.getenv("WINDIR", "C:" + os.sep + "Windows"), "Fonts", "arial.ttf"), "/System/Library/Fonts/Menlo.ttc",
                  "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf", "DejaVuSansMono-Bold.ttf"):
         try:
             return ImageFont.truetype(name, sz)

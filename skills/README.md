@@ -1,18 +1,25 @@
 # Skill 索引
 
-这里整理仓库中的 AI 助手 Skill。每份 Skill 记录适用场景、思路和操作方法。
+**简体中文** · [English](README.en.md)　 /　 [返回项目](../README.md)
 
-原创 Skill 说明采用 CC BY-NC 4.0，随附原创脚本采用 PolyForm Noncommercial 1.0.0。使用范围与署名见[许可说明](../LICENSE.md)。
+按任务选一份下载。每个单独的包内都有一个完整的同名目录。平面拼贴、图形动效和音乐分镜三份 Skill 也可以[一起下载](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Skills.zip)。
 
-| Skill | 说明 | 相关项目 |
+| Skill | 用途 | 下载 |
 | --- | --- | --- |
-| [motion-design-judgment](motion-design-judgment/SKILL.md) | 动态设计、字体、构图与动效的分析和判断方法 | [《Exoplanetary Mirage》小样](../projects/exoplanetary-mirage/README.md) |
-| [longscroll-collage-motion](longscroll-collage-motion/SKILL.md) | 长卷拼贴动效的分析、设计、AE 搭建与复刻方法 | [《rollback/Q》复刻练习](../projects/rollback-q/README.md) |
-| [ae-motion-craft](ae-motion-craft/SKILL.md) | 工程搭建、关键帧、Blender 合成和逐帧验证，附通用脚本 | — |
-| [design-chrome-cobalt-light-core](design-chrome-cobalt-light-core/SKILL.md) | Y2K/Metal Heart 风格设计 | — |
+| [motion-design-judgment](motion-design-judgment/SKILL.md) | 检查构图、字形、可读时间与声画关系，比较两版成片 | [motion-design-judgment.skill](motion-design-judgment.skill?raw=true) |
+| [longscroll-collage-motion](longscroll-collage-motion/SKILL.md) | 搭建横向长卷、视口轨迹与跨屏拼贴 | [longscroll-collage-motion.skill](longscroll-collage-motion.skill?raw=true) |
+| [ae-motion-craft](ae-motion-craft/SKILL.md) | 搭建 AE 工程，合成 Blender 图层并检查交付 | [ae-motion-craft.skill](ae-motion-craft.skill?raw=true) |
+| [design-chrome-cobalt-light-core](design-chrome-cobalt-light-core/SKILL.md) | 设计中性铬、钴蓝与白色光核的主视觉 | [chrome-light-core.zip](chrome-light-core.zip?raw=true) |
+| [design-constructed-collage](design-constructed-collage/SKILL.md) | 组织主体、负形与局部细节，重排多种画幅的封面 | [design-constructed-collage.zip](design-constructed-collage.zip?raw=true) |
+| [compose-graphic-motion](compose-graphic-motion/SKILL.md) | 设计图层入场、读数、遮罩与跨镜运动 | [compose-graphic-motion.zip](compose-graphic-motion.zip?raw=true) |
+| [direct-rhythm-pv](direct-rhythm-pv/SKILL.md) | 按音乐组织分镜、运镜、速度交接与局部特效 | [direct-rhythm-pv.zip](direct-rhythm-pv.zip?raw=true) |
 
-根目录的旧 Skill 副本保留用于兼容已有链接；后续维护以分类目录中的版本为准。旧 Skill 的参考实现见 [rollback-replica](../projects/rollback-q/rollback-replica/README.md)，使用时还需对应的素材、工具和环境；详见项目说明。
+## 使用方法
 
-后续添加 Skill 时，可使用 `skills/<skill-name>/SKILL.md` 的结构，并把该 Skill 需要的参考文档或脚本放在同一目录下。使用时可将 Skill 文件及其引用的配套资料一同提供给支持 Skill 的 AI 助手，或按所用工具的说明导入。
+1. 下载所选文件。`.skill` 也是 ZIP 格式，支持该格式的工具可直接导入。
+2. 按目录安装时，解压后将完整的同名目录放进工具的技能目录。确认 `SKILL.md` 直接位于该目录内，保留随附的指南、脚本和界面配置。
+3. 按名称调用。阅读设计说明无需安装其他软件。运行脚本时按相应指南准备依赖，在所选 Skill 目录执行命令。
 
-可下载打包版本：[motion-design-judgment.skill](motion-design-judgment.skill) · [longscroll-collage-motion.skill](longscroll-collage-motion.skill) · [ae-motion-craft.skill](ae-motion-craft.skill) · [chrome-light-core.zip](chrome-light-core.zip?raw=true)。打包版本不含测试用例；需要测试时请使用完整的 Skill 目录。
+[核对七个下载包的 SHA-256](SHA256SUMS.txt)。为兼容旧链接，`longscroll-collage-motion` 另保留一份[根目录副本](../SKILL.md)。
+
+[非商业使用许可](../LICENSE.md) · 原创 Skill 说明采用 CC BY-NC 4.0，原创脚本采用 PolyForm Noncommercial 1.0.0。

@@ -1,0 +1,8 @@
+{
+  "items": 70000,
+  "curve": "96 equal-log-frequency bands, 4096 sample Hann, 1470 hop, per-band 8–99.5 percentile range, 0.85 release, Gaussian 1.1 bins.",
+  "hashes": {
+    "sound.npy": "7cbdb013691ce267941c8afe47f8a30a9c15c3f730d354dbfd937c98b38b5b09",
+    "type.npy": "06cdf4d66f8d4c06afa3236b82a686d54a180f166d885f1304c0a0a4fd0276f7"
+  }
+}

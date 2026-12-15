@@ -7,7 +7,7 @@
 [![作品与文档许可](https://img.shields.io/badge/Art%20%26%20Docs-CC%20BY--NC%204.0-8753aa?style=flat-square)](LICENSES/CC-BY-NC-4.0.txt)
 [![代码许可](https://img.shields.io/badge/Code-PolyForm%20Noncommercial%201.0.0-b34737?style=flat-square)](LICENSES/PolyForm-Noncommercial-1.0.0.txt)
 
-这里收录使用 AI 辅助完成的创作项目工程，以及在分析、设计和制作过程中整理的 Skill。每个项目的背景、所用工具、AI 使用情况和工程使用方法，见对应的项目说明。
+这里收录使用 AI 辅助完成的创作项目工程，以及可独立使用的制作 Skill。每个项目的背景、所用工具、AI 使用情况和工程使用方法，见对应的项目说明。
 
 [B 站主页](https://space.bilibili.com/526305383?spm_id_from=333.1007.0.0)
 
@@ -22,19 +22,21 @@
 | [《Limen》阈限场景工程](projects/limen/README.md) | Blender | 阈限场景的 Blender 工程、贴图与说明 |
 | [《大地の閾を探して》](projects/looking-for-edge-of-ground/README.md) | After Effects / Blender / ComfyUI | PV 工程、三维场景与代理序列 |
 | [camellia 歌曲设计练习](projects/camellia-wallpapers/README.md)<br>[第十八轮成图 ZIP](projects/camellia-wallpapers/round-18-design-studies.zip?raw=true) | 直接代码渲染制作 | Y2K/Metal Heart 风格设计 |
+| [《IRIS VII · 留势》R13](projects/iris-vii-r13/README.md)<br>[工程 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Source.zip) · [无声成片](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-silent.mp4) | Python / OpenGL | 38.7 秒动态图形短片、可编辑源码、双比例封面与三份制作 Skill |
 
 ## Skill
 
-这些 Skill 正在开发和测试。
+[查看 Skill 索引与下载](skills/README.md) · 每份 Skill 可独立使用。
 
-| Skill | 内容 | 相关项目 |
-| --- | --- | --- |
-| [motion-design-judgment](skills/motion-design-judgment/SKILL.md) | 动态设计、排版与动效的分析及判断方法 | [《Exoplanetary Mirage》](projects/exoplanetary-mirage/README.md) |
-| [longscroll-collage-motion](skills/longscroll-collage-motion/SKILL.md) | 长卷拼贴动效的分析、设计与 After Effects 复刻方法 | [《rollback/Q》](projects/rollback-q/README.md) |
-| [ae-motion-craft](skills/ae-motion-craft/SKILL.md) | After Effects 动效制作、Blender 合成、渲染和工程交付 | — |
-| [design-chrome-cobalt-light-core](skills/design-chrome-cobalt-light-core/SKILL.md) | Y2K/Metal Heart 风格设计 | — |
-
-更多说明及后续 Skill 的整理方式见 [Skill 索引](skills/README.md)。
+| Skill | 用途 |
+| --- | --- |
+| [motion-design-judgment](skills/motion-design-judgment/SKILL.md) | 检查构图、字形、可读时间与声画关系，比较两版成片 |
+| [longscroll-collage-motion](skills/longscroll-collage-motion/SKILL.md) | 搭建横向长卷、视口轨迹与跨屏拼贴 |
+| [ae-motion-craft](skills/ae-motion-craft/SKILL.md) | 搭建 AE 工程，合成 Blender 图层并检查交付 |
+| [design-chrome-cobalt-light-core](skills/design-chrome-cobalt-light-core/SKILL.md) | 设计中性铬、钴蓝与白色光核的主视觉 |
+| [design-constructed-collage](skills/design-constructed-collage/SKILL.md) | 组织主体、负形与局部细节，重排多种画幅的封面 |
+| [compose-graphic-motion](skills/compose-graphic-motion/SKILL.md) | 设计图层入场、读数、遮罩与跨镜运动 |
+| [direct-rhythm-pv](skills/direct-rhythm-pv/SKILL.md) | 按音乐组织分镜、运镜、速度交接与局部特效 |
 
 ## 使用许可
 

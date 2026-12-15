@@ -1,0 +1,85 @@
+{
+  "generator": "ImageGen",
+  "plates": [
+    {
+      "file": "mane.png",
+      "sha256": "2ad4e2233c04dbe9d413dc4d49c19ef5e74e503bf86857c01bb8fbb5bb2c4a7d"
+    },
+    {
+      "file": "courier.png",
+      "sha256": "0890bb344e632f7f26fd7b7754e657556c9fa8c6b6ba75fc66afe176b36423cb"
+    },
+    {
+      "file": "spire.png",
+      "sha256": "2560a8f1b4b4c1fcc0311d540e9b8d4d3be8f0dab1e5325c1e3bf4005795859f"
+    },
+    {
+      "file": "hand.png",
+      "sha256": "bf3b2c0b32e3f7e8990478e50df64fe1b0840e941290c9842a938910dca70b2b"
+    },
+    {
+      "file": "eye.png",
+      "sha256": "2a7744995c473c67de2c0957017ef432bf922e12546b0ad6d278e993fcf86edd"
+    },
+    {
+      "file": "iris.png",
+      "sha256": "195d5ba2b35d37d942a1eb9a18813f22d7d56e1815079fb7b07a4c7602d47b71"
+    },
+    {
+      "file": "etching.png",
+      "sha256": "eed73a6980d40d1f0de4aeb804208051b21b70e0d61f96ae5c3c098190f9d445"
+    },
+    {
+      "file": "cirrus.png",
+      "sha256": "021d7c105d72593ddc9817aa83327f126a5c90e6dd2c0b752cc8c968714795c4"
+    },
+    {
+      "file": "specimens.png",
+      "sha256": "9c25da9c2bdbe7dfc369957d0df1c569ace25920e9de0e56afafc285d4fefddc"
+    },
+    {
+      "file": "celestial.png",
+      "sha256": "a14b28ebabcf387372a07d569b912031d53264b4b5dd07b6ae9d7e0220702dbb"
+    },
+    {
+      "file": "postal.png",
+      "sha256": "5117ab23f021f923e7a8acecb73296d8e0faefd8dc6455c986cd61b6b271f991"
+    },
+    {
+      "file": "apparatus.png",
+      "sha256": "e5d69e115c3c3fa40ad3b4ea6c2329acae9355e4562f54eacdb26b465eb6c8af"
+    },
+    {
+      "file": "solstice.png",
+      "sha256": "7acd06daa249c0e8ad0d78a3f8c1329e2941022452339b5f548906e8f8a5c710"
+    },
+    {
+      "file": "kingsun.png",
+      "sha256": "fa7675b5c20da822548b747474fbc5eb2ca6c1f2d6bb14cd43f7660b81692944"
+    },
+    {
+      "file": "warden.png",
+      "sha256": "c0454abd467cdd6acb234c9d85ff724bd0c324d641f98d80f2025fd4181afe0f"
+    },
+    {
+      "file": "leoletter.png",
+      "sha256": "8d9c1b7eb1c50a900e26402665eadca7f1a952c22ea45db204a78649fb381e46"
+    },
+    {
+      "file": "eclipse_guard.png",
+      "sha256": "c1492e949a4ea6c4613dfb381c4419c9bf0090899dc7b65ada54e678bf07e6da"
+    },
+    {
+      "file": "eclipse_hero.png",
+      "sha256": "c0622967694b1cdeff6249ebfecc1d25c6b00c59e87ceba7bc5d1849871b5333"
+    },
+    {
+      "file": "guardian_west.png",
+      "sha256": "69066d291b1845e4786c215a9aec9f2546c077700f3d480ae02ea9db5ce2f941"
+    },
+    {
+      "file": "stock.png",
+      "sha256": "a2daeed4df2a1854aef77ae001955ea036d280eb360cb400d71498d3de57679b"
+    }
+  ]
+}

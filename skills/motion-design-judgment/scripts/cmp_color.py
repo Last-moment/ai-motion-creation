@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
-"""逐帧比较两段对齐的视频在「原片的高彩度像素」上的颜色差。
-用法: python -I cmp_color.py <参考视频> <参考起始秒> <被比视频> <帧数> [标签]"""
+"""逐帧比较两段对齐的视频在「基准版的高彩度像素」上的颜色差。
+用法: python -I cmp_color.py <基准版视频> <基准版起始秒> <调整版视频> <帧数> [标签]"""
 import sys, os, subprocess
 import numpy as np
 sys.stdout.reconfigure(encoding="utf-8")

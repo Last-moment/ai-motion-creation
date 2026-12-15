@@ -1,18 +1,10 @@
 # -*- coding: utf-8 -*-
-"""查找模型、检查下载文件并记录资源元数据（blender-3d.md 第 2 节）。
+"""Inspect asset metadata and preserve the license and credit for each export.
 
-Poly Haven 的模型按 CC0 提供。下载前检查文件名、来源、大小与许可。
-用法:
-  ph-search <词> [<词> …] [--json <存下来的清单.json>]
-        在 Poly Haven 的模型清单里按词找（名字、标签、类别）。不给 --json 就现取一次清单（api.polyhaven.com/assets?t=models）。
-  ph-list <模型 id> [<id> …] [--res 1k]
-        只列 glTF 的文件、大小、面数、作者，不下。
-  ph-get <存到哪个目录> <模型 id> [<id> …] [--res 1k]
-        下 glTF（带 .bin 和贴图）到 <目录>/polyhaven_<id>/，逐个文件核 md5，写一份 来源.txt（地址、许可、作者、面数、日期、每个文件的大小和 md5）。
-        每个模型放一个新的空文件夹。
-  sf-list <搜索结果.json> [<…>] [--max 面数上限]
-        读 Sketchfab 公开搜索接口存下来的结果，列名字、许可、面数、作者、uid。此命令只读导出的元数据。
-        结果这样存：https://api.sketchfab.com/v3/search?type=models&q=<词>&downloadable=true&count=24&sort_by=-likeCount
+ph-search <term> [--json index.json]   Filter an asset list.
+ph-list <id> ... [--res 1k]            Inspect available files.
+ph-get <out> <id> ... [--res 1k]       Fetch and verify selected models.
+sf-list <results.json> [--max n]       Inspect locally saved results only.
 """
 import datetime
 import hashlib
@@ -72,7 +64,7 @@ def ph_list(a):
         info = api("info/" + aid)
         fs = files_of(aid, res)
         tot = sum(f[2] for f in fs)
-        print("== %s「%s」 面数 %s  许可 CC0  作者 %s  共 %.1f MB（glTF %s）" % (
+        print("== %s「%s」 面数 %s  许可 CC0  署名 %s  共 %.1f MB（glTF %s）" % (
             aid, info.get("name"), info.get("polycount"), ",".join(info.get("authors", {}).keys()), tot / 1e6, res))
         for rel, url, size, md5 in fs:
             print("   %-46s %8.2f MB" % (rel, size / 1e6))
@@ -89,9 +81,9 @@ def ph_get(a):
             raise SystemExit("目标文件夹不是空的，先换一个：" + dst)
         os.makedirs(dst, exist_ok=True)
         lines = ["%s「%s」" % (aid, info.get("name")),
-                 "来源：Poly Haven  https://polyhaven.com/a/%s" % aid,
+                 "资源页  Poly Haven  https://polyhaven.com/a/%s" % aid,
                  "许可：CC0（公共领域）",
-                 "作者：%s" % ",".join(info.get("authors", {}).keys()),
+                 "署名：%s" % ",".join(info.get("authors", {}).keys()),
                  "面数：%s" % info.get("polycount"),
                  "下载：%s，glTF %s，只从 api.polyhaven.com 给的地址下" % (datetime.date.today().isoformat(), res),
                  "文件："]
@@ -110,7 +102,7 @@ def ph_get(a):
             tot += len(data)
             lines.append("  %s  %.2f MB  md5 %s" % (rel, len(data) / 1e6, md5 or "（清单里没有）"))
         lines.append("合计：%.1f MB" % (tot / 1e6))
-        with open(os.path.join(dst, "来源.txt"), "w", encoding="utf-8") as f:
+        with open(os.path.join(dst, "许可与署名.txt"), "w", encoding="utf-8") as f:
             f.write("\n".join(lines) + "\n")
         print("下好了 %s（%.1f MB）" % (dst, tot / 1e6))
 
@@ -127,7 +119,7 @@ def sf_list(a):
             if mx and fc > mx:
                 continue
             lic = (r.get("license") or {}).get("label") or "?"
-            print("  %-52s 许可 %-22s 面 %-8s 赞 %-5s 作者 %-20s %s" % (
+            print("  %-52s 许可 %-22s 面 %-8s 赞 %-5s 署名 %-20s %s" % (
                 (r.get("name") or "")[:52], lic, fc, r.get("likeCount"), ((r.get("user") or {}).get("username") or "")[:20], r.get("uid")))
 
 

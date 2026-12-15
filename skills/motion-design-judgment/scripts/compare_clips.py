@@ -1,14 +1,14 @@
 # -*- coding: utf-8 -*-
-"""逐帧比较两段已经对齐的视频（例如参考片段和它的复刻），判断「像不像」以及差在哪一类。
+"""逐帧比较两段已经对齐的视频，比较同一镜头两个版本的时间和色彩。
 
-用法: python -I compare_clips.py <参考编号> <被比编号> [参考起始帧=0] [分段数=8]
+用法: python -I compare_clips.py <基准版编号> <调整版编号> [基准版起始帧=0] [分段数=8]
 
-两段视频都要先用 scan_video.py 扫描过。被比视频的第 0 帧对应参考视频的第「参考起始帧」帧，
+两段视频都要先用 scan_video.py 扫描过。调整版视频的第 0 帧对应基准版视频的第「基准版起始帧」帧，
 比较的长度取两者重叠的部分。两段的帧率要相同。
 
 输出:
   1. 逐帧的亮度、帧间差、白/黑/高彩度面积的相关系数 —— 时间骨架和明暗结构对不对
-  2. 大事件（帧间差的突出峰值）的对齐 —— 参考里有的，被比里在 ±1 帧内找到几个；多出来几个
+  2. 大事件（帧间差的突出峰值）的对齐 —— 基准版里有的，调整版里在 ±1 帧内找到几个；多出来几个
   3. 平均亮度、高彩度面积、细节密度的对比 —— 整体偏亮偏暗、彩色多了少了、细节够不够
   4. 分段的细节密度和高彩度面积 —— 差距集中在哪一段
 
@@ -51,7 +51,7 @@ def main():
     R, T = load(ref_id), load(test_id)
     n = min(len(R["luma"]) - off, len(T["luma"]))
     if n < 12:
-        sys.exit("重叠的帧太少，检查参考起始帧")
+        sys.exit("重叠的帧太少，检查基准版起始帧")
     r = {k: R[k][off:off + n].astype(np.float64) for k in ("luma", "d_abs", "white", "black", "color", "edge")}
     t = {k: T[k][:n].astype(np.float64) for k in ("luma", "d_abs", "white", "black", "color", "edge")}
     print(f"{ref_id} 第 {off}—{off + n - 1} 帧  对  {test_id} 第 0—{n - 1} 帧（共 {n} 帧）")
@@ -63,16 +63,16 @@ def main():
     found = [f for f in pr if any(abs(f - g) <= 1 for g in pt)]
     miss = [f for f in pr if f not in found]
     extra = [g for g in pt if not any(abs(f - g) <= 1 for f in pr)]
-    print(f"2. 大事件: 参考 {len(pr)} 个，被比 {len(pt)} 个；参考的事件在 ±1 帧内找到 {len(found)}/{len(pr)}")
-    print(f"   没对上的（参考的帧号，从比较起点算）: {miss}")
-    print(f"   多出来的（被比的帧号）: {extra}")
+    print(f"2. 大事件: 基准版 {len(pr)} 个，调整版 {len(pt)} 个；基准版的事件在 ±1 帧内找到 {len(found)}/{len(pr)}")
+    print(f"   没对上的（基准版的帧号，从比较起点算）: {miss}")
+    print(f"   多出来的（调整版的帧号）: {extra}")
 
     def ratio(k):
         a, b = r[k].mean(), t[k].mean()
         return f"{a:.4f} 对 {b:.4f}（{(b / a - 1) * 100:+.0f}%）" if a > 0 else f"{a:.4f} 对 {b:.4f}"
     print(f"3. 平均亮度 {ratio('luma')} | 高彩度面积 {ratio('color')} | 细节密度 {ratio('edge')}")
 
-    print("4. 分段（帧号从比较起点算）: 细节密度 参考/被比（差） | 高彩度面积 参考/被比（差）")
+    print("4. 分段（帧号从比较起点算）: 细节密度 基准版/调整版（差） | 高彩度面积 基准版/调整版（差）")
     step = max(1, n // nseg)
     for a in range(0, n, step):
         b = min(n, a + step)

@@ -1,0 +1,17 @@
+# Preserve the bytes in both SHA-256 manifests, including existing CSV line endings.
+* -text whitespace=cr-at-eol
+*.md diff
+*.py diff
+*.csv diff
+*.txt diff
+*.js diff
+*.css diff
+*.html diff
+*.frag diff
+*.vert diff
+*.json diff
+*.yaml diff
+*.png binary
+*.jpg binary
+*.npy binary
+*.mp4 binary

@@ -1,6 +1,6 @@
 # 《rollback/Q》动态设计复刻练习
 
-这是一份非官方的动态设计复刻练习，整理了收集后的 After Effects 工程、素材，以及制作过程中总结的长卷拼贴动效 Skill。项目仅供学习交流，不作商业用途。
+本页收录非官方的 After Effects 工程、工程素材和使用说明。项目仅供学习交流，不作商业用途。
 
 原作：[rollback/Q](https://www.bilibili.com/video/BV1Wb8p62ErY/)
 
@@ -8,7 +8,7 @@
 
 - [collected_v12.zip](collected_v12.zip)：第 12 版 AE 收集工程、其使用的素材、重建数据和收集报告。
 - [从 GitHub Release 下载工程包](https://github.com/novahanser/ai-motion-creation/releases/download/rollback-q-v12/collected_v12.zip)：与上述压缩包内容相同。
-- [SKILL.md](../../skills/longscroll-collage-motion/SKILL.md)：长卷拼贴平面动效的设计语言、复刻与 AE 实现方法。
+- [长卷拼贴 Skill](../../skills/longscroll-collage-motion/SKILL.md) 提供视口、图层和交接的制作方法。
 - [rollback-replica](rollback-replica/README.md)：复刻分析与参考脚本；其中部分脚本需要调整本机路径，原始素材及额外产物未随参考实现一同提供。
 
 ## AE 工程
@@ -23,22 +23,13 @@
 
 以上是原收集报告记录的情况；不同设备打开时请自行检查素材与效果。收集报告和重建 JSON 中包含收集时的本地路径，公开分享前请检查。
 
-## Skill 是什么
+## 长卷拼贴 Skill
 
-[SKILL.md](../../skills/longscroll-collage-motion/SKILL.md) 是一份给 AI 助手使用的方法文档，名称为 `longscroll-collage-motion`。它总结了长卷拼贴类平面动效的视觉和运动语言，并记录如何分析参考片、搭建 AE 工程和检查复刻结果。主要内容包括：
+[longscroll-collage-motion](../../skills/longscroll-collage-motion/SKILL.md) 用来规划横向长卷、视口路径、逐层入场和 AE 工程交付。请按 [Skill 索引](../../skills/README.md)导入，或直接阅读制作步骤。
 
-1. **画面设计**：横向长卷、居中刻度尺、限色拼贴、镜像与剪影等版式和视觉元素。
-2. **运动节奏**：相机平移与缩放、按拍跳变、剪影占位、擦除和闪帧等做法。
-3. **复刻分析**：抽帧、测量相机、还原世界坐标、逐元素对比和迭代。
-4. **工程与交付**：AE 工程结构、脚本化搭建思路、收集素材、渲染和核对。
+> 用长卷拼贴的方式安排三个相邻画面，列出视口停靠点、切换方向、各图层的入场次序和需要核对的接缝。
 
-### 如何使用
-
-把 `SKILL.md` 交给支持 Skill 文件的 AI 助手，按所用工具的说明导入，或在任务中直接附上文件。可以从类似下面的需求开始：
-
-> 参考这份 Skill，帮我拆解一段长卷拼贴动效，列出镜头、节奏、素材与 AE 搭建步骤。
-
-Skill 是方法说明，并不是一键运行的程序。仓库中的 `rollback-replica/` 提供参考实现、脚本与测量工具；运行时仍需准备相应素材和环境，After Effects MCP 服务也需另行准备。所附压缩包提供的是已收集的 AE 工程。
+AE 工程可以单独打开。运行 `rollback-replica/` 中的工具还需准备对应环境和文件。使用 After Effects MCP 时请另行准备服务。
 
 ## 权利与 AI 使用说明
 

@@ -212,7 +212,9 @@ def main():
     out["A"] = resA
 
     # B. 拍网格
-    if bpm:
+    if bpm and not len(cut):
+        print("B 画面中没有切点，跳过切点与拍网格的关系。")
+    if bpm and len(cut):
         bb, ph, sc = refine_bpm(envn, sr, bpm)
         T = 60.0 / bb; fpb = fps * T
         tcut = pts[cut]

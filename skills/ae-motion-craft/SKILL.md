@@ -21,16 +21,16 @@ description: >-
 
 | 任务 | 文件 |
 |---|---|
-| 新建工程、放音乐标记、修改已有合成 | [工程结构和工作流](references/project-structures.md) |
-| 设置曲线、遮罩、混合、转场和调色 | [具体做法](references/techniques.md) |
-| 动态排版、已有镜头的处理、多层图形动效 | [图形动效的组织](references/styles.md) |
-| 用平移、缩放和屏幕叠层搭横向长卷 | [长卷拼贴](references/style-longscroll-collage.md) |
-| 设像素格、调色板和整数倍率 | [像素画面](references/style-pixel.md) |
-| 生成原创贴图、透明元素和逐格动画 | [生成素材](references/generated-assets.md) |
-| Blender 场景、机位、分层渲染和接入 AE | [Blender 与 AE](references/blender-3d.md) |
-| 对齐两版画面、验证工程渲染、拆层定位差异 | [逐帧比对与验证](references/replication-and-verification.md) |
-| 排查导入、色差、点阵放大和命令行渲染 | [AE 排错](references/pitfalls.md) |
-| 处理音频同步、字体、打包和交接 | [渲染与交付](references/render-and-delivery.md) |
+| 新建工程、放音乐标记、修改已有合成 | [工程结构和工作流](guides/project-structures.md) |
+| 设置曲线、遮罩、混合、转场和调色 | [具体做法](guides/techniques.md) |
+| 动态排版、已有镜头的处理、多层图形动效 | [图形动效的组织](guides/styles.md) |
+| 用平移、缩放和屏幕叠层搭横向长卷 | [长卷拼贴](guides/style-longscroll-collage.md) |
+| 设像素格、调色板和整数倍率 | [像素画面](guides/style-pixel.md) |
+| 生成原创贴图、透明元素和逐格动画 | [生成图层](guides/generated-assets.md) |
+| Blender 场景、机位、分层渲染和接入 AE | [Blender 与 AE](guides/blender-3d.md) |
+| 对齐两版画面、验证工程渲染、拆层定位差异 | [逐帧比对与验证](guides/verify-frames.md) |
+| 排查导入、色差、点阵放大和命令行渲染 | [AE 排错](guides/pitfalls.md) |
+| 处理音频同步、字体、打包和交接 | [渲染与交付](guides/render-and-delivery.md) |
 
 ## 快速检查
 
@@ -43,4 +43,4 @@ description: >-
 
 ## 随附脚本
 
-在 Blender 中运行的脚本及普通 Python 工具都在 [scripts/](scripts/)。按 [脚本说明](references/blender-3d.md#12-脚本) 选择工具，根据脚本顶部的用法传入自己的输入与输出路径。修改 Blender 工程的脚本使用 `--save` 另存。
+在 Blender 中运行的脚本及普通 Python 工具都在 [scripts/](scripts/)。按 [脚本说明](guides/blender-3d.md#12-脚本) 选择工具，根据脚本顶部的用法传入自己的输入与输出路径。修改 Blender 工程的脚本使用 `--save` 另存。

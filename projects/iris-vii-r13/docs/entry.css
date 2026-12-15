@@ -1,0 +1,62 @@
+*{box-sizing:border-box}
+:root{--paper:#fcf5e5;--ink:#1b193d;--red:#b32c44;--soft:#62596c;--rule:#c8bfb0;--teal:#036b68}
+body{margin:0 auto;background:var(--paper);color:var(--ink);font:15px/1.54 system-ui,"Microsoft YaHei",sans-serif;max-width:1152px;padding:0 clamp(16px,4vw,44px)}
+button,input{font:inherit;color:inherit;cursor:pointer}
+button{border:1px solid var(--rule);background:none;padding:6px 14px;border-radius:2px}
+button:hover,button:focus-visible,button[aria-current=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+a{color:inherit;text-underline-offset:3px}
+header,footer,header div,footer div,.scale,.buttons,.key,.timebar,nav,.eyebrow,.track{display:flex;align-items:center;justify-content:space-between}
+header,footer{padding:16px 0;border-bottom:1px solid var(--ink)}
+header p{margin:0 0 0 20px;letter-spacing:.05em;font-size:13px}
+header a{font:italic 900 28px/.9 Georgia,serif;letter-spacing:-.07em;text-decoration:none}
+header a span{vertical-align:top;font:normal 12px monospace;color:var(--red);margin-left:5px}
+header button{border:0;border-bottom:1px solid;font-size:13px;padding:2px 0}
+main{display:grid;grid-template-columns:minmax(275px,36%) minmax(0,1fr);gap:clamp(30px,5.6vw,86px);margin:26px auto 32px;align-items:start}
+#screen{width:min(100%,max(298px,calc((100svh - 225px)*.5625)));margin:0 auto}
+#player{position:relative;background:#110f1d;aspect-ratio:9/16}
+#proof{display:block;width:100%;height:100%;cursor:pointer}
+#error{position:absolute;top:40%;color:#fcf5e5;padding:12px;font-size:14px}
+.buttons{gap:7px;margin:12px 0 5px}
+.buttons button{min-width:45px;font-size:14px;line-height:1.7;padding:6px 10px}
+#play{flex:1;color:white;background:var(--ink);border-color:var(--ink);white-space:nowrap}
+#speed{min-width:70px}
+#play:hover{background:var(--red)}
+input[type=range]{width:100%;accent-color:var(--red);padding:0;margin:3px 0}
+.scale,.eyebrow,.timebar,.key,.metric,nav button,footer{font:12px/1.4 "Cascadia Code",Consolas,"Microsoft YaHei",monospace;font-variant-numeric:tabular-nums}
+.eyebrow{color:var(--red);letter-spacing:.1em;border-top:3px double var(--red);padding-top:11px}
+h1{font:600 clamp(30px,3.35vw,48px)/1.25 Georgia,"Songti SC","SimSun",serif;letter-spacing:-.02em;margin:15px 0 8px}
+p{margin:0 0 10px}
+.intro{max-width:38em;color:var(--soft)}
+.timebar{border-top:1px solid var(--ink);padding-top:10px;margin-top:17px;font-size:13px}
+#F{font-weight:700;font-size:25px;color:var(--red);margin-right:12px}
+#song{text-align:right}
+nav{margin:10px 0 20px;gap:5px}
+nav button{flex:1;padding:7px 2px;min-width:0}
+.key{margin:4px 0 8px;gap:6px}
+.new,.old{display:inline-block}
+.new:before,.old:before{content:"";width:20px;border-top:3px solid var(--teal);vertical-align:middle;margin-right:6px;display:inline-block}
+.old{margin-left:14px}
+.old:before{border-top:2px dashed #924f65}
+.track{gap:9px;border-top:1px solid var(--rule);padding:7px 0}
+.track strong{font-size:14px;display:block}
+.track .meta{width:23%;min-width:90px}
+.rate{font:13px/1.25 Consolas,monospace;color:var(--red)}
+svg{display:block;width:100%;height:80px;cursor:crosshair;touch-action:pan-y}
+svg *{vector-effect:non-scaling-stroke}
+.lines{flex:1;min-width:0}
+.metric{min-width:48px;text-align:right}
+.metric span{display:block;color:var(--teal);font-weight:700}
+.metric span+span{color:#924f65;font-weight:400}
+.reading{border-top:1px solid var(--ink);padding:12px 0 2px}
+h2{margin:0 0 5px;font-size:16px}
+.reading p{font-size:14px;min-height:3em}
+.fine{font-size:12px;color:var(--soft);line-height:1.65}
+footer{border-top:1px solid var(--ink);border-bottom:none;gap:10px;flex-wrap:wrap;padding:16px 0 30px}
+footer div{gap:18px}
+.sr{position:absolute;left:-9999px}
+@media(max-width:775px){body{max-width:650px}header p{font-size:11px;margin-left:11px}
+main{display:flex;flex-direction:column;gap:22px;margin:16px auto}
+#screen{width:min(100%,max(270px,calc((100svh - 285px)*.5625)))}
+#page{width:100%}.track .meta{min-width:72px}.track{gap:5px}.track strong{font-size:13px}
+.rate,.metric,.key,nav button,.timebar{font-size:11px}nav{gap:3px}h1{margin-top:12px}#F{font-size:19px}
+.intro{font-size:14px}.key .old{margin-left:6px}.metric{min-width:36px}footer div{gap:12px}}

@@ -3,11 +3,11 @@
 **Language / 语言：[简体中文 →](README.md) | English**
 
 [![Production tools](https://img.shields.io/badge/Tools-After%20Effects%20%2F%20Blender%20%2F%20ComfyUI-3655b3?style=flat-square)](#projects)
-[![Motion design skills](https://img.shields.io/badge/Skills-Motion%20Design-167d6c?style=flat-square)](skills/README.md)
+[![Motion design skills](https://img.shields.io/badge/Skills-Motion%20Design-167d6c?style=flat-square)](skills/README.en.md)
 [![Art and documentation license](https://img.shields.io/badge/Art%20%26%20Docs-CC%20BY--NC%204.0-8753aa?style=flat-square)](LICENSES/CC-BY-NC-4.0.txt)
 [![Code license](https://img.shields.io/badge/Code-PolyForm%20Noncommercial%201.0.0-b34737?style=flat-square)](LICENSES/PolyForm-Noncommercial-1.0.0.txt)
 
-This repository collects AI-assisted creative projects and reusable skills developed during analysis, design and production. Each project page describes its background, tools, use of AI and how to work with the project files.
+This repository collects AI-assisted creative projects and reusable production skills. Each project page describes its background, tools, use of AI and how to work with the project files.
 
 [Bilibili profile](https://space.bilibili.com/526305383?spm_id_from=333.1007.0.0)
 
@@ -22,19 +22,21 @@ This repository collects AI-assisted creative projects and reusable skills devel
 | [*Limen* (liminal scene project)](projects/limen/README.md) | Blender | Blender project, textures and documentation |
 | [*Looking for Edge of Ground* (大地の閾を探して)](projects/looking-for-edge-of-ground/README.md) | After Effects / Blender / ComfyUI | Music video project, 3D scenes and proxy sequences |
 | [Camellia Song Design Studies](projects/camellia-wallpapers/README.md#english)<br>[Round 18 image ZIP](projects/camellia-wallpapers/round-18-design-studies.zip?raw=true) | Rendered directly with code | Y2K/Metal Heart style design |
+| [*IRIS VII · Held in Flight* R13](projects/iris-vii-r13/README.en.md)<br>[Project ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Source.zip) · [Silent film](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-silent.mp4) | Python / OpenGL | 38.7-second music visual, editable source, two cover formats and three skills |
 
 ## Skills
 
-These skills are in development and testing.
+[Skill index and downloads](skills/README.en.md) · Use each folder independently. Instructions are in Chinese.
 
-| Skill | Description | Related project |
-| --- | --- | --- |
-| [motion-design-judgment](skills/motion-design-judgment/SKILL.md) | Evaluate motion design, typography and layout | [*Exoplanetary Mirage*](projects/exoplanetary-mirage/README.md) |
-| [longscroll-collage-motion](skills/longscroll-collage-motion/SKILL.md) | Analyse, design and build long-scroll collage motion in After Effects | [*rollback/Q*](projects/rollback-q/README.md) |
-| [ae-motion-craft](skills/ae-motion-craft/SKILL.md) | Build After Effects motion graphics, composite Blender renders and deliver project files | — |
-| [design-chrome-cobalt-light-core](skills/design-chrome-cobalt-light-core/SKILL.md) | Y2K/Metal Heart style design | — |
-
-See the [Skill index](skills/README.md) for more details.
+| Skill | Purpose |
+| --- | --- |
+| [motion-design-judgment](skills/motion-design-judgment/SKILL.md) | Review layout, type, reading time and audiovisual timing across edits |
+| [longscroll-collage-motion](skills/longscroll-collage-motion/SKILL.md) | Build continuous scroll layouts with animated viewports and layered collage |
+| [ae-motion-craft](skills/ae-motion-craft/SKILL.md) | Build After Effects projects, composite Blender passes and check deliverables |
+| [design-chrome-cobalt-light-core](skills/design-chrome-cobalt-light-core/SKILL.md) | Create a chrome and cobalt key visual around a white light core |
+| [design-constructed-collage](skills/design-constructed-collage/SKILL.md) | Compose silhouettes, local detail and covers across aspect ratios |
+| [compose-graphic-motion](skills/compose-graphic-motion/SKILL.md) | Animate graphic layers, readouts, masks and transitions between shots |
+| [direct-rhythm-pv](skills/direct-rhythm-pv/SKILL.md) | Direct shots, camera motion, velocity and local effects against music |
 
 ## Usage and licensing
 
