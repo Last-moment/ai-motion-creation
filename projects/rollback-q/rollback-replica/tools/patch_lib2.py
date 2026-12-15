@@ -1,4 +1,5 @@
-p = r'C:\Users\bg931\Documents\New project\rollback-replica\scripts\lib.py'
+from pathlib import Path
+p = str(Path(__file__).resolve().parents[1] / 'scripts/lib.py')
 s = open(p, encoding='utf-8').read()
 a = s.index("    def flash(self, f, color, n=2):")
 b = s.index("    def wipe(self, f, d, angle=90.0")

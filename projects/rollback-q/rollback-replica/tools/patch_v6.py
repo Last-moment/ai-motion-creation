@@ -1,7 +1,8 @@
 """v6: GPT-regenerated assets (tube, chrome, bead chain, city silhouette, chibi), horn swing, cylinder bar,
 flip re-timed on measured centres, squeezed ghosts during the flip, thinner RGB split."""
 import io, os
-D = r'C:\Users\bg931\Documents\New project\rollback-replica\scripts'
+from pathlib import Path
+D = str(Path(__file__).resolve().parents[1] / 'scripts')
 
 
 def patch(name, pairs=(), cuts=()):

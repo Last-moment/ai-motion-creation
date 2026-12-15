@@ -8,8 +8,8 @@ a{color:inherit;text-underline-offset:3px}
 header,footer,header div,footer div,.scale,.buttons,.key,.timebar,nav,.eyebrow,.track{display:flex;align-items:center;justify-content:space-between}
 header,footer{padding:16px 0;border-bottom:1px solid var(--ink)}
 header p{margin:0 0 0 20px;letter-spacing:.05em;font-size:13px}
-header a{font:italic 900 28px/.9 Georgia,serif;letter-spacing:-.07em;text-decoration:none}
-header a span{vertical-align:top;font:normal 12px monospace;color:var(--red);margin-left:5px}
+header a{font:italic 700 clamp(17px,3vw,25px)/1.15 Georgia,serif;letter-spacing:-.025em;text-decoration:none}
+header a span{display:inline-block;font:normal 12px/1.4 "Microsoft YaHei",sans-serif;color:var(--red);letter-spacing:.06em;white-space:nowrap;margin-left:5px}
 header button{border:0;border-bottom:1px solid;font-size:13px;padding:2px 0}
 main{display:grid;grid-template-columns:minmax(275px,36%) minmax(0,1fr);gap:clamp(30px,5.6vw,86px);margin:26px auto 32px;align-items:start}
 #screen{width:min(100%,max(298px,calc((100svh - 225px)*.5625)));margin:0 auto}
@@ -60,3 +60,6 @@ main{display:flex;flex-direction:column;gap:22px;margin:16px auto}
 #page{width:100%}.track .meta{min-width:72px}.track{gap:5px}.track strong{font-size:13px}
 .rate,.metric,.key,nav button,.timebar{font-size:11px}nav{gap:3px}h1{margin-top:12px}#F{font-size:19px}
 .intro{font-size:14px}.key .old{margin-left:6px}.metric{min-width:36px}footer div{gap:12px}}
+
+header{gap:16px}header button{flex:none}
+@media(max-width:445px){header a span{display:block;margin:3px 0 0;letter-spacing:.14em}}

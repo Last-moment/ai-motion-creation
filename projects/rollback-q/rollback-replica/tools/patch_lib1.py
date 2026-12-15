@@ -1,4 +1,5 @@
-p = r'C:\Users\bg931\Documents\New project\rollback-replica\scripts\lib.py'
+from pathlib import Path
+p = str(Path(__file__).resolve().parents[1] / 'scripts/lib.py')
 s = open(p, encoding='utf-8').read()
 
 canvas = '''
@@ -199,7 +200,7 @@ s = s[:b0] + new_add + s[b1:]
 s = s.replace("W, H = 1920, 1080\n", "W, H = 1920, 1080\nLIBV = 'v1'\n", 1)
 open(p, 'w', encoding='utf-8').write(s)
 
-pb = r'C:\Users\bg931\Documents\New project\rollback-replica\scripts\base.py'
+pb = str(Path(__file__).resolve().parents[1] / 'scripts/base.py')
 b = open(pb, encoding='utf-8').read()
 b = b.replace("ruler_tile, x0, RULER_Y - 15, x0, x0 + tile, k=4)", "ruler_tile, x0, RULER_Y - 15, x0, x0 + tile, k=4, crop=False)")
 open(pb, 'w', encoding='utf-8').write(b)

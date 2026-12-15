@@ -2,7 +2,8 @@
 import sys, math
 import numpy as np
 from PIL import Image, ImageFilter, ImageDraw
-sys.path.insert(0, r'C:\Users\bg931\Documents\New project\rollback-replica\scripts')
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import chain3d
 BOXS = (660, 300, 1024, 544)
 XMAX = 945          # ignore everything right of this screen x (the cyan bar covers the right end on some frames)

@@ -3,7 +3,8 @@ clean (no grid) world-rectangle crops: for every frame the ORIGINAL on top and t
 Cells of several frames are laid out left to right."""
 import sys
 from PIL import Image, ImageDraw, ImageFont
-sys.path.insert(0, r'C:\Users\bg931\Documents\New project\rollback-replica\scripts')
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 from gen_util import w2s
 
 tag, out = sys.argv[1:3]

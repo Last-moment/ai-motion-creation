@@ -1,7 +1,8 @@
 """reference crops (upscaled) of the source frames for the second batch of GPT redraws"""
 import os
 from PIL import Image
-OUT = r'C:\Users\bg931\Documents\New project\rollback-replica\gen\ref'
+from pathlib import Path
+OUT = str(Path(__file__).resolve().parents[1] / 'gen/ref')
 JOBS = [
     ('bld_f46.png', 46, (470, 320, 1353, 667), 2.0),
     ('bld_f42.png', 42, (602, 320, 1484, 667), 2.0),

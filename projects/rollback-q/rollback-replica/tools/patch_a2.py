@@ -1,5 +1,6 @@
 """Ring group: replace smooth guesses with the measured stepped animation."""
-p = r'C:\Users\bg931\Documents\New project\rollback-replica\scripts\sec_a.py'
+from pathlib import Path
+p = str(Path(__file__).resolve().parents[1] / 'scripts/sec_a.py')
 s = open(p, encoding='utf-8').read()
 a = s.index("    # ---------------- ring group ----------------")
 b = s.index("    L = sc.addc('A_horn', wire_horn)")

@@ -2,7 +2,8 @@
 import os, sys
 import numpy as np
 from PIL import Image, ImageFilter
-G = r'C:\Users\bg931\Documents\New project\rollback-replica\gen'
+from pathlib import Path
+G = str(Path(__file__).resolve().parents[1] / 'gen')
 im = Image.open(os.path.join(G, 'chain-cluster.png')).convert('RGBA')
 a = np.asarray(im).astype(np.float32)
 al = a[..., 3]

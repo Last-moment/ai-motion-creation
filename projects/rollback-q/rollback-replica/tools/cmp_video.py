@@ -1,7 +1,7 @@
 """python tools/cmp_video.py RENDER.mp4 TAG OUT f1 f2 ...   -> pairs (original above replica), 4 pairs per row"""
 import sys, os, subprocess
 from PIL import Image, ImageDraw, ImageFont
-FF = r'C:\Program Files\Adobe\Adobe After Effects 2024\Support Files\Scripts\ScriptUI Panels\ffmpeg.exe'
+FF = os.environ.get("FFMPEG", "ffmpeg")
 mp4, tag, out = sys.argv[1:4]; fs = [int(x) for x in sys.argv[4:]]
 d = f'render/frames_{tag}'
 if not os.path.isdir(d) or len(os.listdir(d)) < 270 or os.path.getmtime(mp4) > os.path.getmtime(d):

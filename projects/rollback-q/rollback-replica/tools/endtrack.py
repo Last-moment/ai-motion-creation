@@ -1,6 +1,7 @@
 import json, numpy as np
 from PIL import Image
-cam={d['f']:d for d in json.load(open(r'C:\Users\bg931\Documents\New project\rollback-replica\scripts\cam.json'))}
+from pathlib import Path
+cam={d['f']:d for d in json.load(open(str(Path(__file__).resolve().parents[1] / 'scripts/cam.json')))}
 def L(f):
     return np.asarray(Image.open(f'frames_full/f_{f:04d}.jpg').convert('L').resize((960,540),Image.BILINEAR)).astype(np.float32)
 def edges(a):

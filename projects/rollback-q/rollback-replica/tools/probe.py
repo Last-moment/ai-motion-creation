@@ -2,7 +2,8 @@
 import sys
 import numpy as np
 from PIL import Image
-sys.path.insert(0, r'C:\Users\bg931\Documents\New project\rollback-replica\scripts')
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 from gen_util import w2s
 
 src = sys.argv[1]; f0, f1 = int(sys.argv[2]), int(sys.argv[3])

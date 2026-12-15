@@ -3,7 +3,8 @@ python tools/chain_track.py f0 f1"""
 import sys, math
 import numpy as np
 from PIL import Image
-sys.path.insert(0, r'C:\Users\bg931\Documents\New project\rollback-replica\scripts')
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import chain3d
 from gen_util import w2s, zoom
 

@@ -1,7 +1,8 @@
 """sec_a.py v4: label sizes, sphere turn, short mint wedge, lavender bowl + fan, curl / rays timing, crescent flashes,
 paler holo print, big holo disc leaves on 56, Farewell keeps rising, tube a little higher."""
 import io
-P = r'C:\Users\bg931\Documents\New project\rollback-replica\scripts\sec_a.py'
+from pathlib import Path
+P = str(Path(__file__).resolve().parents[1] / 'scripts/sec_a.py')
 src = io.open(P, encoding='utf-8').read()
 n_done = [0]
 

@@ -4,7 +4,8 @@ and the implied correction of cx (world px) = -shift / s"""
 import sys
 import numpy as np
 from PIL import Image
-sys.path.insert(0, r'C:\Users\bg931\Documents\New project\rollback-replica\scripts')
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 from gen_util import zoom
 
 tag = sys.argv[1]

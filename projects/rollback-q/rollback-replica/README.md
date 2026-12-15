@@ -1,8 +1,14 @@
 # Rollback 长卷动态设计 · 复刻工程
 
-原片：`D:\fable 复刻\41174437194-1-100027.mp4`（1920×1080，24 fps，272 帧，无声）。
+[工程下载与署名](../README.md) · [重建脚本](scripts/) · [工具](tools/) · [分镜记录](拆解分析.md)
 
-## 成品（当前版本 v12）
+## 仓库与本地文件
+
+这里保存脚本、相机数据和项目说明。原片、整套制作素材及本机字体不随代码提供。直接使用 AE 工程时，请下载项目页的收集包。下表按原制作目录说明各文件的用途，仓库中未收录的输出需要在本机生成。
+
+画面规格为 1920 × 1080，24 fps，272 帧，无声。
+
+## 制作目录中的文件
 | 文件 | 说明 |
 |---|---|
 | `out/rollback_replica_v12.mp4` | 复刻成片（AE 无损输出 → x264，bt709） |
@@ -12,8 +18,6 @@
 | `ae/rollback_replica.aep` | After Effects 2024 工程（`RB_MAIN` 为成片合成，`RB_WORLD` 为长卷） |
 | `ae/collected_v12/` | 收集好的独立工程：`rollback_replica_v12.aep` + `(Footage)/`（516 个素材，按段落分文件夹）+ `收集报告.txt`；由 `scripts/collect.py` 生成 |
 | `拆解分析.md` | 镜头表、相机曲线、逐元素实测运动、全局效果、字体、迭代记录、仍有差距的地方 |
-
-旧版本（v5、v8、v11）的成片和对比留在 `out/` 里没有删。
 
 ## 结构
 - `scripts/cam.py`：逐帧相机表（缩放 `s`、世界中心 `cx`），由原片实测；含 57–71、98–103 帧的配准修正。
@@ -29,7 +33,16 @@
 
 按原片参考重绘的素材：`pink-tube2`（绳子）、`chrome-shape2`（金属体）、`chain-cluster`（桌面图标组）、`buildings2`（白色小楼）、`sunset-city`（黄昏照片）、`deck-view`（开场甲板照片）、`chibi2`（小人）；v12 新增 `target-cutout`（靶子抠图）、`tongue-card2`（舌头卡片）、`escalator-bw`（扶梯）、`church-bw`（教堂）、`backdrop-lines` / `lower-lines`（C 段两张线稿）、`pole-lean`（斜电线杆）。`bead-chain2`、`bead-sprite`、`city-sil`、`target`、`lineart-machine` 已不再使用（珠链改为程序渲染）。
 
+## 在本机准备
+
+- 在 Windows 上运行 `python tools/fontscan.py`，生成 `scripts/fonts_index.json`。索引只记录文件名、字族、样式和目录类型。工具运行时解析本机字体目录，生成文件不进入版本管理。
+- 脚本从当前项目定位 `scripts`、`gen` 和 `out`。需要额外图像和中间文件的工具仍要准备对应输入。`tools/cmp_video.py` 默认调用命令行中的 FFmpeg，也可以通过 `FFMPEG` 指定可执行文件。
+- `tools/patch_*.py` 是早期版本的单次修订脚本，可能会改写代码。日常运行和字体索引生成无需执行这些脚本。
+
 ## 重新生成
+
+以下命令用于已经配齐图版和构建依赖的制作目录。
+
 ```bash
 python scripts/build.py pano
 ```

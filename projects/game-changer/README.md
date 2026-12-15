@@ -4,8 +4,7 @@
 
 ## 工程与文件
 
-- [下载 AE 工程压缩包](GAME_CHANGER_AE_layered.zip)：包含收集后的工程、素材和报告。
-- [从 GitHub Release 下载](https://github.com/novahanser/ai-motion-creation/releases/download/game-changer-ae-layered/GAME_CHANGER_AE_layered.zip)：与仓库内的压缩包内容相同。
+- [下载 AE 工程 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/game-changer-ae-layered/GAME_CHANGER_AE_layered.zip) 含收集后的工程、素材和报告。
 - 压缩包不包含单独导出的成片视频。
 - `GAME_CHANGER_AE_图层版.aep`：压缩包中的 AE 工程。
 - [制作记录](制作记录.md)：工程的搭建方法和 AE 注意事项；记录中提到的本地脚本不在压缩包内。
@@ -66,3 +65,7 @@
 工程包包含当前使用的 21.4 秒 WAV 音频；音频末尾仅有约 10 毫秒的防爆音处理。压缩包不包含单独导出的成片视频。
 
 整理记录显示，打包后的 58 项素材均已重新连接至包内，检查时未发现缺失；整理时还抽取了十二帧进行逐像素对照。换设备打开后，建议再次检查素材、表达式、字体和渲染设置。
+
+---
+
+[项目目录](../README.md) · [下载中心](../../downloads/README.md) · [Projects](../README.en.md) · [Downloads](../../downloads/README.en.md)

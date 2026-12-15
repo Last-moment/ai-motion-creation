@@ -4,7 +4,8 @@ from PIL import Image, ImageDraw
 x0, x1 = int(sys.argv[1]), int(sys.argv[2]); out = sys.argv[3]
 sc = float(sys.argv[4]) if len(sys.argv) > 4 else 1.0
 ref = Image.open('pano/pano.png').convert('RGB').crop((x0, 0, x1, 1080))
-mine = Image.open(r'C:\Users\bg931\Documents\New project\rollback-replica\out\pano_preview.jpg').convert('RGB').crop((x0, 0, x1, 1080))
+from pathlib import Path
+mine = Image.open(str(Path(__file__).resolve().parents[1] / 'out/pano_preview.jpg')).convert('RGB').crop((x0, 0, x1, 1080))
 w = int((x1 - x0) * sc); h = int(1080 * sc)
 sheet = Image.new('RGB', (w, h * 2 + 6), (255, 0, 0))
 sheet.paste(ref.resize((w, h), Image.LANCZOS), (0, 0)); sheet.paste(mine.resize((w, h), Image.LANCZOS), (0, h + 6))

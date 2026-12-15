@@ -1,0 +1,30 @@
+# Credentials and local editor state
+.env
+.env.*
+!.env.example
+*.key
+*.pfx
+*.pem
+*.p12
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+.claude/
+.codex/
+__pycache__/
+*.py[cod]
+.venv/
+*.log
+*.tmp
+
+# Machine-specific generated files
+/projects/rollback-q/rollback-replica/scripts/fonts_index.json
+/projects/rollback-q/rollback-replica/**/fonts.json
+/projects/rollback-q/rollback-replica/gen/
+/projects/rollback-q/rollback-replica/out/
+/projects/rollback-q/rollback-replica/render/
+/projects/IRIS_R13_OUT/
+/projects/IRIS_R13_PRINTS/
+/projects/iris-env/

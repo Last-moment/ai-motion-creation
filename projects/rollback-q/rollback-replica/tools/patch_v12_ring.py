@@ -1,6 +1,7 @@
 """v12: ring group on the far shots - denser horn, record clipped at world x 1119, pinwheel label, blue sector gap, leaning pole"""
 import io
-B = r'C:\Users\bg931\Documents\New project\rollback-replica\scripts' + '\\'
+from pathlib import Path
+B = (Path(__file__).resolve().parents[1] / 'scripts').as_posix() + '/'
 
 
 def patch(fn, pairs):

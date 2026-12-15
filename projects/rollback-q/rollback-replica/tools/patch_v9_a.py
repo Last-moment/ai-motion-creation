@@ -1,6 +1,7 @@
 """v9, sec_a.py: sunset photo, wires, lasso lines, vinyl orbit, grey ring geometry, houses, horn sprites, pink sector keys."""
 import io, os
-D = r'C:\Users\bg931\Documents\New project\rollback-replica\scripts'
+from pathlib import Path
+D = str(Path(__file__).resolve().parents[1] / 'scripts')
 
 
 def patch(name, pairs):

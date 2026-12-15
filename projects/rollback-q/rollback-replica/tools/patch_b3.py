@@ -1,7 +1,8 @@
 """sec_b.py v3: silver disc pop, silver cloud silhouette, blurred dark girl, pink top band, glassy bead chain,
 thinner flickering streaks, counter timing."""
 import io
-P = r'C:\Users\bg931\Documents\New project\rollback-replica\scripts\sec_b.py'
+from pathlib import Path
+P = str(Path(__file__).resolve().parents[1] / 'scripts/sec_b.py')
 src = io.open(P, encoding='utf-8').read()
 n_done = [0]
 

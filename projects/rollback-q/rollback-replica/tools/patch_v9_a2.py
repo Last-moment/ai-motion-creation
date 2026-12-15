@@ -1,6 +1,7 @@
 """v9, sec_a2.py: caption line, hill / lamp, thumbs row, the mirrored sketch of frames 70-83, metallic bar, text panel, tower timing."""
 import io, os
-D = r'C:\Users\bg931\Documents\New project\rollback-replica\scripts'
+from pathlib import Path
+D = str(Path(__file__).resolve().parents[1] / 'scripts')
 
 
 def patch(name, pairs):

@@ -1,7 +1,8 @@
 """Measure element motion curves from the source video (world-space colour masks)."""
 import numpy as np, json
 from PIL import Image
-cam = json.load(open(r'C:\Users\bg931\Documents\New project\rollback-replica\scripts\cam.json'))
+from pathlib import Path
+cam = json.load(open(str(Path(__file__).resolve().parents[1] / 'scripts/cam.json')))
 def world_patch(f, x0, y0, x1, y1, step=1.0):
     c = cam[f]; s = c['s']; cx = c['cx']
     a = np.asarray(Image.open(f'frames_full/f_{f:04d}.jpg').convert('RGB')).astype(np.int32)

@@ -1,6 +1,7 @@
 import json, numpy as np, colorsys
 from PIL import Image
-cam={d['f']:d for d in json.load(open(r'C:\Users\bg931\Documents\New project\rollback-replica\scripts\cam.json'))}
+from pathlib import Path
+cam={d['f']:d for d in json.load(open(str(Path(__file__).resolve().parents[1] / 'scripts/cam.json')))}
 def runs(mask, minlen=6):
     out=[]; x=0; n=len(mask)
     while x<n:

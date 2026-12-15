@@ -18,7 +18,7 @@
 
 这组新增成图包含四张曲目主视觉和一张《Limen》光核试做。其中 K6 和 K7 以 Camellia 的曲目为主题。
 
-[下载五张成图 ZIP](round-18-design-studies.zip?raw=true)
+[下载五张成图 ZIP](../../downloads/projects/round-18-design-studies.zip?raw=true)
 
 ## English
 
@@ -34,4 +34,8 @@ Original design work on this page is shared under [CC BY-NC 4.0](../../LICENSES/
 
 This set includes four track-inspired key visuals and one Limen light core study. K6 and K7 are based on Camellia tracks.
 
-[Download the five final images (ZIP)](round-18-design-studies.zip?raw=true)
+[Download the five final images (ZIP)](../../downloads/projects/round-18-design-studies.zip?raw=true)
+
+---
+
+[项目目录](../README.md) · [下载中心](../../downloads/README.md) · [Projects](../README.en.md) · [Downloads](../../downloads/README.en.md)

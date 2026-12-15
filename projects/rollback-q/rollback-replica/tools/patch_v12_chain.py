@@ -1,5 +1,6 @@
 """v12: the bracelet becomes a per-frame rendered rotating ring (scripts/chain3d.py)"""
-p = r'C:\Users\bg931\Documents\New project\rollback-replica\scripts\sec_b.py'
+from pathlib import Path
+p = str(Path(__file__).resolve().parents[1] / 'scripts/sec_b.py')
 s = open(p, encoding='utf-8').read()
 
 old = """    # The bracelet is glued to the SCREEN from 105 to 136 (same place and size while the camera pans and pulls back; it is

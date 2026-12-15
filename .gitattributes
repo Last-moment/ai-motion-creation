@@ -1,0 +1,9 @@
+# Preserve exact archive bytes on every platform.
+*.zip binary
+*.skill binary
+*.png binary
+*.jpg binary
+*.mp4 binary
+*.npy binary
+skills/** -text
+downloads/** -text

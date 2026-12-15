@@ -1,7 +1,8 @@
 """sec_a.py v3: quarter-annulus paper sheet, lavender -> pastel holo, sliding Farewell, measured gradient bars,
 opening extras (labels, mint shapes, wedge, stamp ...)."""
 import io, sys
-P = r'C:\Users\bg931\Documents\New project\rollback-replica\scripts\sec_a.py'
+from pathlib import Path
+P = str(Path(__file__).resolve().parents[1] / 'scripts/sec_a.py')
 src = io.open(P, encoding='utf-8').read()
 
 # ------------------------------------------------------------------ 1. asset functions

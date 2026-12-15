@@ -6,10 +6,9 @@
 
 ## 仓库内容
 
-- [collected_v12.zip](collected_v12.zip)：第 12 版 AE 收集工程、其使用的素材、重建数据和收集报告。
-- [从 GitHub Release 下载工程包](https://github.com/novahanser/ai-motion-creation/releases/download/rollback-q-v12/collected_v12.zip)：与上述压缩包内容相同。
+- [下载 collected_v12.zip](https://github.com/novahanser/ai-motion-creation/releases/download/rollback-q-v12/collected_v12.zip) 含第 12 版 AE 工程、配套素材、重建数据与收集报告。
 - [长卷拼贴 Skill](../../skills/longscroll-collage-motion/SKILL.md) 提供视口、图层和交接的制作方法。
-- [rollback-replica](rollback-replica/README.md)：复刻分析与参考脚本；其中部分脚本需要调整本机路径，原始素材及额外产物未随参考实现一同提供。
+- [rollback-replica](rollback-replica/README.md)：提供重建脚本与说明。字体索引在本机生成，原片和额外产物不在脚本目录中。
 
 ## AE 工程
 
@@ -34,3 +33,7 @@ AE 工程可以单独打开。运行 `rollback-replica/` 中的工具还需准�
 ## 权利与 AI 使用说明
 
 本次复刻使用 AI逐帧拆解、测量、After Effects 工程搭建及渲染流程由 Claude完成；部分图像素材使用imagegen生成，参考原片画面重新绘制，并非直接取自原片。
+
+---
+
+[项目目录](../README.md) · [下载中心](../../downloads/README.md) · [Projects](../README.en.md) · [Downloads](../../downloads/README.en.md)

@@ -1,7 +1,8 @@
 """sec_d.py v3: title geometry, mirrored wide Q, justified mirrored code, softer lens rings, measured chibi row,
 panel stretch during the ending, denser pattern block."""
 import io
-P = r'C:\Users\bg931\Documents\New project\rollback-replica\scripts\sec_d.py'
+from pathlib import Path
+P = str(Path(__file__).resolve().parents[1] / 'scripts/sec_d.py')
 src = io.open(P, encoding='utf-8').read()
 n_done = [0]
 

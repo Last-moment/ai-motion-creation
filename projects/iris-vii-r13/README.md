@@ -1,4 +1,4 @@
-# IRIS VII　留势
+# magical, very magical world 片段测试
 
 **简体中文** · [English](README.en.md)　 /　 [下载](https://github.com/novahanser/ai-motion-creation/releases/tag/iris-vii-r13) · [按镜头修改](docs/editing.md) · [两款封面](docs/covers.md) · [核验记录](docs/verification.md)
 
@@ -6,7 +6,7 @@
 
 一只纸鹤从掌心飞走。手留在空中，镜头先离开。最后，折角、花心和题签在相邻三帧依次达到入场速度峰值，红心一直留到金环翻面。
 
-这是为かめりあ《magical, very magical world》02:42–03:21 乐段制作的非官方动态图形短片。Python 负责分镜、排字和运动，OpenGL 着色器将插画图版、遮罩和印刷效果合成画面。片中有高速运动和短促明暗变化。
+这段非官方动画测试使用かめりあ《magical, very magical world》02:42–03:21 的乐段编排画面。Python 负责分镜、排字和运动，OpenGL 着色器将插画图版、遮罩和印刷效果合成画面。片中有高速运动和短促明暗变化。
 
 ## 下载
 
@@ -84,4 +84,4 @@ $py = "../iris-env/Scripts/python.exe"
 
 [音乐与图版说明](NOTICE.md) · [使用许可](../../LICENSE.md)。适用的原创部分沿用仓库非商业许可，音乐、字体等第三方内容的权利单独保留。
 
-[全部项目](../../README.md) · [全部 Skill](../../skills/README.md)
+[全部项目](../README.md) · [下载中心](../../downloads/README.md) · [全部 Skill](../../skills/README.md)

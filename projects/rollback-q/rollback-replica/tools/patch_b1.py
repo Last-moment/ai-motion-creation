@@ -1,5 +1,6 @@
 import os
-SC = r'C:\Users\bg931\Documents\New project\rollback-replica\scripts'
+from pathlib import Path
+SC = str(Path(__file__).resolve().parents[1] / 'scripts')
 p = os.path.join(SC, 'sec_b.py')
 s = open(p, encoding='utf-8').read()
 a = s.index("    pts = []\n    for i in range(121):")

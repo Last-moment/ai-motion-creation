@@ -1,6 +1,7 @@
 """v7: the two big sprocket strips go behind the chibi parade, parade thinned to 16 copies, city silhouette stretched taller."""
 import io, os
-D = r'C:\Users\bg931\Documents\New project\rollback-replica\scripts'
+from pathlib import Path
+D = str(Path(__file__).resolve().parents[1] / 'scripts')
 
 
 def patch(name, pairs):

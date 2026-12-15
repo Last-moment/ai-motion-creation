@@ -1,7 +1,8 @@
 """v11: opening photo (ferry deck, GPT redraw) + its flat mint silhouette, ray fans, wedge on 11, guides 74-78,
 the tall grey block of 86-95, 'None will revive' label path, chrome size on 89-92."""
 import io, os
-D = r'C:\Users\bg931\Documents\New project\rollback-replica\scripts'
+from pathlib import Path
+D = str(Path(__file__).resolve().parents[1] / 'scripts')
 
 
 def patch(name, pairs):

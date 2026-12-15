@@ -1,7 +1,8 @@
-import json, shutil, os
-SP = r'C:\Users\bg931\AppData\Local\Temp\claude\ba7d08790bd34c96\d8b35439-ddcc-45d2-b42a-ca01366e379b\scratchpad'
-SC = r'C:\Users\bg931\Documents\New project\rollback-replica\scripts'
-shutil.copy(os.path.join(SP, 'fonts.json'), os.path.join(SC, 'fonts_index.json'))
+import json, os
+from pathlib import Path
+SC = str(Path(__file__).resolve().parents[1] / 'scripts')
+if not (Path(SC) / "fonts_index.json").is_file():
+    raise SystemExit("Run tools/fontscan.py first.")
 
 p = os.path.join(SC, 'lib.py')
 s = open(p, encoding='utf-8').read()
@@ -14,7 +15,8 @@ def _font_index():
     global _FONT_INDEX
     if _FONT_INDEX is None:
         p_ = os.path.join(HERE, 'fonts_index.json')
-        _FONT_INDEX = json.load(open(p_, encoding='utf-8')) if os.path.exists(p_) else []
+        from font_locations import read_index
+        _FONT_INDEX = read_index(p_)
     return _FONT_INDEX
 
 

@@ -13,3 +13,7 @@
 3. 用 Blender 5.2 打开 `(源文件)/三维` 中的场景。
 
 工程包省略了部分大体积原始素材。包内含 25 套三维代理序列，可直接用于编辑、预览和试渲。需要恢复原画质时，按 `代理序列.csv` 替换为原始序列。可编辑文字使用 MS Gothic 和 Times New Roman。
+
+---
+
+[项目目录](../README.md) · [下载中心](../../downloads/README.md) · [Projects](../README.en.md) · [Downloads](../../downloads/README.en.md)

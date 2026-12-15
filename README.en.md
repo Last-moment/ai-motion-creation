@@ -2,31 +2,31 @@
 
 **Language / 语言：[简体中文 →](README.md) | English**
 
-[![Production tools](https://img.shields.io/badge/Tools-After%20Effects%20%2F%20Blender%20%2F%20ComfyUI-3655b3?style=flat-square)](#projects)
+[![Production tools](https://img.shields.io/badge/Tools-Python%20%2F%20AE%20%2F%20Blender%20%2F%20ComfyUI-3655b3?style=flat-square)](#projects)
 [![Motion design skills](https://img.shields.io/badge/Skills-Motion%20Design-167d6c?style=flat-square)](skills/README.en.md)
 [![Art and documentation license](https://img.shields.io/badge/Art%20%26%20Docs-CC%20BY--NC%204.0-8753aa?style=flat-square)](LICENSES/CC-BY-NC-4.0.txt)
 [![Code license](https://img.shields.io/badge/Code-PolyForm%20Noncommercial%201.0.0-b34737?style=flat-square)](LICENSES/PolyForm-Noncommercial-1.0.0.txt)
 
-This repository collects AI-assisted creative projects and reusable production skills. Each project page describes its background, tools, use of AI and how to work with the project files.
+Eight creative projects and seven standalone skills. Browse the project notes for setup and editing instructions, or go straight to the downloads.
 
-[Bilibili profile](https://space.bilibili.com/526305383?spm_id_from=333.1007.0.0)
+[Projects](projects/README.en.md) · [Skills](skills/README.en.md) · [Downloads](downloads/README.en.md) · [Bilibili profile](https://space.bilibili.com/526305383)
 
 ## Projects
 
-| Project | Format | Contents |
+| Project | Tools | Contents |
 | --- | --- | --- |
-| [*rollback/Q* motion design study](projects/rollback-q/README.md) | After Effects | Unofficial recreation project, assets and production notes |
-| [*Exoplanetary Mirage* motion design study v6](projects/exoplanetary-mirage/README.md) | After Effects | Motion design project files and assets |
-| [*Cuidu* (翠杜) prompts and workflow](projects/cuidu/README.md) | ComfyUI / prompts | H3 workflow template and shot prompts |
-| [*GAME CHANGER* layered AE project](projects/game-changer/README.md) | After Effects | Layered project files, assets and production notes |
-| [*Limen* (liminal scene project)](projects/limen/README.md) | Blender | Blender project, textures and documentation |
-| [*Looking for Edge of Ground* (大地の閾を探して)](projects/looking-for-edge-of-ground/README.md) | After Effects / Blender / ComfyUI | Music video project, 3D scenes and proxy sequences |
-| [Camellia Song Design Studies](projects/camellia-wallpapers/README.md#english)<br>[Round 18 image ZIP](projects/camellia-wallpapers/round-18-design-studies.zip?raw=true) | Rendered directly with code | Y2K/Metal Heart style design |
-| [*IRIS VII · Held in Flight* R13](projects/iris-vii-r13/README.en.md)<br>[Project ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Source.zip) · [Silent film](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-silent.mp4) | Python / OpenGL | 38.7-second music visual, editable source, two cover formats and three skills |
+| [magical, very magical world 片段测试](projects/iris-vii-r13/README.en.md)<br>[Project ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Source.zip) · [Silent film](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-silent.mp4) | Python / OpenGL | 38.7 s animation test, two covers and three skills |
+| [Looking for Edge of Ground](projects/looking-for-edge-of-ground/README.md) | After Effects / Blender / ComfyUI | PV project, 3D scenes and proxy sequences |
+| [GAME CHANGER · Layered project](projects/game-changer/README.md) | After Effects | Editable layers, project guide and production notes |
+| [Exoplanetary Mirage · v6](projects/exoplanetary-mirage/README.md) | After Effects | Sample project, images and fonts |
+| [rollback/Q · Motion design remake](projects/rollback-q/README.md) | After Effects | Unofficial remake, reconstruction scripts and notes |
+| [Limen · Liminal scenes](projects/limen/README.md) | Blender | Pool and backroom scenes, textures and project notes |
+| [Cuidu · Prompts and workflows](projects/cuidu/README.md) | ComfyUI / H3 | Workflow templates and shot prompts |
+| [Camellia Song Design Studies](projects/camellia-wallpapers/README.md#english)<br>[Round 18 image ZIP](downloads/projects/round-18-design-studies.zip?raw=true) | Code rendering | Y2K/Metal Heart designs and the Round 18 images |
 
 ## Skills
 
-[Skill index and downloads](skills/README.en.md) · Use each folder independently. Instructions are in Chinese.
+[Skill index and installation](skills/README.en.md) · [Download packages](downloads/README.en.md#skills) · Instructions are in Chinese.
 
 | Skill | Purpose |
 | --- | --- |

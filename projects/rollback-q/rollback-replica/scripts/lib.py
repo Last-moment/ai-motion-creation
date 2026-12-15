@@ -29,8 +29,10 @@ BLACK = (0, 0, 0)
 WHITE = (255, 255, 255)
 YEL = (238, 196, 60)
 
-FONTS = r'C:\Windows\Fonts'
-UFONTS = os.path.expanduser(r'~\AppData\Local\Microsoft\Windows\Fonts')
+from font_locations import FONT_DIRS, read_index
+
+FONTS = str(FONT_DIRS["system"])
+UFONTS = str(FONT_DIRS["user"])
 
 
 _FONT_INDEX = None
@@ -40,7 +42,7 @@ def _font_index():
     global _FONT_INDEX
     if _FONT_INDEX is None:
         p_ = os.path.join(HERE, 'fonts_index.json')
-        _FONT_INDEX = json.load(open(p_, encoding='utf-8')) if os.path.exists(p_) else []
+        _FONT_INDEX = read_index(p_)
     return _FONT_INDEX
 
 

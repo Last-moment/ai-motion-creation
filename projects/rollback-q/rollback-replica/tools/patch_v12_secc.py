@@ -1,6 +1,7 @@
 """v12: section C (frames 144-196): GPT card / escalator / church / line art, wire blobs, thick RGB bars, sign, toggle, labels ..."""
 import io
-P = r'C:\Users\bg931\Documents\New project\rollback-replica\scripts\sec_c.py'
+from pathlib import Path
+P = str(Path(__file__).resolve().parents[1] / 'scripts/sec_c.py')
 s = io.open(P, encoding='utf-8').read()
 
 

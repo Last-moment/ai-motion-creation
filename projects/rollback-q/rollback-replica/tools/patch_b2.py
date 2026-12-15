@@ -1,5 +1,6 @@
 import os
-SC = r'C:\Users\bg931\Documents\New project\rollback-replica\scripts'
+from pathlib import Path
+SC = str(Path(__file__).resolve().parents[1] / 'scripts')
 
 # ---- lib: static rotation in the panorama preview
 p = os.path.join(SC, 'lib.py')

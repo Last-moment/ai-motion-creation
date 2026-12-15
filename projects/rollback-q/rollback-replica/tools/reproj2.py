@@ -1,7 +1,8 @@
 """Reprojection grid using cam.json: python tools/reproj2.py OUT COLS CELLW f1 f2 ..."""
 import sys, json, numpy as np
 from PIL import Image, ImageDraw
-cam = json.load(open(r'C:\Users\bg931\Documents\New project\rollback-replica\scripts\cam.json'))
+from pathlib import Path
+cam = json.load(open(str(Path(__file__).resolve().parents[1] / 'scripts/cam.json')))
 PANO = Image.open('pano/pano.png').convert('RGB')
 out = sys.argv[1]; cols = int(sys.argv[2]); cw = int(sys.argv[3]); fs = [int(x) for x in sys.argv[4:]]
 ch = cw * 9 // 16

@@ -1,7 +1,8 @@
 """sec_c.py v3: lighter city line art + silhouette fill, measured ruler bar, machine fill wipe, church disc, splatter, ice order,
 film-run hook, dot-matrix brightness."""
 import io
-P = r'C:\Users\bg931\Documents\New project\rollback-replica\scripts\sec_c.py'
+from pathlib import Path
+P = str(Path(__file__).resolve().parents[1] / 'scripts/sec_c.py')
 src = io.open(P, encoding='utf-8').read()
 n_done = [0]
 

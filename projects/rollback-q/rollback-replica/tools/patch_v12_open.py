@@ -1,6 +1,7 @@
 """v12: opening (frames 0-15): donut with glow + grey half, retracting black arc, physics stamp, ball spin, bars above the triangle"""
 import io
-B = r'C:\Users\bg931\Documents\New project\rollback-replica\scripts' + '\\'
+from pathlib import Path
+B = (Path(__file__).resolve().parents[1] / 'scripts').as_posix() + '/'
 
 
 def patch(fn, pairs):

@@ -1,7 +1,8 @@
 """sec_b.py v4: window plate geometry + its slide (104-122), bead chain glued to the screen until 126, longer ribbons,
 steeper white flare."""
 import io
-P = r'C:\Users\bg931\Documents\New project\rollback-replica\scripts\sec_b.py'
+from pathlib import Path
+P = str(Path(__file__).resolve().parents[1] / 'scripts/sec_b.py')
 src = io.open(P, encoding='utf-8').read()
 n_done = [0]
 

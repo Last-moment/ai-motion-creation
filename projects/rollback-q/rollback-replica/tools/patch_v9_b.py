@@ -1,7 +1,8 @@
 """v9, sec_b.py: seam to section A2 (+59 px for everything that is only seen from the 86-103 shots), chrome path, big
 'Waitingfor(connect)', window slide-in, bracelet + desktop-icon cluster redrawn by GPT from the source."""
 import io, os
-D = r'C:\Users\bg931\Documents\New project\rollback-replica\scripts'
+from pathlib import Path
+D = str(Path(__file__).resolve().parents[1] / 'scripts')
 
 
 def patch(name, pairs):

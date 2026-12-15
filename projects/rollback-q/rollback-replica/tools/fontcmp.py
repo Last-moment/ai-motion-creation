@@ -1,7 +1,12 @@
 """Font comparison sheets: reference crop + candidate renders."""
 import json, os, sys
 from PIL import Image, ImageDraw, ImageFont
-FS = json.load(open('fonts.json', encoding='utf-8'))
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+from font_locations import read_index
+FS = read_index()
+if not FS:
+    raise SystemExit("Run tools/fontscan.py first.")
 PANO = Image.open('pano/pano.png').convert('RGB')
 def fr(f): return Image.open(f'frames_full/f_{f:04d}.jpg').convert('RGB')
 lab = ImageFont.truetype('arial.ttf', 14)

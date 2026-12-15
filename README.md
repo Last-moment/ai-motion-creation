@@ -2,31 +2,31 @@
 
 **语言 / Language：简体中文 | [English →](README.en.md)**
 
-[![制作工具](https://img.shields.io/badge/Tools-After%20Effects%20%2F%20Blender%20%2F%20ComfyUI-3655b3?style=flat-square)](#项目)
+[![制作工具](https://img.shields.io/badge/Tools-Python%20%2F%20AE%20%2F%20Blender%20%2F%20ComfyUI-3655b3?style=flat-square)](#项目)
 [![动效设计 Skill](https://img.shields.io/badge/Skills-Motion%20Design-167d6c?style=flat-square)](skills/README.md)
 [![作品与文档许可](https://img.shields.io/badge/Art%20%26%20Docs-CC%20BY--NC%204.0-8753aa?style=flat-square)](LICENSES/CC-BY-NC-4.0.txt)
 [![代码许可](https://img.shields.io/badge/Code-PolyForm%20Noncommercial%201.0.0-b34737?style=flat-square)](LICENSES/PolyForm-Noncommercial-1.0.0.txt)
 
-这里收录使用 AI 辅助完成的创作项目工程，以及可独立使用的制作 Skill。每个项目的背景、所用工具、AI 使用情况和工程使用方法，见对应的项目说明。
+这里收录 8 个创作项目和 7 份可独立使用的 Skill。项目页提供工程说明和运行方法，下载中心汇总工程包、成片、图像和 Skill。
 
-[B 站主页](https://space.bilibili.com/526305383?spm_id_from=333.1007.0.0)
+[项目目录](projects/README.md) · [Skill 索引](skills/README.md) · [下载中心](downloads/README.md) · [B 站主页](https://space.bilibili.com/526305383)
 
 ## 项目
 
-| 项目 | 类型 | 内容 |
+| 项目 | 工具 | 内容 |
 | --- | --- | --- |
-| [《rollback/Q》动态设计复刻练习](projects/rollback-q/README.md) | After Effects | 非官方复刻工程、素材及制作说明 |
-| [《Exoplanetary Mirage》动态设计小样 v6](projects/exoplanetary-mirage/README.md) | After Effects | 动态设计小样工程及素材 |
-| [《翠杜》提示词与工作流](projects/cuidu/README.md) | ComfyUI / 提示词 | H3 工作流模板与分镜提示词 |
-| [《GAME CHANGER》AE 图层版](projects/game-changer/README.md) | After Effects | 图层版工程、素材及制作记录 |
-| [《Limen》阈限场景工程](projects/limen/README.md) | Blender | 阈限场景的 Blender 工程、贴图与说明 |
-| [《大地の閾を探して》](projects/looking-for-edge-of-ground/README.md) | After Effects / Blender / ComfyUI | PV 工程、三维场景与代理序列 |
-| [camellia 歌曲设计练习](projects/camellia-wallpapers/README.md)<br>[第十八轮成图 ZIP](projects/camellia-wallpapers/round-18-design-studies.zip?raw=true) | 直接代码渲染制作 | Y2K/Metal Heart 风格设计 |
-| [《IRIS VII · 留势》R13](projects/iris-vii-r13/README.md)<br>[工程 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Source.zip) · [无声成片](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-silent.mp4) | Python / OpenGL | 38.7 秒动态图形短片、可编辑源码、双比例封面与三份制作 Skill |
+| [magical, very magical world 片段测试](projects/iris-vii-r13/README.md)<br>[工程 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Source.zip) · [无声成片](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-silent.mp4) | Python / OpenGL | 38.7 秒动画测试、双比例封面与三份制作 Skill |
+| [《大地の閾を探して》](projects/looking-for-edge-of-ground/README.md) | After Effects / Blender / ComfyUI | PV 工程、三维场景和代理序列 |
+| [《GAME CHANGER》图层版](projects/game-changer/README.md) | After Effects | 可编辑图层、工程说明与制作记录 |
+| [《Exoplanetary Mirage》动态设计小样 v6](projects/exoplanetary-mirage/README.md) | After Effects | 小样工程、配套图像和字体 |
+| [《rollback/Q》动态设计复刻练习](projects/rollback-q/README.md) | After Effects | 非官方复刻工程、重建脚本和说明 |
+| [《Limen》阈限场景工程](projects/limen/README.md) | Blender | 泳池馆与后室场景、贴图和工程说明 |
+| [《翠杜》提示词与工作流](projects/cuidu/README.md) | ComfyUI / H3 | 工作流模板与分镜提示词 |
+| [camellia 歌曲设计练习](projects/camellia-wallpapers/README.md)<br>[第十八轮成图 ZIP](downloads/projects/round-18-design-studies.zip?raw=true) | 直接代码渲染 | Y2K/Metal Heart 风格设计与第十八轮成图 |
 
 ## Skill
 
-[查看 Skill 索引与下载](skills/README.md) · 每份 Skill 可独立使用。
+[功能与安装说明](skills/README.md) · [下载独立包](downloads/README.md#skill)
 
 | Skill | 用途 |
 | --- | --- |

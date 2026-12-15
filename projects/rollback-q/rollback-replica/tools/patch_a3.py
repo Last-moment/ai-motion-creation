@@ -1,5 +1,6 @@
 import os
-SC = r'C:\Users\bg931\Documents\New project\rollback-replica\scripts'
+from pathlib import Path
+SC = str(Path(__file__).resolve().parents[1] / 'scripts')
 p = os.path.join(SC, 'lib.py')
 s = open(p, encoding='utf-8').read()
 old = "a[..., 3] = (a[..., 3] * L.static['opacity'] / 100.0).astype(np.uint8)"

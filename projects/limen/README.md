@@ -4,11 +4,10 @@
 
 ## 下载与说明
 
-- [下载 Blender 工程包](Limen_Blender工程.zip)
-- [从 GitHub Release 下载](https://github.com/novahanser/ai-motion-creation/releases/download/limen-blender-project/Limen_Blender_project.zip)
+- [下载 Blender 工程 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/limen-blender-project/Limen_Blender_project.zip)
 - [查看工程包原始说明](说明.txt)
 
-两个压缩包下载入口的内容相同。包内有三个 `.blend` 文件及一份说明：
+包内有三个 `.blend` 文件及一份说明。
 
 | 工程 | 内容 |
 | --- | --- |
@@ -25,3 +24,7 @@
 - 动态分镜中的合成调色、颗粒、屏幕文字和线条不包含在 Blender 工程内。
 
 原交付记录注明，部分已嵌入的文字贴图使用了 `ヒラギノ丸ゴ Pro W4` 字体，其授权状态尚未确认。
+
+---
+
+[项目目录](../README.md) · [下载中心](../../downloads/README.md) · [Projects](../README.en.md) · [Downloads](../../downloads/README.en.md)

@@ -56,7 +56,7 @@ def crash_dialog():
     c.text(5648, 219, 'Blender has stopped working', 'seguisb.ttf', 11.4, (0, 40, 130, 255))
     body = ['A problem has caused the program to stop', 'functioning correctly. If you know the steps to',
             'reproduce this issue, please submit a bug report.', '', 'The crash log can be found at:',
-            'C:\\Users\\user\\AppData\\Local\\Temp\\rollback.', 'crash.txt']
+            'Temp / Render / Scene / rollback.', 'crash.txt']
     for i, t in enumerate(body):
         if t:
             c.text(5648, 240 + i * 9.6, t, 'seguisb.ttf', 7.5, (8, 8, 8, 255))

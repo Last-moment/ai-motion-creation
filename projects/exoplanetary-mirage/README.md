@@ -13,3 +13,7 @@
 工程使用 After Effects 2024；主合成约 20.4 秒，1920 × 1080、24 fps。整理记录列出的插件包括 Sapphire 和 Deep Glow，部分字体需要在本机另行准备。打开后请根据 After Effects 的提示检查插件、字体和素材链接。
 
 本项目使用的动态设计判断方法见 [motion-design-judgment](../../skills/motion-design-judgment/SKILL.md)。
+
+---
+
+[项目目录](../README.md) · [下载中心](../../downloads/README.md) · [Projects](../README.en.md) · [Downloads](../../downloads/README.en.md)

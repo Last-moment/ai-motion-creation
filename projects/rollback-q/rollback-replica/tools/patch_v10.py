@@ -1,7 +1,8 @@
 """v10: record wedge / ruler clip, tube growth with a travelling cap, crimson bar, code disc, QR disc, photo timing,
 mirror-group order, blue target, cluster pops, ruler bar slide."""
 import io, os
-D = r'C:\Users\bg931\Documents\New project\rollback-replica\scripts'
+from pathlib import Path
+D = str(Path(__file__).resolve().parents[1] / 'scripts')
 
 
 def patch(name, pairs):

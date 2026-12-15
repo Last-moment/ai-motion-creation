@@ -4,7 +4,8 @@ SRC = orig or a render tag."""
 import sys, os
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
-sys.path.insert(0, r'C:\Users\bg931\Documents\New project\rollback-replica\scripts')
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 from gen_util import s2w, w2s, zoom
 
 src, out = sys.argv[1:3]

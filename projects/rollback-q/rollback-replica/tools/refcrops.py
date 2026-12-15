@@ -1,7 +1,8 @@
 """cut reference crops of the original for the image generator (saved into the project's gen/ref folder)"""
 import os
 from PIL import Image
-REF = 'C:/Users/bg931/Documents/New project/rollback-replica/gen/ref'
+from pathlib import Path
+REF = str(Path(__file__).resolve().parents[1] / 'gen/ref')
 os.makedirs(REF, exist_ok=True)
 
 

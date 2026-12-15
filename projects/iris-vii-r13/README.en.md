@@ -1,4 +1,4 @@
-# IRIS VII · Held in Flight
+# magical, very magical world 片段测试
 
 [简体中文](README.md) · **English**　 /　 [Downloads](https://github.com/novahanser/ai-motion-creation/releases/tag/iris-vii-r13) · [Edit a shot](docs/editing.md) · [Covers](docs/covers.md) · [Reproduction checks](docs/verification.md)
 
@@ -6,7 +6,7 @@
 
 A paper crane leaves an open palm. The hand stays raised as the camera moves on. In the last transfer the fold, the iris and a small label reach peak entrance speed on three consecutive frames. A gold ring takes the red centre out of view.
 
-IRIS VII R13 is an unofficial motion graphics piece for 02:42–03:21 of Camellia’s *magical, very magical world*. Python lays out the shots and lettering. OpenGL shaders combine the illustrated plates, masks and print effects. The video includes fast motion and brief changes in brightness.
+This unofficial animation test covers 02:42–03:21 of Camellia’s *magical, very magical world*. Python lays out the shots and lettering. OpenGL shaders combine the illustrated plates, masks and print effects. The video includes fast motion and brief changes in brightness.
 
 ## Download
 
@@ -18,9 +18,9 @@ IRIS VII R13 is an unofficial motion graphics piece for 02:42–03:21 of Camelli
 | [Three production skills · ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Skills.zip) | Separate folders for layout, animation and direction |
 | [SHA-256 checksums](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/SHA256SUMS.txt) | Check each download before extracting it |
 
-Use the named project ZIP to work offline. It includes all images needed to render the shot sequence. Supply your own music file locally if you want sound.
+Use the project ZIP linked above for offline work. It includes all images needed to render the shot sequence. Supply your own music file locally if you want sound.
 
-| Clock | R13 |
+| Timeline | Animation test |
 |---|---|
 | Edit | 30 fps · F0–1169 · song interval [02:42.000, 03:21.000) |
 | Print | 38.700 s · 1920 × 1080 · 1,161 frames · H.264 at a target of 9 Mbps |
@@ -84,4 +84,4 @@ The two PNG prints measure 3840 × 2160 and 2880 × 2160. The scale, arc, postma
 
 [Materials and music credit](NOTICE.md) · [License](../../LICENSE.md). The repository’s noncommercial terms cover authorized original work. Music, typefaces and other third-party rights remain separate.
 
-[All projects](../../README.en.md) · [All skills](../../skills/README.en.md)
+[Projects](../README.en.md) · [Downloads](../../downloads/README.en.md) · [Skills](../../skills/README.en.md)
