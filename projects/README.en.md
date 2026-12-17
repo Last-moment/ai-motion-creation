@@ -6,6 +6,7 @@ Start with the project notes. The table distinguishes files in this repository f
 
 | Project | In this repository | How to start |
 | --- | --- | --- |
+| [Cyaegha · USAO](cyaegha/README.en.md) | Three rebuilt Blender scenes, 39 shots, AE markers and recovered source | [Source ZIP](../downloads/cyaegha/Cyaegha-Source.zip?raw=true) |
 | [magical, very magical world 片段测试](iris-vii-r13/README.en.md) | Python, shaders, plates, timing, covers and an offline viewer | Open the [local comparison](iris-vii-r13/docs/entry.html#en) or render from the project folder |
 | [Looking for Edge of Ground](looking-for-edge-of-ground/README.md) | Software, folders and proxy notes | Extract the bundle and check the AE and Blender dependencies |
 | [GAME CHANGER · Layered project](game-changer/README.md) | [Production notes](game-changer/制作记录.md) and layer map | Open the collected project in AE |

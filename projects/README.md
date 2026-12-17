@@ -6,6 +6,7 @@
 
 | 项目 | 仓库内可查看 | 如何开始 |
 | --- | --- | --- |
+| [Cyaegha · USAO](cyaegha/README.md) | 3 个重建的 Blender 场景、39 段剪辑表、AE 标记与恢复的源码 | [源码包](../downloads/cyaegha/Cyaegha-Source.zip?raw=true) |
 | [magical, very magical world 片段测试](iris-vii-r13/README.md) | Python 源码、着色器、图版、时间表、封面和离线对照页 | 打开 [入场对照](iris-vii-r13/docs/entry.html) 的本地副本，或按工程说明渲染 |
 | [《大地の閾を探して》](looking-for-edge-of-ground/README.md) | 软件版本、目录和代理说明 | 解压工程后核对 AE 与 Blender 依赖 |
 | [《GAME CHANGER》图层版](game-changer/README.md) | [制作记录](game-changer/制作记录.md)和图层说明 | 用 AE 打开收集后的工程 |

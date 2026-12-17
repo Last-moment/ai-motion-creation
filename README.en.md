@@ -7,7 +7,7 @@
 [![Art and documentation license](https://img.shields.io/badge/Art%20%26%20Docs-CC%20BY--NC%204.0-8753aa?style=flat-square)](LICENSES/CC-BY-NC-4.0.txt)
 [![Code license](https://img.shields.io/badge/Code-PolyForm%20Noncommercial%201.0.0-b34737?style=flat-square)](LICENSES/PolyForm-Noncommercial-1.0.0.txt)
 
-Eight creative projects and seven standalone skills. Browse the project notes for setup and editing instructions, or go straight to the downloads.
+Nine creative projects and nine standalone skills. Browse the project notes for setup and editing instructions, or go straight to the downloads.
 
 [Projects](projects/README.en.md) · [Skills](skills/README.en.md) · [Downloads](downloads/README.en.md) · [Bilibili profile](https://space.bilibili.com/526305383)
 
@@ -15,6 +15,7 @@ Eight creative projects and seven standalone skills. Browse the project notes fo
 
 | Project | Tools | Contents |
 | --- | --- | --- |
+| [Cyaegha · USAO](projects/cyaegha/README.en.md)<br>[Source ZIP](downloads/cyaegha/Cyaegha-Source.zip?raw=true) | Blender / After Effects / Python / GLSL | Three rebuilt Blender scenes, 39 shots, AE markers and recovered source |
 | [magical, very magical world 片段测试](projects/iris-vii-r13/README.en.md)<br>[Project ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Source.zip) · [Silent film](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-silent.mp4) | Python / OpenGL | 38.7 s animation test, two covers and three skills |
 | [Looking for Edge of Ground](projects/looking-for-edge-of-ground/README.md) | After Effects / Blender / ComfyUI | PV project, 3D scenes and proxy sequences |
 | [GAME CHANGER · Layered project](projects/game-changer/README.md) | After Effects | Editable layers, project guide and production notes |
@@ -37,6 +38,8 @@ Eight creative projects and seven standalone skills. Browse the project notes fo
 | [design-constructed-collage](skills/design-constructed-collage/SKILL.md) | Compose silhouettes, local detail and covers across aspect ratios |
 | [compose-graphic-motion](skills/compose-graphic-motion/SKILL.md) | Animate graphic layers, readouts, masks and transitions between shots |
 | [direct-rhythm-pv](skills/direct-rhythm-pv/SKILL.md) | Direct shots, camera motion, velocity and local effects against music |
+| [cyaegha-pv](skills/cyaegha-pv/SKILL.md) | Study 12 timed transitions, audiovisual peaks, continuous camera moves and split screens |
+| [pv-reveal-and-layering](skills/pv-reveal-and-layering/SKILL.md) | Plan reveals from story and sound, organize passes, cuts and loops |
 
 ## Usage and licensing
 

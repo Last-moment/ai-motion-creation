@@ -8,6 +8,7 @@ Use the named project download for a complete bundle. Keep its folder structure 
 
 | Project | Files |
 | --- | --- |
+| [Cyaegha · USAO](../projects/cyaegha/README.en.md) | [Source ZIP](cyaegha/Cyaegha-Source.zip?raw=true) · [Rebuilt scenes](../projects/cyaegha/README.en.md) |
 | [magical, very magical world 片段测试](../projects/iris-vii-r13/README.en.md) | [Project ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Source.zip) · [Silent MP4](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-silent.mp4) · [Covers](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Covers.zip) · [Three skills](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Skills.zip) · [SHA-256](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/SHA256SUMS.txt) |
 | [Looking for Edge of Ground](../projects/looking-for-edge-of-ground/README.md) | [ZIP · 1.84 GB](https://github.com/novahanser/ai-motion-creation/releases/download/looking-for-edge-of-ground-20261127/Looking_for_Edge_of_Ground_20261127.zip) |
 | [GAME CHANGER · Layered project](../projects/game-changer/README.md) | [ZIP · 21.4 MB](https://github.com/novahanser/ai-motion-creation/releases/download/game-changer-ae-layered/GAME_CHANGER_AE_layered.zip) |
@@ -30,3 +31,5 @@ Use the named project download for a complete bundle. Keep its folder structure 
 | [design-constructed-collage](../skills/design-constructed-collage/SKILL.md) | [design-constructed-collage.zip](skills/design-constructed-collage.zip?raw=true) |
 | [compose-graphic-motion](../skills/compose-graphic-motion/SKILL.md) | [compose-graphic-motion.zip](skills/compose-graphic-motion.zip?raw=true) |
 | [direct-rhythm-pv](../skills/direct-rhythm-pv/SKILL.md) | [direct-rhythm-pv.zip](skills/direct-rhythm-pv.zip?raw=true) |
+| [cyaegha-pv](../skills/cyaegha-pv/SKILL.md) | [cyaegha-pv.zip](skills/cyaegha-pv.zip?raw=true) |
+| [pv-reveal-and-layering](../skills/pv-reveal-and-layering/SKILL.md) | [pv-reveal-and-layering.zip](skills/pv-reveal-and-layering.zip?raw=true) |

@@ -1,0 +1,30 @@
+in vec2 uv;out vec4 frag;
+uniform vec4 pan;
+uniform vec2 jitter;
+uniform vec4 ink5;
+uniform sampler2D garden;
+uniform sampler2D gardenB;
+void main(){
+ vec2 p=pt(uv)-jitter;
+ vec2 x=R(-pan.w)*p;
+ vec2 st=x*vec2(.5625,-1.)/pan.z+pan.xy;
+ vec3 c=textureLod(garden,st,ink5.y).rgb;
+ c=mix(c,textureLod(gardenB,st,ink5.y).rgb,ink5.x);
+ float l=dot(c,vec3(.272,.629,.099));
+ float hot=sm(.687,1.,l);
+ float sky=sm(.547,.018,st.y);
+ float sun=sm(.933,.329,st.x);
+ float a=ink5.w;
+ float dusk=ink5.z;
+ vec3 peach=vec3(1.128,.563,.477);
+ vec3 mn=vec3(.031,.056,.218);
+ vec3 deep=mix(mn,vec3(.41,.182,.432),sm(.17,.343,l));
+ deep=mix(deep,peach,sm(.164,.732,l));
+ deep=mix(deep,vec3(1.37,1.041,.941),sm(.691,.958,l));
+ vec3 graded=mix(c,deep+(c-l)*vec3(.476,.683,.741),.344+.228*sky+.244*(1.-dusk));
+ graded+=hot*vec3(.162,.104,.198)*sun;
+ graded+=vec3(.034,.017,.064)*sm(.84,.03,l);
+ graded*=1.-.297*sm(.0,1.33,length(p))*mix(1.,.692,dusk);
+ graded=mix(graded,vec3(.481,.739,.991)+graded*vec3(.614,.291,.216),.471*a);
+ frag=vec4(graded,1.);
+}

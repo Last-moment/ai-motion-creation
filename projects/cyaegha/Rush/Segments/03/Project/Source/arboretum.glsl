@@ -1,0 +1,30 @@
+in vec2 uv;out vec4 frag;
+uniform sampler2D leaf;
+uniform vec2 jitter;
+uniform vec4 pan;
+uniform vec4 luma;
+uniform vec4 tone;
+void main(){
+ vec2 p=pt(uv)-jitter;
+ vec2 d=R(-pan.w)*p*vec2(.5625,-1.);
+ vec2 tc=pan.xy+d/pan.z;
+ vec2 texel=1./textureSize(leaf,0);
+ float lod=luma.x;
+ vec3 a=textureLod(leaf,tc,lod).rgb;
+ vec3 diff=a-textureLod(leaf,tc,lod+1.119).rgb;
+ float L=dot(a,vec3(.27,.631,.099));
+ a+=diff*.281;
+ vec3 shade=mix(vec3(.044,.028,.112),vec3(.235,.288,.422),sm(.01,.312,L));
+ shade=mix(shade,vec3(1.012,.927,.941),sm(.274,.928,L));
+ vec3 b=mix(a,shade+(a-L)*vec3(1.104,1.008,1.072),.448);
+ b+=vec3(.011,.023,.066)*(1.-L);
+ float k=dot(p,vec2(.681,-.733));
+ float w=exp(-sq((k-tone.x)*3.91));
+ b*=vec3(.98,.991,1.013);
+ b+=luma.z*mix(vec3(.688,.871,1.),vec3(1.,.869,.739),tone.y)*w*(L*.824+.176);
+ b+=luma.w*vec3(.31,.387,.486)*L;
+ b=mix(b,vec3(.097,.008,.071)+.175*b,tone.z);
+ b*=luma.y;
+ b*=1.-tone.w*sm(.07,.716,length(p));
+ frag=vec4(b,1.);
+}

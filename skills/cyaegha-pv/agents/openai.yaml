@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cyaegha 音游 PV 导演"
+  short_description: "为音游 PV 设计高速运镜、二维转场与分镜，让画面和音乐同时达到高潮"
+  default_prompt: "请用 $cyaegha-pv，结合这首歌的重音、曲绘和角色，设计能让视觉与听觉同时达到高潮的运镜、二维动画和转场。"
