@@ -2,7 +2,7 @@
 
 [English](README.en.md)
 
-**[下载源码与 AE 时间线](../../downloads/cyaegha/Cyaegha-Source.zip?raw=true)** · [校验值](../../downloads/cyaegha/SHA256SUMS.txt) · [Cyaegha 制作 Skill](../../skills/cyaegha-pv/SKILL.md)
+**[下载源码与 AE 时间线](../../downloads/cyaegha/Cyaegha-Source.zip?raw=true)** · [校验值](../../downloads/cyaegha/SHA256SUMS.txt)
 
 三份 Blender 工程独立下载，点击下表中的文件名即可获取。源码包内也提供重建这三个场景的脚本。
 

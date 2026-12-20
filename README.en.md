@@ -7,7 +7,7 @@
 [![Art and documentation license](https://img.shields.io/badge/Art%20%26%20Docs-CC%20BY--NC%204.0-8753aa?style=flat-square)](LICENSES/CC-BY-NC-4.0.txt)
 [![Code license](https://img.shields.io/badge/Code-PolyForm%20Noncommercial%201.0.0-b34737?style=flat-square)](LICENSES/PolyForm-Noncommercial-1.0.0.txt)
 
-Nine creative projects and nine standalone skills. Browse the project notes for setup and editing instructions, or go straight to the downloads.
+Nine creative projects and eight standalone skills. Browse the project notes for setup and editing instructions, or go straight to the downloads.
 
 [Projects](projects/README.en.md) · [Skills](skills/README.en.md) · [Downloads](downloads/README.en.md) · [Bilibili profile](https://space.bilibili.com/526305383)
 
@@ -38,7 +38,6 @@ Nine creative projects and nine standalone skills. Browse the project notes for 
 | [design-constructed-collage](skills/design-constructed-collage/SKILL.md) | Compose silhouettes, local detail and covers across aspect ratios |
 | [compose-graphic-motion](skills/compose-graphic-motion/SKILL.md) | Animate graphic layers, readouts, masks and transitions between shots |
 | [direct-rhythm-pv](skills/direct-rhythm-pv/SKILL.md) | Direct shots, camera motion, velocity and local effects against music |
-| [cyaegha-pv](skills/cyaegha-pv/SKILL.md) | Study 12 timed transitions, audiovisual peaks, continuous camera moves and split screens |
 | [pv-reveal-and-layering](skills/pv-reveal-and-layering/SKILL.md) | Plan reveals from story and sound, organize passes, cuts and loops |
 
 ## Usage and licensing

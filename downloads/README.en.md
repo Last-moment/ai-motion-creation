@@ -31,5 +31,4 @@ Use the named project download for a complete bundle. Keep its folder structure 
 | [design-constructed-collage](../skills/design-constructed-collage/SKILL.md) | [design-constructed-collage.zip](skills/design-constructed-collage.zip?raw=true) |
 | [compose-graphic-motion](../skills/compose-graphic-motion/SKILL.md) | [compose-graphic-motion.zip](skills/compose-graphic-motion.zip?raw=true) |
 | [direct-rhythm-pv](../skills/direct-rhythm-pv/SKILL.md) | [direct-rhythm-pv.zip](skills/direct-rhythm-pv.zip?raw=true) |
-| [cyaegha-pv](../skills/cyaegha-pv/SKILL.md) | [cyaegha-pv.zip](skills/cyaegha-pv.zip?raw=true) |
 | [pv-reveal-and-layering](../skills/pv-reveal-and-layering/SKILL.md) | [pv-reveal-and-layering.zip](skills/pv-reveal-and-layering.zip?raw=true) |

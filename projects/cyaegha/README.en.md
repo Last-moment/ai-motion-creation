@@ -2,7 +2,7 @@
 
 [简体中文](README.md)
 
-**[Source and AE timelines](../../downloads/cyaegha/Cyaegha-Source.zip?raw=true)** · [Checksums](../../downloads/cyaegha/SHA256SUMS.txt) · [Cyaegha skill](../../skills/cyaegha-pv/SKILL.md)
+**[Source and AE timelines](../../downloads/cyaegha/Cyaegha-Source.zip?raw=true)** · [Checksums](../../downloads/cyaegha/SHA256SUMS.txt)
 
 The three Blender files are separate downloads. Select a scene in the table below, or rebuild all three using the scripts in the ZIP.
 
