@@ -1,21 +1,31 @@
 # 《翠杜》提示词与工作流
 
-本项目整理了《翠杜》的视频生成提示词和 ComfyUI 工作流模板。
+**简体中文**　｜　[首页](../../README.md) · [项目](../README.md) · [Skill](../../skills/README.md) · [下载](../../downloads/README.md)
 
-## 下载
+这里收录《翠杜》的两份分镜提示词文档和四组 MiniMax H3 工作流。七份 ComfyUI JSON 模板涵盖结构视频参考和首尾帧循环。
 
-- [下载提示词与工作流 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/cuidu-project-20261115/CuiDu_Prompts_Workflows.zip)
+## 下载与文件
 
-压缩包内有以下文件。
+| 文件或目录 | 获取位置 | 内容与用途 | 使用注意 |
+| --- | --- | --- | --- |
+| [CuiDu_Prompts_Workflows.zip](https://github.com/novahanser/ai-motion-creation/releases/download/cuidu-project-20261115/CuiDu_Prompts_Workflows.zip) | Release 附件 | 两份提示词、七份工作流模板和使用说明 | 不含模型、图片、视频或音频 |
+| `翠杜_H3提示词.md` | 工程包内 | 查看 H3 各镜头的提示词 | 按镜头替换参考素材和路径 |
+| `翠杜_分镜Seedance提示词.md` | 工程包内 | 查看 Seedance 分镜提示词 | 按本机目录调整文件引用 |
+| `H3工作流模板/` | 工程包内 | 三组结构视频参考模板和一组首尾帧循环模板 | 按输入类型选择 JSON 文件 |
+| `H3工作流模板/使用说明.md` | 工程包内 | 核对节点、模型和输入要求 | V03 仅提供 API 版 |
 
-- 一份 H3 各镜头提示词文档，以及一份 Seedance 分镜提示词文档。
-- 四组 MiniMax H3 工作流模板，共七份 ComfyUI JSON：三组结构视频参考模板和一组首尾帧循环模板。
-- 工作流使用说明，涵盖输入、运行环境与模型等准备事项。
+## 打开与检查
 
-## 使用前
+1. 解压后先读包内的工作流使用说明，核对所选模板需要的 ComfyUI 版本、节点和模型。
+2. 更换结构视频和参考图时，建议从 V02 开始。V01 的参考时序补偿针对原素材。制作循环片段时选择首尾帧模板。
+3. 在 ComfyUI 中打开界面版 JSON，重新指定素材与模型，检查缺失节点及输入连接。通过脚本提交工作流时使用 API 版。
 
-压缩包中不包含图片、视频、音频素材或模型。使用工作流时需自行准备参考素材、兼容的 ComfyUI、对应节点和模型；各模板的具体要求见压缩包内的使用说明。提示词文档保留了当时的本地路径记录，换设备使用时需要按实际位置调整。
+## 署名与使用
+
+提示词文档保留了制作时的本地路径。换设备使用时请调整路径，转发前请检查文档内的目录信息。
+
+原创部分的署名与非商业使用条件见[使用许可](../../LICENSE.md)。自备素材和模型按各自条款使用。
 
 ---
 
-[项目目录](../README.md) · [下载中心](../../downloads/README.md) · [Projects](../README.en.md) · [Downloads](../../downloads/README.en.md)
+English navigation　｜　[Project index](../README.en.md) · [Downloads](../../downloads/README.en.md)

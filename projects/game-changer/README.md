@@ -1,25 +1,24 @@
-# GAME CHANGER：AE 图层版说明
+# 《GAME CHANGER》图层版
 
-这是《GAME CHANGER》动态设计小样的 After Effects 图层版。工程将部分界面、文字和动效整理为可编辑的 AE 图层，同时保留部分 PNG 序列素材。
+**简体中文**　｜　[首页](../../README.md) · [项目](../README.md) · [Skill](../../skills/README.md) · [下载](../../downloads/README.md)
 
-## 工程与文件
+这个 After Effects 工程把界面、文字和部分动效拆成可编辑图层，复杂画面沿用 PNG 序列。主合成 `GAME_CHANGER_成片` 为 1920 × 1080、30 fps、21.4 秒，共 642 帧，工程位深为 16 位。
 
-- [下载 AE 工程 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/game-changer-ae-layered/GAME_CHANGER_AE_layered.zip) 含收集后的工程、素材和报告。
-- 压缩包不包含单独导出的成片视频。
-- `GAME_CHANGER_AE_图层版.aep`：压缩包中的 AE 工程。
-- [制作记录](制作记录.md)：工程的搭建方法和 AE 注意事项；记录中提到的本地脚本不在压缩包内。
+## 下载与文件
 
-解压后的工程文件夹内包含 `GAME_CHANGER_AE_图层版.aep`、`(素材)/` 和 `GAME_CHANGER_AE_图层版 报告.txt`。收集报告记录素材共 58 项、6,493 个文件；连同工程和报告共 6,495 个文件。
+| 文件或目录 | 获取位置 | 内容与用途 | 使用注意 |
+| --- | --- | --- | --- |
+| [GAME_CHANGER_AE_layered.zip](https://github.com/novahanser/ai-motion-creation/releases/download/game-changer-ae-layered/GAME_CHANGER_AE_layered.zip) | Release 附件 | 收集后的 AE 工程、素材和报告 | 完整解压，未附单独成片 |
+| `GAME_CHANGER_AE_图层版.aep` | 工程包内 | 编辑主合成和图层 | 保留与 `(素材)/` 的相对位置 |
+| `(素材)/` | 工程包内 | PNG 序列、静帧和 WAV 音频 | 缺失素材时从此处重新定位 |
+| `GAME_CHANGER_AE_图层版 报告.txt` | 工程包内 | 核对 58 项素材，共 6,493 个素材文件 | 含工程和报告共 6,495 个文件 |
+| [制作记录.md](制作记录.md) | 仓库 | 查阅图层搭建方法与 AE 排错记录 | 文中提到的本地脚本未打包 |
 
-## 打开与渲染
+## 打开与检查
 
-1. 完整解压工程包，保留工程与 `(素材)` 文件夹之间的相对位置。
-2. 在 After Effects 中打开 `GAME_CHANGER_AE_图层版.aep`，检查素材链接；如有缺失，可在解压后的 `(素材)` 文件夹中重新定位。
-3. 成片合成为 `GAME_CHANGER_成片`：1920 × 1080、30 fps、21.4 秒，共 642 帧，工程为 16 位。
-4. 点阵合成以 480 × 270 制作，再放大 400%。火星、吸气框、沉入的地图、最后一格的画面与界面，以及片名光晕源等放大后的点阵层，使用「草图」品质以保持像素边缘清晰。
-5. 渲染设置中的「品质」使用「当前设置」；若强制使用「最佳」品质，点阵层可能被插值而变模糊。
-
-工程使用 AE 自带效果。字体未随工程包提供：整理报告记录两处不显示的文字层会引用 Dogica Pixel，并说明缺失时不影响画面；在其他设备上打开时仍可检查字体提示和表达式。
+1. 在 After Effects 中打开工程，核对素材链接、字体和表达式。工程使用 AE 自带效果，未附字体。整理记录显示，两个不显示的文字层引用 Dogica Pixel，缺失时不影响画面。
+2. 打开 `GAME_CHANGER_成片`。点阵合成以 480 × 270 制作，再放大 400%。火星、吸气框、沉入的地图、最后一格的画面与界面，以及片名光晕源等点阵层使用「草图」品质。
+3. 渲染时将「品质」设为「当前设置」。强制使用「最佳」可能使点阵边缘因插值而变模糊。
 
 ## 可编辑的画面与动效
 
@@ -62,10 +61,14 @@
 
 ## 音频与工程检查
 
-工程包包含当前使用的 21.4 秒 WAV 音频；音频末尾仅有约 10 毫秒的防爆音处理。压缩包不包含单独导出的成片视频。
+工程中使用的 WAV 音频长 21.4 秒，末尾约 10 毫秒做了防爆音处理。
 
 整理记录显示，打包后的 58 项素材均已重新连接至包内，检查时未发现缺失；整理时还抽取了十二帧进行逐像素对照。换设备打开后，建议再次检查素材、表达式、字体和渲染设置。
 
+## 署名与使用
+
+原创部分的署名与非商业使用条件见[使用许可](../../LICENSE.md)。工程中的音乐等第三方内容按各自条款使用。
+
 ---
 
-[项目目录](../README.md) · [下载中心](../../downloads/README.md) · [Projects](../README.en.md) · [Downloads](../../downloads/README.en.md)
+English navigation　｜　[Project index](../README.en.md) · [Downloads](../../downloads/README.en.md)

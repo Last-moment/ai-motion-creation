@@ -1,18 +1,20 @@
 # Projects
 
-[简体中文](README.md) · **English**　 /　 [Home](../README.en.md) · [Downloads](../downloads/README.en.md)
+[简体中文](README.md) · **English**　｜　[Home](../README.en.md) · **Projects** · [Skills](../skills/README.en.md) · [Downloads](../downloads/README.en.md)
 
-Start with the project notes. The table distinguishes files in this repository from the software or archives needed to open each project. Where a separate English page is unavailable, the link opens the Chinese notes.
+Project titles link to setup notes. The table lists what you can browse here. Get project bundles, films and images from [Downloads](../downloads/README.en.md).
 
 | Project | In this repository | How to start |
 | --- | --- | --- |
-| [magical, very magical world 片段测试](iris-vii-r13/README.en.md) | Python, shaders, plates, timing, covers and an offline viewer | Open the [local comparison](iris-vii-r13/docs/entry.html#en) or render from the project folder |
-| [Looking for Edge of Ground](looking-for-edge-of-ground/README.md) | Software, folders and proxy notes | Extract the bundle and check the AE and Blender dependencies |
-| [GAME CHANGER · Layered project](game-changer/README.md) | [Production notes](game-changer/制作记录.md) and layer map | Open the collected project in AE |
-| [Exoplanetary Mirage · v6](exoplanetary-mirage/README.md) | Folder and font notes | Preserve the AE, footage and font folders |
-| [rollback/Q · Motion design remake](rollback-q/README.md) | [Scripts and folder notes](rollback-q/rollback-replica/README.md) | Open the AE package or inspect the scripts separately |
-| [Limen · Liminal scenes](limen/README.md) | [Scene notes](limen/说明.txt) | Open the extracted scenes in Blender |
-| [Cuidu · Prompts and workflows](cuidu/README.md) | Template list, inputs and instructions | Import a selected workflow into ComfyUI |
-| [Camellia Song Design Studies](camellia-wallpapers/README.md#english) | Image lists and both download links | Download the wallpapers or Round 18 images |
+| [magical, very magical world 片段测试](iris-vii-r13/README.en.md) | Source, shaders, plates, covers and an offline viewer | Open the [offline comparison](iris-vii-r13/docs/entry.html#en) locally or render the project |
+| [Looking for Edge of Ground](looking-for-edge-of-ground/README.md) (Chinese) | Software requirements, folders and proxy notes | Extract the ZIP and open the main composition in AE 2024 |
+| [GAME CHANGER · Layered project](game-changer/README.md) (Chinese) | Layer map and [production notes](game-changer/制作记录.md) | Open the main composition and keep the pixel rendering settings |
+| [Exoplanetary Mirage · Motion study v6](exoplanetary-mirage/README.md) (Chinese) | Folder layout, fonts and plug-ins | Check fonts, plug-ins and footage links after extraction |
+| [rollback/Q · Motion design remake](rollback-q/README.md) (Chinese) | [Reconstruction scripts and notes](rollback-q/rollback-replica/README.md) | Open the collected project or set up a local rebuild |
+| [Limen · Liminal scenes](limen/README.md) (Chinese) | Camera list and [scene notes](limen/说明.txt) | Choose a Blender scene by its camera setup |
+| [Cuidu · Prompts and workflows](cuidu/README.md) (Chinese) | Workflow list and input requirements | Prepare models and nodes, then pick a template by input type |
+| [Camellia Song Design Studies](camellia-wallpapers/README.md#english) | Track list and two sets of images | Choose the wallpaper set or Round 18 studies |
 
-For redistribution and attribution, see the [license](../LICENSE.md).
+## Usage and licensing
+
+Original artwork, documentation and skill instructions use CC BY-NC 4.0. Original code uses PolyForm Noncommercial 1.0.0. **Commercial or for-profit use requires separate permission.** See the [license notice](../LICENSE.md) for attribution and third-party terms.

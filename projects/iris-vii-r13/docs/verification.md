@@ -1,6 +1,10 @@
 # 核验记录 / Reproduction checks
 
-[首页](../README.md) · [Home](../README.en.md) · [编辑入口 / Edit](editing.md)
+[项目说明](../README.md) · [Project notes](../README.en.md)　｜　[制作笔记 / Editing notes](editing.md)
+
+以下记录对应 R13 发布版，涵盖时间基准、母版复现和入场对照。
+
+These checks cover the R13 release timeline, master reproduction and entrance comparison.
 
 ## 时间与画面 / Timeline
 
@@ -30,7 +34,7 @@ The first continuous build differed in the 14 frames around the lion entry. The 
 [快入表](../project/checks/R13/fast-entry.csv) 与 [定剪表](../project/checks/R13/hinge.csv) 来自同一镜头的两个进场版本。比较的是逐帧投影。两版遮罩开口逐行相符，F1077 起被追踪的五列位置一致。颜色取样来自各自成片，受遮挡与压缩影响。
 
 | 层 / Layer | 取峰区间 / Window | 快入 / Trial | 定剪 / Final | 峰值变化 / Peak change |
-|---|---|---:|---:|---:|
+| --- | --- | ---: | ---: | ---: |
 | 折角 / Fold | F1055–1062 | 442.33 @ F1058 | 343.96 @ F1057 | −22.24% |
 | 花心 / Iris | F1057–1066 | 251.06 @ F1060 | 164.30 @ F1058 | −34.56% |
 | 题签横轴 / Label X | F1056–1065 | 210.49 @ F1059 | 163.50 @ F1059 | −22.32% |

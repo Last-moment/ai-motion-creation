@@ -1,6 +1,6 @@
 # magical, very magical world 片段测试
 
-[简体中文](README.md) · **English**　 /　 [Downloads](https://github.com/novahanser/ai-motion-creation/releases/tag/iris-vii-r13) · [Edit a shot](docs/editing.md) · [Covers](docs/covers.md) · [Reproduction checks](docs/verification.md)
+[简体中文](README.md) · **English**　｜　[Home](../../README.en.md) · [Projects](../README.en.md) · [Skills](../../skills/README.en.md) · [Downloads](../../downloads/README.en.md)
 
 [![Star post · a swallow, an iris and twelve delivery marks](covers/IRIS-VII-R13-16x9.jpg)](covers/IRIS-VII-R13-16x9.jpg)
 
@@ -8,31 +8,33 @@ A paper crane leaves an open palm. The hand stays raised as the camera moves on.
 
 This unofficial animation test covers 02:42–03:21 of Camellia’s *magical, very magical world*. Python lays out the shots and lettering. OpenGL shaders combine the illustrated plates, masks and print effects. The video includes fast motion and brief changes in brightness.
 
-## Download
+[Release notes](https://github.com/novahanser/ai-motion-creation/releases/tag/iris-vii-r13) · [Edit a shot](docs/editing.md) · [Cover layouts](docs/covers.md) · [Reproduction checks](docs/verification.md)
 
-| File | Contents |
-| --- | --- |
-| [Full silent film · MP4](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-silent.mp4) | 38.7 seconds, 1080p30. No soundtrack. |
-| [Editable project · ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Source.zip) | Code, plates, masks, time tables, three production skills and an offline shot comparison |
-| [Cover set · ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Covers.zip) | Two full-size PNGs and two JPEG previews in 16∶9 and 4∶3 |
-| [Three production skills · ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Skills.zip) | Separate folders for layout, animation and direction |
-| [SHA-256 checksums](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/SHA256SUMS.txt) | Check each download before extracting it |
+## Downloads and files
 
-Use the project ZIP linked above for offline work. It includes all images needed to render the shot sequence. Supply your own music file locally if you want sound.
+| File or folder | Location | Contents and use | Notes |
+| --- | --- | --- | --- |
+| [IRIS-VII-R13-Source.zip](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Source.zip) | Release asset | Editable project · Source, plates, masks, timing data, three skills and an offline comparison | Extract the entire folder |
+| [IRIS-VII-R13-silent.mp4](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-silent.mp4) | Release asset | Silent film · 38.7 seconds, 1920 × 1080 at 30 fps | No audio track |
+| [IRIS-VII-R13-Covers.zip](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Covers.zip) | Release asset | Cover set · 16∶9 and 4∶3 layouts | Full-size PNG and JPEG preview for each |
+| [IRIS-VII-R13-Skills.zip](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Skills.zip) | Release asset | Three production skills · Layout, graphic animation and music direction | Install separately or use the copies in the project ZIP |
+| [SHA256SUMS.txt](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/SHA256SUMS.txt) | Release asset | Checksums · SHA-256 for the four assets above | Check before extracting |
+
+For offline editing, extract **IRIS-VII-R13-Source.zip**. It includes the artwork and data needed for rendering. GitHub’s automatic “Source code” downloads contain a repository snapshot. Supply a local recording if you want sound.
 
 | Timeline | Animation test |
-|---|---|
+| --- | --- |
 | Edit | 30 fps · F0–1169 · song interval [02:42.000, 03:21.000) |
-| Print | 38.700 s · 1920 × 1080 · 1,161 frames · H.264 at a target of 9 Mbps |
+| Final cut | 38.700 s · 1920 × 1080 · 1,161 frames · H.264 at a target of 9 Mbps |
 | Head trim | F9 becomes playback P0 at song time 02:42.300. P1055 is F1064 |
 | Sound | Video only by default. Local music can be trimmed, attenuated and faded on export |
 
-## Start with the shot
+## Open and check
 
 After extraction, open [the local comparison](docs/entry.html#en) in a browser. The upper image shows the final cut and the lower one shows a faster entrance. At F1064 the two red centres are 68 px apart. Step from F1092 to F1093 to see the gold ring take over. The [2.4-second silent clip](docs/entry-silent.mp4) also plays independently.
 
 | Task | Starting point |
-|---|---|
+| --- | --- |
 | Direct camera moves and local motion against sound | [direct-rhythm-pv](../../skills/direct-rhythm-pv/SKILL.md) · [Compare two entrances](../../skills/direct-rhythm-pv/guides/compare-entry.md) |
 | Stage graphics, occlusion and overlapping action | [compose-graphic-motion](../../skills/compose-graphic-motion/SKILL.md) · [Hold and release](../../skills/compose-graphic-motion/guides/entry-and-release.md) |
 | Build a graphic identity and reflow the last shot | [design-constructed-collage](../../skills/design-constructed-collage/SKILL.md) · [Cover layouts](../../skills/design-constructed-collage/guides/cover-reflow.md) |
@@ -60,9 +62,7 @@ $py = "../iris-env/Scripts/python.exe"
 & $py project/make13.py all
 ```
 
-The output is `../IRIS_R13_OUT/IRIS_VIIR13.mp4`. Pass `--dest` to use another directory. The default movie has no audio stream. To add your own local recording to an existing 38.700 s picture without rendering again, run
-
-For the downloaded silent MP4, set `--video` to its location. Rename the path in the command if needed.
+The output is `../IRIS_R13_OUT/IRIS_VIIR13.mp4`. Pass `--dest` to use another directory. The default movie has no audio stream. To add a local recording without rendering again, use the command below. If you downloaded the silent MP4, set `--video` to the path of that file.
 
 ```powershell
 & $py project/make13.py dub --video "../IRIS_R13_OUT/IRIS_VIIR13.mp4" --music "../song.flac"
@@ -83,5 +83,3 @@ The two PNG prints measure 3840 × 2160 and 2880 × 2160. The scale, arc, postma
 ## Credits and use
 
 [Materials and music credit](NOTICE.md) · [License](../../LICENSE.md). The repository’s noncommercial terms cover authorized original work. Music, typefaces and other third-party rights remain separate.
-
-[Projects](../README.en.md) · [Downloads](../../downloads/README.en.md) · [Skills](../../skills/README.en.md)

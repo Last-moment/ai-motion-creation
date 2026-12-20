@@ -1,5 +1,9 @@
 # Blender 与 AE
 
+[返回 Skill 说明](../SKILL.md)
+
+把 Blender 场景接入 AE 时，用这份指南核对相机、渲染分层、透明边缘与时间同步。
+
 ## 1. 开始前
 
 - 两边用同一帧率、帧号和画幅。决定哪些层要透明、哪些只用来遮挡、色彩在哪边统一。
@@ -75,7 +79,7 @@
 Blender 脚本用 `blender -b scene.blend --python scripts/bl_xxx.py -- 参数` 运行。会修改工程的命令用 `--save copy.blend` 另存。`bl_common.py` 提供共用的命令参数、相机和动画曲线处理。
 
 | 脚本 | 用途 |
-|---|---|
+| --- | --- |
 | `bl_inspect.py` | 读工程、相机、修改器、集合、曲线和实例分布 |
 | `bl_who_blocks.py` | 用网格射线识别最先挡到镜头的物体 |
 | `bl_screen_motion.py` | 用几何投影估计画面逐帧位移 |
@@ -92,7 +96,7 @@ Blender 脚本用 `blender -b scene.blend --python scripts/bl_xxx.py -- 参数` 
 普通工具用 `python -I scripts/脚本.py 参数` 运行。图像处理需要 NumPy、OpenCV 或 Pillow，视频工具使用 FFmpeg。FFmpeg 不在命令路径里时可设 `FFMPEG_DIR`。`seqio.py` 提供序列帧号、图像和字体的共用函数。
 
 | 脚本 | 用途 |
-|---|---|
+| --- | --- |
 | `stack_preview.py` | 预览灰度叠层与三色映射 |
 | `split_plates.py` | 将通道数据拆成主版与遮罩 |
 | `blur_cover.py` | 按相机运动数据生成模糊叠加量 |

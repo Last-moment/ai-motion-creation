@@ -1,6 +1,6 @@
 # magical, very magical world 片段测试
 
-**简体中文** · [English](README.en.md)　 /　 [下载](https://github.com/novahanser/ai-motion-creation/releases/tag/iris-vii-r13) · [按镜头修改](docs/editing.md) · [两款封面](docs/covers.md) · [核验记录](docs/verification.md)
+**简体中文** · [English](README.en.md)　｜　[首页](../../README.md) · [项目](../README.md) · [Skill](../../skills/README.md) · [下载](../../downloads/README.md)
 
 [![星を配る日 · 花眼、燕子与十二枚投递印记](covers/IRIS-VII-R13-16x9.jpg)](covers/IRIS-VII-R13-16x9.jpg)
 
@@ -8,31 +8,33 @@
 
 这段非官方动画测试使用かめりあ《magical, very magical world》02:42–03:21 的乐段编排画面。Python 负责分镜、排字和运动，OpenGL 着色器将插画图版、遮罩和印刷效果合成画面。片中有高速运动和短促明暗变化。
 
-## 下载
+[发布说明](https://github.com/novahanser/ai-motion-creation/releases/tag/iris-vii-r13) · [按镜头修改](docs/editing.md) · [两款封面](docs/covers.md) · [核验记录](docs/verification.md)
 
-| 文件 | 内容 |
-| --- | --- |
-| [无声成片 MP4](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-silent.mp4) | 38.7 秒，1080p30，无音轨 |
-| [可编辑工程 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Source.zip) | 源码、图版、遮罩、时间表、三份制作 Skill 与离线对照页 |
-| [封面 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Covers.zip) | 16∶9 和 4∶3，各含一张全尺寸 PNG 和一张 JPEG 预览 |
-| [三份制作 Skill ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Skills.zip) | 平面设计、图形动效与分镜节奏，均可独立使用 |
-| [SHA-256 校验表](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/SHA256SUMS.txt) | 解压前核对四个下载文件 |
+## 下载与文件
 
-单独使用工程时，下载上表的可编辑工程 ZIP 并完整解压。图版和渲染所需的数据已包含在内。需要带声预览时，可在本机配回自己持有的音乐文件。
+| 文件或目录 | 获取位置 | 内容与用途 | 使用注意 |
+| --- | --- | --- | --- |
+| [IRIS-VII-R13-Source.zip](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Source.zip) | Release 附件 | 可编辑工程 · 源码、图版、遮罩、时间表、三份 Skill 和离线对照页 | 完整解压，保留目录结构 |
+| [IRIS-VII-R13-silent.mp4](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-silent.mp4) | Release 附件 | 无声成片 · 38.7 秒，1920 × 1080、30 fps | 无音轨 |
+| [IRIS-VII-R13-Covers.zip](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Covers.zip) | Release 附件 | 双比例封面 · 16∶9 和 4∶3 两种版面 | 每版含全尺寸 PNG 和 JPEG 预览 |
+| [IRIS-VII-R13-Skills.zip](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Skills.zip) | Release 附件 | 三份制作 Skill · 平面拼贴、图形动效与音乐分镜 | 可分别安装，工程包已包含 |
+| [SHA256SUMS.txt](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/SHA256SUMS.txt) | Release 附件 | 校验表 · 核对以上四个附件的 SHA-256 | 解压前校验 |
+
+离线编辑请完整解压 **IRIS-VII-R13-Source.zip**。渲染需要的图版和数据都在包内。GitHub 自动提供的 “Source code” 是仓库快照。需要带声预览时，请在本机配回自己有权使用的音乐。
 
 | 时间与格式 | 定剪 |
-|---|---|
+| --- | --- |
 | 设计时间 | 30 fps · F0–1169 · 原曲 02:42.000 至 03:21.000 前 |
 | 放映时间 | 38.700 秒 · 1920 × 1080 · 1161 帧 · H.264 目标 9 Mbps |
 | 剪头 | F9 成为放映 P0，原曲 02:42.300。P1055 对应 F1064 |
 | 声音 | 默认纯画面。另备本地音频后可一次配回剪头、增益与尾部淡出 |
 
-## 先看哪里
+## 打开与检查
 
 解压后用浏览器打开[离线入场对照](docs/entry.html)。上栏为定剪，下栏为同镜快入试样。点 F1064 看红心的 68 px 位置差，再从 F1092 步进到 F1093 看金环如何接手。也可单独播放 [2.4 秒无声对照片](docs/entry-silent.mp4)。
 
 | 想做什么 | 入口 |
-|---|---|
+| --- | --- |
 | 调运镜、跟随与声音段落 | [direct-rhythm-pv](../../skills/direct-rhythm-pv/SKILL.md) · [复算两次入场](../../skills/direct-rhythm-pv/guides/compare-entry.md) |
 | 调整构图、遮挡与快慢层 | [compose-graphic-motion](../../skills/compose-graphic-motion/SKILL.md) · [托举与交接](../../skills/compose-graphic-motion/guides/entry-and-release.md) |
 | 设计图形与多比例静帧 | [design-constructed-collage](../../skills/design-constructed-collage/SKILL.md) · [从片尾到封面](../../skills/design-constructed-collage/guides/cover-reflow.md) |
@@ -83,5 +85,3 @@ $py = "../iris-env/Scripts/python.exe"
 ## 署名与使用
 
 [音乐与图版说明](NOTICE.md) · [使用许可](../../LICENSE.md)。适用的原创部分沿用仓库非商业许可，音乐、字体等第三方内容的权利单独保留。
-
-[全部项目](../README.md) · [下载中心](../../downloads/README.md) · [全部 Skill](../../skills/README.md)

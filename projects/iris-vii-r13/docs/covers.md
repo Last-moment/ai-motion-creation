@@ -1,9 +1,13 @@
 # 星を配る日 · 两种画幅的片尾印版
 
-[中文](../README.md) · [English](../README.en.md) · [封面脚本 / Print script](../project/covers13.py)
+[项目说明](../README.md) · [Project notes](../README.en.md)　｜　[封面脚本 / Print script](../project/covers13.py)
+
+对照两种画幅的版面和输出规格，按需调整参数并重新出图。
+
+Compare the two layouts and output sizes before adjusting the print settings.
 
 | 16∶9 | 4∶3 |
-|:--:|:--:|
+| :---: | :---: |
 | [![16∶9 横版](../covers/IRIS-VII-R13-16x9.jpg)](../covers/IRIS-VII-R13-16x9.jpg) | [![4∶3 窄版](../covers/IRIS-VII-R13-4x3.jpg)](../covers/IRIS-VII-R13-4x3.jpg) |
 | 3840 × 2160 PNG · 1920 × 1080 JPEG | 2880 × 2160 PNG · 1440 × 1080 JPEG |
 
@@ -29,7 +33,7 @@ Choose separate output directories with `--out` to keep both sets. At up to 1080
 修改 `PRINTS` 中的两组参数。绘图板高 1080，横版从 x=0 起算，窄版窗口从 x=240 起算。下表坐标已经换算至各自画幅内。The positions below refer to the visible print window. The compact layout subtracts 240 units from the drawing-board x coordinate.
 
 | 元件 / Group | 16∶9 | 4∶3 |
-|---|---:|---:|
+| --- | ---: | ---: |
 | 花心 / Pearl | 960, 516 | 720, 510 |
 | 花眼绘制跨度 / Eye span | 1448 | 1252 |
 | 印记弧半径 / Arc radii | 622 × 384 | 541 × 335 |

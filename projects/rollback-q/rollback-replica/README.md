@@ -1,25 +1,25 @@
-# Rollback 长卷动态设计 · 复刻工程
+# 《rollback/Q》长卷动态设计 · 工程重建
 
-[工程下载与署名](../README.md) · [重建脚本](scripts/) · [工具](tools/) · [分镜记录](拆解分析.md)
+[项目说明](../README.md) · [重建脚本](scripts/) · [测量工具](tools/) · [拆解分析](拆解分析.md)
+
+这里保存脚本、相机数据和重建说明。画幅为 1920 × 1080，24 fps，共 272 帧，无声。直接编辑 AE 工程时，请使用[项目页的收集包](../README.md#下载与文件)。
 
 ## 仓库与本地文件
 
-这里保存脚本、相机数据和项目说明。原片、整套制作素材及本机字体不随代码提供。直接使用 AE 工程时，请下载项目页的收集包。下表按原制作目录说明各文件的用途，仓库中未收录的输出需要在本机生成。
+原片、整套制作素材和本机字体未随代码提供。下表沿用原制作目录的路径，本机生成的输出需先准备对应输入与依赖。
 
-画面规格为 1920 × 1080，24 fps，272 帧，无声。
-
-## 制作目录中的文件
-| 文件 | 说明 |
-|---|---|
-| `out/rollback_replica_v12.mp4` | 复刻成片（AE 无损输出 → x264，bt709） |
-| `out/compare_original_vs_replica_v12.mp4` | 上原片 / 下复刻的同步对比（带帧号） |
-| `out/compare_v12/compare_01…08.jpg` | 64 个关键帧的上下对比图 |
-| `out/pano_preview.jpg` | 复刻的 11000×1080 静态长卷 |
-| `ae/rollback_replica.aep` | After Effects 2024 工程（`RB_MAIN` 为成片合成，`RB_WORLD` 为长卷） |
-| `ae/collected_v12/` | 收集好的独立工程：`rollback_replica_v12.aep` + `(Footage)/`（516 个素材，按段落分文件夹）+ `收集报告.txt`；由 `scripts/collect.py` 生成 |
-| `拆解分析.md` | 镜头表、相机曲线、逐元素实测运动、全局效果、字体、迭代记录、仍有差距的地方 |
+| 文件或目录 | 获取位置 | 内容与用途 | 使用注意 |
+| --- | --- | --- | --- |
+| `out/rollback_replica_v12.mp4` | 本机生成 | 复刻成片（AE 无损输出 → x264，bt709） | 需先在 AE 渲染 |
+| `out/compare_original_vs_replica_v12.mp4` | 本机生成 | 上原片 / 下复刻的同步对比（带帧号） | 需准备原片 |
+| `out/compare_v12/compare_01…08.jpg` | 本机生成 | 64 个关键帧的上下对比图 | 按帧号核对 |
+| `out/pano_preview.jpg` | 本机生成 | 复刻的 11000×1080 静态长卷 | 查看完整构图 |
+| `ae/rollback_replica.aep` | 本机生成 | After Effects 2024 工程 | `RB_MAIN` 为成片合成，`RB_WORLD` 为长卷 |
+| `ae/collected_v12/` | 本机收集 | `rollback_replica_v12.aep`、`(Footage)/` 下按段落分组的 516 个素材文件及 `收集报告.txt` | 由 `scripts/collect.py` 生成，保留相对目录 |
+| [拆解分析.md](拆解分析.md) | 仓库 | 镜头表、相机曲线、逐元素实测运动、全局效果、字体、迭代记录、仍有差距的地方 | 原始参考图未收录 |
 
 ## 结构
+
 - `scripts/cam.py`：逐帧相机表（缩放 `s`、世界中心 `cx`），由原片实测；含 57–71、98–103 帧的配准修正。
 - `scripts/ruler_off.py`：标尺刻度相对理想网格的逐帧偏移（由 `tools/make_ruler_off.py` 生成）。
 - `scripts/lib.py`：绘图工具、`Layer` / `Scene`（世界坐标 + 关键帧助手）。
@@ -46,6 +46,7 @@
 ```bash
 python scripts/build.py pano
 ```
+
 然后在 AE 里：删除旧的 `RB_REPLICA` 文件夹 → 用 aftereffects MCP 的 `ae_project_import_json` 导入 `ae/project.json` →
 按 `ae/project_post.json` 补上调整层开关 / 塌陷开关 / 混合模式 → 用「无损」模板渲染 `RB_MAIN` → ffmpeg 转 H.264（参数见 `拆解分析.md` 第 11 节）。
 

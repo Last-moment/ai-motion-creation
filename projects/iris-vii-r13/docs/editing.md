@@ -1,11 +1,15 @@
 # 制作笔记 / Editing notes
 
-[中文](../README.md) · [English](../README.en.md) · [片尾印版](covers.md) · [入场对照](entry.html)
+[项目说明](../README.md) · [Project notes](../README.en.md)　｜　[片尾印版 / Covers](covers.md) · [入场对照 / Comparison](entry.html)
+
+按工程帧或播放帧找到对应图层，再查阅配音、渲染和版本对照命令。
+
+Find a layer by edit or playback frame, then choose an audio, render or comparison command.
 
 ## 找到图层 / Find the layer
 
 | 工程 F | 播放 P | 改什么 / What to edit | 入口 / Source |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 44, 107, 143, 260, 457 | 35, 98, 134, 251, 448 | 镜头路程、入出切线 / Camera paths | [wind11](../project/wind11.py) · [分镜表](../project/film.py) |
 | 77 | 68 | 纸页与内层云的错时 / Pane and cloud | [pane12](../project/pane12.py) · [wings7](../project/wings7.py) |
 | 795–809 | 786–800 | 火焰与狮王交接 / Flame transfer | [drift7](../project/drift7.py) · [kings4](../project/kings4.py) |

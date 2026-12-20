@@ -1,5 +1,9 @@
 # 本地工具
 
+[返回 Skill 说明](../SKILL.md)
+
+按需要定位音乐事件、比较镜头运动或检查印色叠层，选择相应脚本和输入文件。
+
 从 Skill 目录运行。通用脚本使用 Python 3.11 或更新版本。图像、音频和视频工具按需使用 NumPy、Pillow、OpenCV、PyAV、SciPy、SoundFile 与命令行 FFmpeg。先阅读脚本顶部说明和 `--help`。输入、报告和渲染目录分开。
 
 ## 定位事件

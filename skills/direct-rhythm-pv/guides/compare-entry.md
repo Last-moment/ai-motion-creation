@@ -1,6 +1,14 @@
 # 两版入场的局部速度
 
+[返回 Skill 说明](../SKILL.md)
+
+用两份轨迹表比较指定帧区间的入场速度，同时核对要求保持不变的列。
+
+## 准备轨迹表
+
 在 Skill 目录用 Python 3.11 或更新版本调用 `scripts/compare_entry.py`。两份 UTF-8 CSV 必须各自按连续帧升序排列，列名不重复。使用工程帧 `F` 或播放帧 `P`。给出显示时间 `time_s`，或在已知固定帧率时传入 `--fps`。
+
+## 运行与参数
 
 ```bash
 python -I scripts/compare_entry.py --selftest
@@ -15,5 +23,7 @@ python -I scripts/compare_entry.py before.csv after.csv --track pin=x,y@6:18 --l
 | 改动外的遮罩和机位 | 重复 `--lock`，指定列与区间 |
 | 跟踪点确实跨镜连续 | 核实对应关系后使用 `--carry` 并写该点的名称 |
 | 希望同时看到锁定项差异 | 加 `--audit`，出现差异时保留报告和非零退出状态 |
+
+## 解读结果
 
 先看峰值落在哪一帧、头几步分走多少距离，再看尾端速度和落点。局部点在遮罩后走得很快时，从观众能看到的第一帧重看。两个不同的运动点没有共同的距离尺度，分开报告。
