@@ -7,14 +7,15 @@
 [![作品与文档许可](https://img.shields.io/badge/Art%20%26%20Docs-CC%20BY--NC%204.0-8753aa?style=flat-square)](LICENSES/CC-BY-NC-4.0.txt)
 [![代码许可](https://img.shields.io/badge/Code-PolyForm%20Noncommercial%201.0.0-b34737?style=flat-square)](LICENSES/PolyForm-Noncommercial-1.0.0.txt)
 
-这里收录 8 个 AI 辅助创作项目和 7 份可独立安装的 Skill。选择项目查看工程文件和使用方法，或按设计任务查找 Skill。
+这里收录 9 个 AI 辅助创作项目和 8 份可独立安装的 Skill。选择项目查看工程文件和使用方法，或按设计任务查找 Skill。
 
-[R13 工程 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Source.zip) · [无声成片](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-silent.mp4) · [第十八轮成图 ZIP](downloads/projects/round-18-design-studies.zip?raw=true) · [B 站主页](https://space.bilibili.com/526305383)
+[V14 工程 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14-Source.zip) · [V14 带声成片](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14.mp4) · [R13 工程 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Source.zip) · [R13 无声成片](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-silent.mp4) · [第十八轮成图 ZIP](downloads/projects/round-18-design-studies.zip?raw=true) · [B 站主页](https://space.bilibili.com/526305383)
 
 ## 项目
 
 | 项目 | 制作工具 | 内容 |
 | --- | --- | --- |
+| [《Cryogenic》片段测试 V14](projects/cryogenic-v14/README.md) | Python / C++ / After Effects | 29.13 秒带声短片、AE 运镜台、分层 PSD 与冰晶动态设计 Skill |
 | [magical, very magical world 片段测试](projects/iris-vii-r13/README.md) | Python / OpenGL | 38.7 秒无声动画、双比例封面与三份制作 Skill |
 | [《大地の閾を探して》](projects/looking-for-edge-of-ground/README.md) | After Effects / Blender / ComfyUI | PV 主工程、三维场景与 25 套代理序列 |
 | [《GAME CHANGER》图层版](projects/game-changer/README.md) | After Effects | 可编辑的界面与文字图层、PNG 序列和制作记录 |
@@ -37,6 +38,7 @@
 | [design-constructed-collage](skills/design-constructed-collage/SKILL.md) | 组织主体、剪影与负形，为不同画幅重排海报和封面。 |
 | [compose-graphic-motion](skills/compose-graphic-motion/SKILL.md) | 为既定镜头编排图层关键帧、读数停留、遮罩和局部转场。 |
 | [direct-rhythm-pv](skills/direct-rhythm-pv/SKILL.md) | 按音乐段落安排分镜、景别、相机运动和镜头间的速度衔接。 |
+| [ice-motion-design](skills/ice-motion-design/SKILL.md) | 调整字组与固定横窗内的运动，叠加渐进霜纹并导出 AE 轨迹。 |
 
 ## 使用许可
 

@@ -15,8 +15,9 @@
 | [design-constructed-collage](design-constructed-collage/SKILL.md) | 组织主体、剪影与负形，为不同画幅重排海报和封面。 | 静态版面、多比例成图与分层稿 | [ZIP](../downloads/skills/design-constructed-collage.zip?raw=true) |
 | [compose-graphic-motion](compose-graphic-motion/SKILL.md) | 为既定镜头编排图层关键帧、读数停留、遮罩和局部转场。 | 图层动作表、关键帧与局部预览 | [ZIP](../downloads/skills/compose-graphic-motion.zip?raw=true) |
 | [direct-rhythm-pv](direct-rhythm-pv/SKILL.md) | 按音乐段落安排分镜、景别、相机运动和镜头间的速度衔接。 | 分镜表、音乐切点与运镜方案 | [ZIP](../downloads/skills/direct-rhythm-pv.zip?raw=true) |
+| [ice-motion-design](ice-motion-design/SKILL.md) | 调整字组与固定横窗内的运动，叠加渐进霜纹并导出 AE 轨迹。 | 逐帧 CSV、AE 空对象与五套 LUT | [ZIP](../downloads/skills/ice-motion-design.zip?raw=true) |
 
-如果分镜和相机轨迹已经确定，用 `compose-graphic-motion` 调整图层。需要按音乐重排镜头时选 `direct-rhythm-pv`。只需比较成片时选 `motion-design-judgment`。
+如果分镜和相机轨迹已经确定，用 `compose-graphic-motion` 调整图层。需要按音乐重排镜头时选 `direct-rhythm-pv`。只需比较成片时选 `motion-design-judgment`。需要现成的运动曲线、霜纹或调色表时选 `ice-motion-design`。
 
 同时需要平面拼贴、图形动效和音乐分镜时，可下载 R13 的[三份制作 Skill 合集](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Skills.zip)。独立包和合集保留各自发布时的说明。
 
@@ -26,7 +27,7 @@
 2. 按目录安装时，解压后将完整的同名目录放进工具的技能目录。确认 `SKILL.md` 直接位于该目录内，保留随附的指南、脚本和界面配置。
 3. 按名称调用。阅读设计说明无需安装其他软件。运行脚本时按相应指南准备依赖，在所选 Skill 目录执行命令。
 
-[核对七个下载包的 SHA-256](../downloads/skills/SHA256SUMS.txt)。
+[核对八个下载包的 SHA-256](../downloads/skills/SHA256SUMS.txt)。
 
 ## 使用许可
 

@@ -6,6 +6,7 @@ Project titles link to setup notes. The table lists what you can browse here. Ge
 
 | Project | In this repository | How to start |
 | --- | --- | --- |
+| [Cryogenic V14 · Music video excerpt](cryogenic-v14/README.en.md) | Source, shot list, layered artwork, film, AE controls and covers | Play the [film](cryogenic-v14/output/Control/film.mp4) or run `Control.jsx` in AE |
 | [magical, very magical world 片段测试](iris-vii-r13/README.en.md) | Source, shaders, plates, covers and an offline viewer | Open the [offline comparison](iris-vii-r13/docs/entry.html#en) locally or render the project |
 | [Looking for Edge of Ground](looking-for-edge-of-ground/README.md) (Chinese) | Software requirements, folders and proxy notes | Extract the ZIP and open the main composition in AE 2024 |
 | [GAME CHANGER · Layered project](game-changer/README.md) (Chinese) | Layer map and [production notes](game-changer/制作记录.md) | Open the main composition and keep the pixel rendering settings |

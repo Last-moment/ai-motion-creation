@@ -7,3 +7,4 @@
 *.npy binary
 skills/** -text
 downloads/** -text
+skills/ice-motion-design/libraries/looks/*.cube -diff

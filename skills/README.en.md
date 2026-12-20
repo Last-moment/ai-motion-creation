@@ -15,8 +15,9 @@ Each skill works independently. Select a name to read its instructions in Chines
 | [design-constructed-collage](design-constructed-collage/SKILL.md) | Arrange silhouettes and negative space, then reflow posters and covers for different formats. | Still layouts, alternate formats and layered artwork | [ZIP](../downloads/skills/design-constructed-collage.zip?raw=true) |
 | [compose-graphic-motion](compose-graphic-motion/SKILL.md) | Animate layers, readouts, masks and local transitions within an established shot. | Layer timing, keyframes and preview clips | [ZIP](../downloads/skills/compose-graphic-motion.zip?raw=true) |
 | [direct-rhythm-pv](direct-rhythm-pv/SKILL.md) | Plan shots, framing, camera moves and speed across cuts to match musical sections. | A storyboard, musical cut points and camera plan | [ZIP](../downloads/skills/direct-rhythm-pv.zip?raw=true) |
+| [ice-motion-design](ice-motion-design/SKILL.md) | Animate type and fixed windows, layer frost and export camera paths for After Effects. | CSV tracks, AE nulls and five LUTs | [ZIP](../downloads/skills/ice-motion-design.zip?raw=true) |
 
-Choose `compose-graphic-motion` to adjust layers along a fixed camera path, `direct-rhythm-pv` to time shots and camera moves to music, or `motion-design-judgment` to compare two edits.
+Choose `compose-graphic-motion` to adjust layers along a fixed camera path, `direct-rhythm-pv` to time shots and camera moves to music, or `motion-design-judgment` to compare two edits. Choose `ice-motion-design` for ready-to-edit trajectories, frost or LUTs.
 
 For layout, graphic animation and music direction, R13 also offers a [three-skill bundle](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Skills.zip). Each package includes the instructions from its release.
 
@@ -26,7 +27,7 @@ For layout, graphic animation and music direction, R13 also offers a [three-skil
 2. For folder installation, extract the file and copy the complete named directory into your tool’s skills location. The folder must contain `SKILL.md` at its top level. Keep all bundled guides, scripts and interface files together.
 3. Invoke the skill by name. A text-only task needs no extra software. For scripted checks, install only the dependencies listed for the selected tool and run from the skill folder.
 
-[Check all seven SHA-256 digests](../downloads/skills/SHA256SUMS.txt).
+[Check all eight SHA-256 digests](../downloads/skills/SHA256SUMS.txt).
 
 ## Usage and licensing
 

@@ -8,6 +8,10 @@ Choose a file to download it or a project title for setup notes. Keep the folder
 
 | Project | File and format | Size | Contents | Checksums |
 | --- | --- | --- | --- | --- |
+| [Cryogenic V14 · Music video excerpt](../projects/cryogenic-v14/README.en.md) | [Project ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14-Source.zip) | 215 MB | Film, source, layered artwork, AE rig, covers and skill | [SHA-256](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/SHA256SUMS.txt) |
+| [Cryogenic V14 · Music video excerpt](../projects/cryogenic-v14/README.en.md) | [MP4 with audio](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14.mp4) | 33.7 MB | 29.13 seconds, 1920 × 1080 at 30 fps, stereo AAC | [SHA-256](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/SHA256SUMS.txt) |
+| [Cryogenic V14 · Music video excerpt](../projects/cryogenic-v14/README.en.md) | [Covers ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14-Covers.zip) | 28.4 MB | 16∶9 and 4∶3 PNGs with JPEG previews | [SHA-256](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/SHA256SUMS.txt) |
+| [Cryogenic V14 · Music video excerpt](../projects/cryogenic-v14/README.en.md) | [Skill ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/ice-motion-design.zip) | 2.17 MB | Six motion rigs, an offline curve viewer and five LUTs | [SHA-256](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/SHA256SUMS.txt) |
 | [magical, very magical world 片段测试](../projects/iris-vii-r13/README.en.md) | [Project ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Source.zip) | 88.9 MB | Source, plates, three skills and an offline viewer | [SHA-256](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/SHA256SUMS.txt) |
 | [magical, very magical world 片段测试](../projects/iris-vii-r13/README.en.md) | [Silent MP4](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-silent.mp4) | 43.6 MB | 38.7 seconds, 1920 × 1080 at 30 fps | [SHA-256](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/SHA256SUMS.txt) |
 | [magical, very magical world 片段测试](../projects/iris-vii-r13/README.en.md) | [Cover ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Covers.zip) | 19.9 MB | 16∶9 and 4∶3 PNGs and JPEGs | [SHA-256](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/SHA256SUMS.txt) |
@@ -21,11 +25,11 @@ Choose a file to download it or a project title for setup notes. Keep the folder
 | [Camellia Song Design Studies](../projects/camellia-wallpapers/README.md#english) | [Wallpaper ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/camellia-wallpapers/camellia-wallpapers.zip) | 12.3 MB | Five 1600 × 900 PNGs | — |
 | [Camellia Song Design Studies](../projects/camellia-wallpapers/README.md#english) | [Round 18 ZIP](projects/round-18-design-studies.zip?raw=true) | 7.28 MB | Four track visuals and one light core study | [SHA-256](projects/SHA256SUMS.txt) |
 
-The R13 checksum file covers its four assets. The Camellia checksum file covers only the Round 18 archive.
+The V14 and R13 checksum files each cover the four assets of that release. The Camellia checksum file covers only the Round 18 archive.
 
 ## Skills
 
-[Selection and installation](../skills/README.en.md) · [SHA-256 for all seven packages](skills/SHA256SUMS.txt)
+[Selection and installation](../skills/README.en.md) · [SHA-256 for all eight packages](skills/SHA256SUMS.txt)
 
 | Skill | Package | Size | Typical output |
 | --- | --- | --- | --- |
@@ -36,6 +40,7 @@ The R13 checksum file covers its four assets. The Camellia checksum file covers 
 | [design-constructed-collage](../skills/design-constructed-collage/SKILL.md) | [design-constructed-collage.zip](skills/design-constructed-collage.zip?raw=true) | 49.0 KB | Still layouts, alternate formats and layered artwork |
 | [compose-graphic-motion](../skills/compose-graphic-motion/SKILL.md) | [compose-graphic-motion.zip](skills/compose-graphic-motion.zip?raw=true) | 42.8 KB | Layer timing, keyframes and preview clips |
 | [direct-rhythm-pv](../skills/direct-rhythm-pv/SKILL.md) | [direct-rhythm-pv.zip](skills/direct-rhythm-pv.zip?raw=true) | 59.3 KB | A storyboard, musical cut points and camera plan |
+| [ice-motion-design](../skills/ice-motion-design/SKILL.md) | [ice-motion-design.zip](skills/ice-motion-design.zip?raw=true) | 2.17 MB | CSV tracks, AE nulls and five LUTs |
 
 Each package includes the instructions from its release. Select a skill name for the latest text. The wallpaper release contains an older chrome light core package with the same filename.
 
