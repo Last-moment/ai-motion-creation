@@ -1,0 +1,14 @@
+# Keep all project bytes stable across platforms and archive checks.
+* -text whitespace=cr-at-eol
+*.png binary
+*.jpg binary
+*.psd binary
+*.mp4 binary
+*.otf binary
+*.ttf binary
+
+# Preserve upstream license text and the final subtitle separator.
+art/fonts/**/OFL.txt whitespace=cr-at-eol,-blank-at-eol
+edit/*.srt whitespace=cr-at-eol,-blank-at-eof
+# Generated 33-cube tables are consumed as whole assets.
+*.cube -diff

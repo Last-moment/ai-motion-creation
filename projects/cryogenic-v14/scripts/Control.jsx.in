@@ -1,0 +1,132 @@
+// Cryogenic V14 | 30 fps | independent XY and zoom carriers | no third-party plug-ins
+(function main(){
+ var data=/*__TRACKS__*/;
+ var base=new File($.fileName).parent.fsName, fps=30, cache={}, bins,items,root,rigs,plates;
+ function file(name){
+  var path=name;
+  if (name.indexOf("Parts/")===0) path="../Cels/"+name;
+  if (name.indexOf("Plates/")===0) {
+   var leaf=name.substr(7);
+   path="../../art/"+((leaf==="blue.png" || leaf==="stride.png" || leaf==="plunge.png")?"layers/":"")+leaf;
+  }
+  return new File(base+"/"+path);
+ }
+ var names=["film.mp4","Plates/blue.png","Plates/daybreak.png","Plates/stride.png","Plates/firmament.png","Plates/abyss.png"];
+ var i;
+ for(i=0;i<data.cels.length;i++)names.push("Parts/"+data.cels[i].asset);
+ for(i=0;i<names.length;i++)if(!file(names[i]).exists)throw Error("Missing "+names[i]);
+ function src(name){
+  if(!cache[name]){
+   var m=app.project.importFile(new ImportOptions(file(name)));
+   m.parentFolder=plates;cache[name]=m;
+  }return cache[name];
+ }
+ function cp(name,n,dir,w,h){
+  var c=items.addComp(name,w||1920,h||1080,1,n/fps,fps);
+  c.parentFolder=dir;c.bgColor=[.027,.057,.13];c.displayStartTime=0;return c;
+ }
+ function prop(l,name){return l.property("ADBE Transform Group").property("ADBE "+name);}
+ function zero(l){prop(l,"Anchor Point").setValue([0,0]);prop(l,"Position").setValue([0,0]);prop(l,"Scale").setValue([100,100]);}
+ function nil(c,name,color){var l=c.layers.addNull(c.duration);l.name=name;l.label=color;zero(l);return l;}
+ function keys(p,arr,spatial){
+  var times=[],j;
+  for(j=0;j<arr.length;j++)times.push(j/fps);
+  p.setValuesAtTimes(times,arr);
+  for(j=1;j<=arr.length;j++){
+   p.setInterpolationTypeAtKey(j,KeyframeInterpolationType.LINEAR,KeyframeInterpolationType.LINEAR);
+   if(spatial){
+    p.setSpatialAutoBezierAtKey(j,false);
+    p.setSpatialContinuousAtKey(j,false);
+    p.setSpatialTangentsAtKey(j,[0,0],[0,0]);
+   }
+  }
+ }
+ function body(n){
+  var c=cp("C05 • 12 pieces",n,rigs,2848,1600),j,m,l;
+  for(j=data.cels.length-1;j>=0;j--){
+   m=data.cels[j];l=c.layers.add(src("Parts/"+m.asset));l.name=m.name;
+   prop(l,"Anchor Point").setValue([m.pivot[0]-m.rect[0],m.pivot[1]-m.rect[1]]);
+   prop(l,"Position").setValue(m.pivot);l.label=8;
+  }return c;
+ }
+ function mask(l,rects){
+  if(!rects.length)return;
+  var m=l.property("ADBE Mask Parade").addProperty("ADBE Mask Atom");
+  m.name=rects.length===1?"Fixed gate":"Aperture";
+  var p=m.property("ADBE Mask Shape"),k,r,q;
+  for(k=0;k<rects.length;k++){
+   r=rects[k];q=new Shape();q.closed=true;
+   q.vertices=[[r[0],r[1]],[r[2],r[1]],[r[2],r[3]],[r[0],r[3]]];
+   q.inTangents=q.outTangents=[[0,0],[0,0],[0,0],[0,0]];
+   if(rects.length===1)p.setValue(q);else p.setValueAtTime(k/fps,q);
+  }
+ }
+ function mount(c,a,n){
+  var l=c.layers.add(a.id==="plunge"?body(n):src("Plates/"+a.src+".png")),j,v,X=[],Z=[],B=[];
+  var xy=nil(c,"XY   "+a.id,10),z=nil(c,"Z   "+a.id,14);
+  l.name=a.id;z.parent=xy;zero(z);l.parent=z;zero(l);prop(l,"Anchor Point").setValue(a.pivot);
+  prop(l,"Opacity").setValue(a.keys[0][4]);
+  for(j=0;j<n;j++){v=a.keys[j];X.push([v[0],v[1]]);Z.push([v[2],v[3]]);B.push(v[5]);}
+  keys(prop(xy,"Position"),X,true);keys(prop(z,"Scale"),Z,false);
+  var fx=l.property("ADBE Effect Parade");
+  if(fx.canAddProperty("ADBE Gaussian Blur 2")&&Math.max.apply(null,B)>.001){
+   var blur=fx.addProperty("ADBE Gaussian Blur 2");
+   keys(blur.property(1),B,false);
+  }
+ }
+ function build(g){
+  var c=cp("C"+g.id+"  |  "+g.name,g.count,root),i,j,b,s,l,ref;
+  c.comment="V14 F"+g.start+" - "+(g.start+g.count-1)+"  •  camera blocking";
+  for(i=0;i<g.bands.length;i++){
+   b=g.bands[i];s=cp(g.id+"  /  "+b.name,g.count,rigs);
+   for(j=0;j<b.planes.length;j++)mount(s,b.planes[j],g.count);
+   l=c.layers.add(s);l.name=b.name;prop(l,"Opacity").setValue(b.opacity);mask(l,b.crop);
+  }
+  ref=c.layers.add(src("film.mp4"));ref.name="REFERENCE • V14 / toggle eye";ref.startTime=-g.start/fps;ref.inPoint=0;ref.outPoint=g.count/fps;
+  ref.guideLayer=true;ref.enabled=false;ref.audioEnabled=false;ref.label=1;
+  return c;
+ }
+ function c03(){
+  var c=cp("C03  |  HOPES",45,root),a=data.carrier,xy=[],z=[],delta=[],dz=[],roll=[],i;
+  var ref=c.layers.add(src("film.mp4"));ref.startTime=-50/30;ref.inPoint=0;ref.outPoint=c.duration;ref.audioEnabled=false;
+  for(i=0;i<a.length;i++){xy.push(a[i][0]);z.push(a[i][1]);delta.push(a[i][2]);dz.push(a[i][3]);roll.push(a[i][4]);}
+  var glass=nil(c,"XY + R  /  wing centre (500 px)",10);
+  keys(prop(glass,"Position"),xy,true);keys(prop(glass,"Scale"),z,false);
+  var head=nil(c,"HOPES  /  scale and bank",14);
+  prop(head,"Position").setValue([765,574]);keys(prop(head,"Scale"),dz,false);keys(prop(head,"Rotate Z"),roll,false);
+  var local=nil(c,"HOPES  /  local offset",10);local.parent=head;zero(local);
+  keys(prop(local,"Position"),delta,true);
+  c.comment="F050–094. Attach an artwork layer at local -765, -574 for the full HD print. The film below the nulls is a reference.";
+  return c;
+ }
+ function c04(){
+  var c=cp("C04  |  BROKEN",67,rigs), ref=c.layers.add(src("film.mp4"));
+  ref.startTime=-95/fps;ref.inPoint=0;ref.outPoint=c.duration;ref.audioEnabled=false;ref.locked=true;
+  var p=nil(c,"Type / master",10), a=data.domes, i,j,values, ch;
+  function tracks(n){var v=[];for(var k=0;k<a.length;k++)v.push(a[k][n]);return v;}
+  keys(prop(p,"Position"),tracks(0),true);keys(prop(p,"Scale"),tracks(1),false);
+  keys(prop(p,"Rotate Z"),tracks(2),false);
+  var names=["Resounding / baseline","O / centre","K / stem","domes / optical centre"];
+  for(j=0;j<names.length;j++){
+    ch=nil(c,names[j],14);ch.parent=p;zero(ch);
+    prop(ch,"Rotate Z").setValue(0);
+    keys(prop(ch,"Position"),tracks(j+3),true);
+  }
+  c.comment="F095–161. Parent position, scale and bank plus four child anchors. Footage is an independent reference.";
+  return c;
+ }
+ app.beginUndoGroup("Cryogenic V14 | Camera studies");
+ try{
+  if(!app.project)app.newProject();items=app.project.items;root=items.addFolder("CRYOGENIC  /  V14");
+  plates=items.addFolder("Artwork");plates.parentFolder=root;rigs=items.addFolder("Controls");rigs.parentFolder=root;
+  var timeline=cp("00  |  Cryogenic V14",data.frames,root),movie=timeline.layers.add(src("film.mp4")),g,c,l;
+  movie.name="Film • audio on";movie.locked=true;
+  for(i=0;i<data.groups.length;i++){
+   g=data.groups[i];c=build(g);l=timeline.layers.add(c);
+   l.startTime=g.start/fps;l.inPoint=g.start/fps;l.outPoint=(g.start+g.count)/fps;
+   l.name="C"+g.id+" • enable to inspect the camera";l.enabled=false;l.audioEnabled=false;
+  }
+  c03();c04();
+  timeline.openInViewer();
+ }finally{app.endUndoGroup();}
+})();

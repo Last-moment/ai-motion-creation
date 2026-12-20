@@ -1,9 +1,13 @@
 # 星を配る日 · 两种画幅的片尾印版
 
-[中文](../README.md) · [English](../README.en.md) · [封面脚本 / Print script](../project/covers13.py)
+[项目说明](../README.md) · [Project notes](../README.en.md)　｜　[封面脚本 / Print script](../project/covers13.py)
+
+对照两种画幅的版面和输出规格，按需调整参数并重新出图。
+
+Compare the two layouts and output sizes before adjusting the print settings.
 
 | 16∶9 | 4∶3 |
-|:--:|:--:|
+| :---: | :---: |
 | [![16∶9 横版](../covers/IRIS-VII-R13-16x9.jpg)](../covers/IRIS-VII-R13-16x9.jpg) | [![4∶3 窄版](../covers/IRIS-VII-R13-4x3.jpg)](../covers/IRIS-VII-R13-4x3.jpg) |
 | 3840 × 2160 PNG · 1920 × 1080 JPEG | 2880 × 2160 PNG · 1440 × 1080 JPEG |
 
@@ -13,11 +17,14 @@ The last shot starts at F1126. The two layouts use the scene at F1169, not an up
 
 ## 重新出图 / Reprint
 
-在仓库根目录运行。The default output is a sibling directory of the checkout.
+在工程目录用 PowerShell 执行。以下命令把原图和预览分别写入不同目录。
 
-```shell
-python project/covers13.py --height 2160 --scale 2 --out ../IRIS_R13_PRINTS/png
-python project/covers13.py --height 1080 --scale 2 --out ../IRIS_R13_PRINTS/web
+Run these PowerShell commands in the project folder to keep the full-size prints and previews in separate folders.
+
+```powershell
+$covers = (Get-Item -Path "./project/covers*.py").FullName
+python $covers --height 2160 --scale 2 --out ../iris-output/covers/png
+python $covers --height 1080 --scale 2 --out ../iris-output/covers/web
 ```
 
 各次输出同名 PNG。需要同时保留两套时，分别指定不同的 `--out`。高度不超过 1080 时还会输出 JPEG。可指定 `--ratio 16x9` 或 `--ratio 4x3`。显存不足时先试 1080，再降低超采样倍数。
@@ -29,7 +36,7 @@ Choose separate output directories with `--out` to keep both sets. At up to 1080
 修改 `PRINTS` 中的两组参数。绘图板高 1080，横版从 x=0 起算，窄版窗口从 x=240 起算。下表坐标已经换算至各自画幅内。The positions below refer to the visible print window. The compact layout subtracts 240 units from the drawing-board x coordinate.
 
 | 元件 / Group | 16∶9 | 4∶3 |
-|---|---:|---:|
+| --- | ---: | ---: |
 | 花心 / Pearl | 960, 516 | 720, 510 |
 | 花眼绘制跨度 / Eye span | 1448 | 1252 |
 | 印记弧半径 / Arc radii | 622 × 384 | 541 × 335 |

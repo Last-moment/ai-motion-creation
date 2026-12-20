@@ -1,0 +1,7 @@
+numpy==2.3.5
+scipy==1.17.0
+skia-python==144.0.post2
+pybind11==3.1.0
+fontTools==4.69.1
+opencv-python-headless==4.13.0.92
+Pillow==13.0.0

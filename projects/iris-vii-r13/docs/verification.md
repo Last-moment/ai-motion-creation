@@ -1,6 +1,10 @@
 # 核验记录 / Reproduction checks
 
-[首页](../README.md) · [Home](../README.en.md) · [编辑入口 / Edit](editing.md)
+[项目说明](../README.md) · [Project notes](../README.en.md)　｜　[制作笔记 / Editing notes](editing.md)
+
+以下记录涵盖成片的时间基准、母版复现和入场对照。
+
+These checks cover the published timeline, master reproduction and entrance comparison.
 
 ## 时间与画面 / Timeline
 
@@ -15,22 +19,22 @@ The released silent cut contains 1,161 native H.264 samples at 30 fps. Removing 
 
 ## 母版复现 / Master reproduction
 
-第一轮从工程 F0 开始连续绘制，1156/1170 帧与母版指纹一致，差异位于 F795–808。原有分段路径从 F795 新开渲染任务，公开工程已将这个起点写进 [render.py](../project/render.py)。该任务按当前图层重新渲染，在主渲染启动前退出。不会从发行视频补帧。
+**连续渲染**从工程 F0 开始，1156/1170 帧与母版指纹一致，差异位于 F795–808。原有分段路径从 F795 新开渲染任务，公开工程已将这个起点写进 [render.py](../project/render.py)。该任务按当前图层重新渲染，在主渲染启动前退出。不会从发行视频补帧。
 
-第二轮从新解压的工程运行 `all`。上述 14 帧全部与基准一致。1170 帧中 F348 有两个像素单通道相差至多 4/255，位于 y=231，x=593 和 596。单帧、连同前后帧、重复取帧复查均与基准吻合。导出的无声 H.264 视频为 9,010,053 bit/s，1161 帧时间和逐帧解码检查通过。
+**全流程复验**使用新解压的工程运行 `all`。上述 14 帧全部与基准一致。1170 帧中 F348 有两个像素单通道相差至多 4/255，位于 y=231，x=593 和 596。单帧、连同前后帧、重复取帧复查均与基准吻合。导出的无声 H.264 视频为 9,010,053 bit/s，1161 帧时间和逐帧解码检查通过。
 
-第三轮在另一个干净目录解压与公开版完全相同的工程文件，执行 `python project/make13.py master`。**1170/1170 个 RGB 指纹及逐帧采样数全部吻合**。这是本机的一次完整重现。不同驱动和独立取帧的结果仍应实测。压片会重新分配码率，局部色点数量和文件散列不作为跨编码器的恒定值。
+**单独复验母版**时，在另一个干净目录解压与公开版完全相同的工程文件，单独执行 `master`。**1170/1170 个 RGB 指纹及逐帧采样数全部吻合**。这是本机的一次完整重现。不同驱动和独立取帧的结果仍应实测。压片会重新分配码率，局部色点数量和文件散列不作为跨编码器的恒定值。
 
-**The third clean master matched all 1,170 reference RGB hashes and the sampling schedule.** This was measured on the production machine. It does not guarantee byte identity on other platforms.
+**The standalone master render matched all 1,170 reference RGB hashes and the sampling schedule.** This was measured on the production machine. It does not guarantee byte identity on other platforms.
 
-The first continuous build differed in the 14 frames around the lion entry. The current renderer starts that scene in a separate sequential run. All 14 matched the original RGB hashes in the next clean build. The second complete run had a two-pixel variation on F348. Three local rechecks of F348 matched the reference. Re-encoding with rate control can change many compressed frames even when RGB differences are very small. For the original compressed samples use the separate silent screening copy.
+The continuous build differed in the 14 frames around the lion entry. The current renderer starts that scene in a separate sequential run. All 14 matched the original RGB hashes in the next clean build. The full pipeline run showed a two-pixel variation on F348. Three local rechecks of F348 matched the reference. Re-encoding with rate control can change many compressed frames even when RGB differences are very small. For the original compressed samples use the separate silent screening copy.
 
 ## 改稿的证据 / Reading the edit
 
 [快入表](../project/checks/R13/fast-entry.csv) 与 [定剪表](../project/checks/R13/hinge.csv) 来自同一镜头的两个进场版本。比较的是逐帧投影。两版遮罩开口逐行相符，F1077 起被追踪的五列位置一致。颜色取样来自各自成片，受遮挡与压缩影响。
 
 | 层 / Layer | 取峰区间 / Window | 快入 / Trial | 定剪 / Final | 峰值变化 / Peak change |
-|---|---|---:|---:|---:|
+| --- | --- | ---: | ---: | ---: |
 | 折角 / Fold | F1055–1062 | 442.33 @ F1058 | 343.96 @ F1057 | −22.24% |
 | 花心 / Iris | F1057–1066 | 251.06 @ F1060 | 164.30 @ F1058 | −34.56% |
 | 题签横轴 / Label X | F1056–1065 | 210.49 @ F1059 | 163.50 @ F1059 | −22.32% |

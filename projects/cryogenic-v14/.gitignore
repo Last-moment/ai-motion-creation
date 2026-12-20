@@ -1,0 +1,11 @@
+/.cache/
+/venv/
+/output/*
+!/output/Cels/
+!/output/Control/
+!/output/Looks/
+/output/Control/*.aep
+/output/Control/Adobe After Effects Auto-Save/
+*.so
+*.o
+*.dll

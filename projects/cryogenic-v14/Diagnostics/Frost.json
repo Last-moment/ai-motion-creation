@@ -1,0 +1,443 @@
+{
+  "test": "Fixed ramp and swatch, separate shader passes, before grading. RGB MAE in 8-bit code values. Alpha remains unchanged.",
+  "samples": [
+    {
+      "frame": 486,
+      "glass": 0.0,
+      "type": 0.0,
+      "correlation": 1.0
+    },
+    {
+      "frame": 487,
+      "glass": 0.0007,
+      "type": 0.0,
+      "correlation": 1.0
+    },
+    {
+      "frame": 488,
+      "glass": 0.0047,
+      "type": 0.0,
+      "correlation": 0.999998
+    },
+    {
+      "frame": 489,
+      "glass": 0.0146,
+      "type": 0.0,
+      "correlation": 0.99999
+    },
+    {
+      "frame": 490,
+      "glass": 0.0335,
+      "type": 0.0002,
+      "correlation": 0.999964
+    },
+    {
+      "frame": 491,
+      "glass": 0.0655,
+      "type": 0.0003,
+      "correlation": 0.999901
+    },
+    {
+      "frame": 492,
+      "glass": 0.1149,
+      "type": 0.0007,
+      "correlation": 0.999771
+    },
+    {
+      "frame": 493,
+      "glass": 0.1878,
+      "type": 0.0012,
+      "correlation": 0.999535
+    },
+    {
+      "frame": 494,
+      "glass": 0.2895,
+      "type": 0.0022,
+      "correlation": 0.999139
+    },
+    {
+      "frame": 495,
+      "glass": 0.426,
+      "type": 0.0038,
+      "correlation": 0.998517
+    },
+    {
+      "frame": 496,
+      "glass": 0.603,
+      "type": 0.0064,
+      "correlation": 0.99759
+    },
+    {
+      "frame": 497,
+      "glass": 0.8254,
+      "type": 0.0105,
+      "correlation": 0.996273
+    },
+    {
+      "frame": 498,
+      "glass": 1.0971,
+      "type": 0.0167,
+      "correlation": 0.994489
+    },
+    {
+      "frame": 499,
+      "glass": 1.4212,
+      "type": 0.0258,
+      "correlation": 0.992153
+    },
+    {
+      "frame": 500,
+      "glass": 1.8014,
+      "type": 0.0394,
+      "correlation": 0.989185
+    },
+    {
+      "frame": 501,
+      "glass": 2.2395,
+      "type": 0.0589,
+      "correlation": 0.985539
+    },
+    {
+      "frame": 502,
+      "glass": 2.7378,
+      "type": 0.0866,
+      "correlation": 0.981185
+    },
+    {
+      "frame": 503,
+      "glass": 3.2958,
+      "type": 0.1256,
+      "correlation": 0.976123
+    },
+    {
+      "frame": 504,
+      "glass": 3.9112,
+      "type": 0.18,
+      "correlation": 0.970392
+    },
+    {
+      "frame": 505,
+      "glass": 4.5808,
+      "type": 0.2514,
+      "correlation": 0.964035
+    },
+    {
+      "frame": 506,
+      "glass": 5.2962,
+      "type": 0.3449,
+      "correlation": 0.957175
+    },
+    {
+      "frame": 507,
+      "glass": 6.0495,
+      "type": 0.4631,
+      "correlation": 0.949942
+    },
+    {
+      "frame": 508,
+      "glass": 6.8319,
+      "type": 0.6083,
+      "correlation": 0.942453
+    },
+    {
+      "frame": 509,
+      "glass": 7.6344,
+      "type": 0.7822,
+      "correlation": 0.934802
+    },
+    {
+      "frame": 510,
+      "glass": 8.4466,
+      "type": 0.9877,
+      "correlation": 0.927123
+    },
+    {
+      "frame": 511,
+      "glass": 9.2607,
+      "type": 1.2266,
+      "correlation": 0.919528
+    },
+    {
+      "frame": 512,
+      "glass": 10.0677,
+      "type": 1.5023,
+      "correlation": 0.912078
+    },
+    {
+      "frame": 513,
+      "glass": 10.8598,
+      "type": 1.8163,
+      "correlation": 0.904881
+    },
+    {
+      "frame": 514,
+      "glass": 11.6319,
+      "type": 2.1723,
+      "correlation": 0.897974
+    },
+    {
+      "frame": 515,
+      "glass": 12.3783,
+      "type": 2.5719,
+      "correlation": 0.89141
+    },
+    {
+      "frame": 516,
+      "glass": 13.0961,
+      "type": 3.0157,
+      "correlation": 0.885215
+    },
+    {
+      "frame": 517,
+      "glass": 13.7814,
+      "type": 3.5051,
+      "correlation": 0.879379
+    },
+    {
+      "frame": 518,
+      "glass": 14.4334,
+      "type": 4.0372,
+      "correlation": 0.873946
+    },
+    {
+      "frame": 519,
+      "glass": 15.0484,
+      "type": 4.612,
+      "correlation": 0.868904
+    },
+    {
+      "frame": 520,
+      "glass": 15.6264,
+      "type": 5.2236,
+      "correlation": 0.864288
+    },
+    {
+      "frame": 521,
+      "glass": 16.1666,
+      "type": 5.8725,
+      "correlation": 0.860031
+    },
+    {
+      "frame": 522,
+      "glass": 16.6704,
+      "type": 6.5468,
+      "correlation": 0.856093
+    },
+    {
+      "frame": 523,
+      "glass": 17.1423,
+      "type": 7.2452,
+      "correlation": 0.852424
+    },
+    {
+      "frame": 524,
+      "glass": 17.5848,
+      "type": 7.9585,
+      "correlation": 0.848971
+    },
+    {
+      "frame": 525,
+      "glass": 18.002,
+      "type": 8.681,
+      "correlation": 0.845668
+    },
+    {
+      "frame": 526,
+      "glass": 18.3986,
+      "type": 9.4002,
+      "correlation": 0.842509
+    },
+    {
+      "frame": 527,
+      "glass": 18.7758,
+      "type": 10.1152,
+      "correlation": 0.839469
+    },
+    {
+      "frame": 528,
+      "glass": 19.1375,
+      "type": 10.816,
+      "correlation": 0.836537
+    },
+    {
+      "frame": 529,
+      "glass": 19.4879,
+      "type": 11.4979,
+      "correlation": 0.833729
+    },
+    {
+      "frame": 530,
+      "glass": 19.8268,
+      "type": 12.157,
+      "correlation": 0.831022
+    },
+    {
+      "frame": 531,
+      "glass": 20.1574,
+      "type": 12.7856,
+      "correlation": 0.828419
+    },
+    {
+      "frame": 532,
+      "glass": 20.4806,
+      "type": 13.3818,
+      "correlation": 0.82589
+    },
+    {
+      "frame": 533,
+      "glass": 20.7955,
+      "type": 13.9412,
+      "correlation": 0.823453
+    },
+    {
+      "frame": 534,
+      "glass": 21.1055,
+      "type": 14.462,
+      "correlation": 0.821044
+    },
+    {
+      "frame": 535,
+      "glass": 21.4088,
+      "type": 14.9414,
+      "correlation": 0.818671
+    },
+    {
+      "frame": 536,
+      "glass": 21.707,
+      "type": 15.3765,
+      "correlation": 0.816297
+    },
+    {
+      "frame": 537,
+      "glass": 21.9994,
+      "type": 15.7694,
+      "correlation": 0.813916
+    },
+    {
+      "frame": 538,
+      "glass": 22.2868,
+      "type": 16.1149,
+      "correlation": 0.811511
+    },
+    {
+      "frame": 539,
+      "glass": 22.5691,
+      "type": 16.4165,
+      "correlation": 0.809091
+    },
+    {
+      "frame": 540,
+      "glass": 22.8463,
+      "type": 16.6716,
+      "correlation": 0.806649
+    },
+    {
+      "frame": 541,
+      "glass": 23.118,
+      "type": 16.8842,
+      "correlation": 0.804169
+    },
+    {
+      "frame": 542,
+      "glass": 23.3824,
+      "type": 17.0573,
+      "correlation": 0.80166
+    },
+    {
+      "frame": 543,
+      "glass": 23.6368,
+      "type": 17.1923,
+      "correlation": 0.799138
+    },
+    {
+      "frame": 544,
+      "glass": 23.8821,
+      "type": 17.2948,
+      "correlation": 0.796603
+    },
+    {
+      "frame": 545,
+      "glass": 24.118,
+      "type": 17.3684,
+      "correlation": 0.794078
+    },
+    {
+      "frame": 546,
+      "glass": 24.3444,
+      "type": 17.4194,
+      "correlation": 0.791525
+    },
+    {
+      "frame": 547,
+      "glass": 24.5608,
+      "type": 17.4512,
+      "correlation": 0.788985
+    },
+    {
+      "frame": 548,
+      "glass": 24.7699,
+      "type": 17.4692,
+      "correlation": 0.786436
+    },
+    {
+      "frame": 549,
+      "glass": 24.9713,
+      "type": 17.4777,
+      "correlation": 0.783888
+    },
+    {
+      "frame": 550,
+      "glass": 25.1676,
+      "type": 17.4809,
+      "correlation": 0.781333
+    },
+    {
+      "frame": 551,
+      "glass": 25.3598,
+      "type": 17.4819,
+      "correlation": 0.778787
+    },
+    {
+      "frame": 552,
+      "glass": 25.5495,
+      "type": 17.4822,
+      "correlation": 0.776257
+    },
+    {
+      "frame": 553,
+      "glass": 25.7371,
+      "type": 17.4822,
+      "correlation": 0.773712
+    },
+    {
+      "frame": 554,
+      "glass": 25.9234,
+      "type": 17.4822,
+      "correlation": 0.771199
+    },
+    {
+      "frame": 555,
+      "glass": 26.1099,
+      "type": 17.4822,
+      "correlation": 0.768671
+    },
+    {
+      "frame": 556,
+      "glass": 26.295,
+      "type": 17.4822,
+      "correlation": 0.766148
+    },
+    {
+      "frame": 557,
+      "glass": 26.4798,
+      "type": 17.4822,
+      "correlation": 0.763649
+    },
+    {
+      "frame": 558,
+      "glass": 26.6648,
+      "type": 17.4822,
+      "correlation": 0.761137
+    }
+  ]
+}

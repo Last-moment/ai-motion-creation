@@ -1,0 +1,98 @@
+[
+  {
+    "f": 18,
+    "cut": 18,
+    "name": "蝶翼显影",
+    "source": "foil",
+    "pair": "C01 → C02",
+    "side": "入场"
+  },
+  {
+    "f": 49,
+    "cut": 50,
+    "name": "折翼",
+    "source": "fold",
+    "pair": "C02 → C03",
+    "side": "收尾"
+  },
+  {
+    "f": 95,
+    "cut": 95,
+    "name": "刀口分光",
+    "source": "star",
+    "pair": "C03 → C04",
+    "side": "入场"
+  },
+  {
+    "f": 162,
+    "cut": 162,
+    "name": "水面底片",
+    "source": "bath",
+    "pair": "C04 → C05",
+    "side": "入场"
+  },
+  {
+    "f": 250,
+    "cut": 250,
+    "name": "显像断层",
+    "source": "column",
+    "pair": "C05 → C06",
+    "side": "入场"
+  },
+  {
+    "f": 298,
+    "cut": 299,
+    "name": "瞳孔退磁",
+    "source": "strip",
+    "pair": "C06 → C07",
+    "side": "收尾"
+  },
+  {
+    "f": 360,
+    "cut": 361,
+    "name": "虹膜开缝",
+    "source": "slit",
+    "pair": "C07 → C08",
+    "side": "收尾"
+  },
+  {
+    "f": 416,
+    "cut": 417,
+    "name": "鞋底的反写",
+    "source": "mirror",
+    "pair": "C08 → C09",
+    "side": "收尾"
+  },
+  {
+    "f": 485,
+    "cut": 486,
+    "name": "瞳孔暗房",
+    "source": "slot",
+    "pair": "C09 → C10",
+    "side": "收尾"
+  },
+  {
+    "f": 559,
+    "cut": 559,
+    "name": "字腔消光楔",
+    "source": "gate",
+    "pair": "C10 → C11",
+    "side": "入场"
+  },
+  {
+    "f": 657,
+    "cut": 658,
+    "name": "离心破茧",
+    "source": "plates",
+    "pair": "C11 → C12",
+    "side": "收尾"
+  },
+  {
+    "f": 752,
+    "cut": 753,
+    "name": "蝶粉泪光",
+    "source": "facet",
+    "pair": "C12 → C13",
+    "side": "收尾"
+  }
+]

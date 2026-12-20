@@ -1,6 +1,10 @@
 # 音乐与图版 / Credits
 
-[简体中文](README.md) · [English](README.en.md) · [License](../../LICENSE.md)
+[项目说明](README.md) · [Project notes](README.en.md)　｜　[使用许可 / License](../../LICENSE.md)
+
+本页列出曲目、图版来源和工程包的分发范围。
+
+Music and artwork credits, with a summary of what the project bundle includes.
 
 ## 作品与文件
 
