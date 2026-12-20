@@ -30,15 +30,25 @@ The checksum files for “Cryogenic” and “magical, very magical world” eac
 
 ## Skills
 
-[Selection and installation](../skills/README.en.md) · [SHA-256 for all nine packages](skills/SHA256SUMS.txt)
+[Selection and installation](../skills/README.en.md) · [SHA-256 for all ten packages](skills/SHA256SUMS.txt)
+
+### Graphic design
+
+| Skill | Package | Size | Typical output |
+| --- | --- | --- | --- |
+| [design-visual-tension](../skills/design-visual-tension/SKILL.md) | [design-visual-tension.zip](skills/design-visual-tension.zip?raw=true) | 1.80 MB | Color palettes, 31 comparison exercises and editable SVG studies |
+| [design-chrome-cobalt-light-core](../skills/design-chrome-cobalt-light-core/SKILL.md) | [chrome-light-core.zip](skills/chrome-light-core.zip?raw=true) | 4.70 KB | A key visual with a material and lighting plan |
+| [design-constructed-collage](../skills/design-constructed-collage/SKILL.md) | [design-constructed-collage.zip](skills/design-constructed-collage.zip?raw=true) | 49.1 KB | Still layouts, alternate formats and layered artwork |
+
+The graphic design workbook in `design-visual-tension.zip` loads course frames locally. Course videos and screenshots are excluded.
+
+### Motion design and production
 
 | Skill | Package | Size | Typical output |
 | --- | --- | --- | --- |
 | [motion-design-judgment](../skills/motion-design-judgment/SKILL.md) | [motion-design-judgment.skill](skills/motion-design-judgment.skill?raw=true) | 71.8 KB | Review notes with frame references and checks |
 | [longscroll-collage-motion](../skills/longscroll-collage-motion/SKILL.md) | [longscroll-collage-motion.skill](skills/longscroll-collage-motion.skill?raw=true) | 3.80 KB | A scroll overview, viewport plan and seam checks |
 | [ae-motion-craft](../skills/ae-motion-craft/SKILL.md) | [ae-motion-craft.skill](skills/ae-motion-craft.skill?raw=true) | 84.0 KB | Editable compositions, render checks and collected assets |
-| [design-chrome-cobalt-light-core](../skills/design-chrome-cobalt-light-core/SKILL.md) | [chrome-light-core.zip](skills/chrome-light-core.zip?raw=true) | 4.70 KB | A key visual with a material and lighting plan |
-| [design-constructed-collage](../skills/design-constructed-collage/SKILL.md) | [design-constructed-collage.zip](skills/design-constructed-collage.zip?raw=true) | 49.1 KB | Still layouts, alternate formats and layered artwork |
 | [compose-graphic-motion](../skills/compose-graphic-motion/SKILL.md) | [compose-graphic-motion.zip](skills/compose-graphic-motion.zip?raw=true) | 43.6 KB | Layer timing, keyframes and preview clips |
 | [direct-rhythm-pv](../skills/direct-rhythm-pv/SKILL.md) | [direct-rhythm-pv.zip](skills/direct-rhythm-pv.zip?raw=true) | 60.2 KB | A storyboard, musical cut points and camera plan |
 | [ice-motion-design](../skills/ice-motion-design/SKILL.md) | [ice-motion-design.zip](skills/ice-motion-design.zip?raw=true) | 2.17 MB | CSV tracks, AE nulls and five LUTs |

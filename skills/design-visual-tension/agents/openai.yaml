@@ -1,0 +1,4 @@
+interface:
+  display_name: "平面设计 · 色彩、构图与视觉动线"
+  short_description: "为海报、封面和广告选配色与构图，安排阅读顺序，调整重心和视觉张力"
+  default_prompt: "用 $design-visual-tension 为我的展览设计海报，说明构图和配色如何引导视线，检查展期与地点的可读性。"

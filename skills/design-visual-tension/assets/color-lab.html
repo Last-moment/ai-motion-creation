@@ -1,0 +1,153 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>折光 · 色彩与构图练习</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f7f3;color:#1a1b19;font:15px/1.65 Arial,"Microsoft YaHei",sans-serif}main{margin:auto;max-width:1370px;padding:22px 4%}h1,p,h2{margin:0}h1{font-size:37px;letter-spacing:-1.3px;line-height:1.3}header{margin-bottom:20px;border-bottom:1px solid #ccc8be;padding-bottom:18px}header p,small,.fine{color:#60625a;font-size:13px}header p{margin-top:7px}main.embedded{padding:0}.embedded h1{font-size:clamp(32px,3.95vw,56px)}.embedded header{margin-top:0}.grid{display:grid;grid-template-columns:1fr minmax(310px,1.12fr) 1.28fr;gap:clamp(18px,2.8vw,40px)}h2{font-size:16px;font-weight:700;margin-bottom:10px}h2 i{font:italic 19px Georgia,serif;margin-right:8px;color:#a63218}button,select{border:1px solid #c9c8bf;background:none;padding:7px 11px;font:inherit;cursor:pointer;color:inherit;border-radius:0}button:hover,select:hover{border-color:#1a1b19}button[aria-pressed=true],.save{background:#1e1f1c;color:white;border-color:#1e1f1c}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #1e66d4;outline-offset:2px}.row{display:flex;gap:6px;flex-wrap:wrap}.row>*{flex:1;white-space:nowrap;font-size:14px;padding:7px 5px}#wheel{width:100%;display:block;max-width:302px;margin:7px auto 2px}#wheel g[data-i]{cursor:pointer}#wheel g[data-i]:focus-visible path{stroke:#171717;stroke-width:4}select{width:100%;font-size:14px}.sep{border-top:1px solid #ccc8be;margin:17px 0 13px;padding-top:14px}#baseLabel{text-align:center;margin-bottom:8px;font-size:14px}.note{margin-top:11px;font-size:14px}#swatches{display:grid;gap:6px;grid-template-columns:1fr 1fr;margin:12px 0}#swatches button{background:#fff;color:#242421;text-align:left;font-size:12px;line-height:1.4;display:flex;align-items:center;gap:8px;padding:6px;border:2px solid transparent}#swatches button[aria-pressed=true]{border-color:#1e1f1c}#swatches b{width:31px;height:38px;display:block}code,output{font:13px Consolas,monospace}.range{display:flex;align-items:center;gap:8px;font-size:14px;margin:9px 0}.range span{min-width:62px}.range input{flex:1;min-width:0;accent-color:#20221f}.range output{min-width:40px;text-align:right}.art{width:100%;outline:1px solid #0001;outline-offset:-1px}.art svg{display:block;width:100%;height:auto}#preview.gray{filter:grayscale(1)}.tools{margin-top:10px}#roleTitle,#legibility{font-size:14px}#roleTitle{margin-top:10px}.explain{margin:10px 0 0;font-size:13px;color:#5e625b}.artnote{font-size:13px;margin:9px 0}.fine{margin-top:20px;padding-top:12px;border-top:1px solid #ccc8be}
+@media(max-width:1010px){.grid{grid-template-columns:1fr 1fr}.grid section:last-child{grid-column:1/-1;width:min(100%,560px);margin:auto}#wheel{max-width:270px}}
+@media(max-width:625px){.grid{display:flex;flex-direction:column;gap:20px}h1{font-size:29px}.embedded h1{font-size:29px}#wheel{max-width:228px}.row>*{font-size:13px}.grid section:nth-child(2){border-top:1px solid #ccc8be;padding-top:15px}.sep{margin:10px 0;padding-top:12px}.note{font-size:13px}}
+</style></head><body>
+<main><header><h1>让色彩引导视线</h1><p>在色轮上选一个起点，比较六种配色。换构图时保留颜色，就能单独看出位置的影响。</p></header>
+<div class="grid">
+<section><h2><i>1</i>选色轮和主色</h2>
+<div class="row" id="wheels"><button>传统 RYB</button><button>数字 HSV</button></div>
+<svg id="wheel" viewBox="0 0 300 300" aria-label="十二色色轮，点击色块改变主色"></svg>
+<p id="baseLabel"></p>
+<select id="strategy" aria-label="配色方法"></select>
+<p id="why" class="note"></p>
+<p class="explain" id="model"></p>
+</section>
+<section><h2><i>2</i>分配颜色角色</h2>
+<div class="row" id="tones"><button>浅调</button><button>纯调</button><button>深调</button><button>灰调</button></div>
+<div id="swatches"></div>
+<p id="roleTitle"></p>
+<label class="range"><span>饱和度 S</span><input type="range" min="0" max="100" id="sat"><output id="sOut"></output></label>
+<label class="range"><span>明亮度 V</span><input type="range" min="0" max="100" id="val"><output id="vOut"></output></label>
+<div class="row"><button id="reset">恢复色调预设</button><button id="demo">重做片中调绿</button></div>
+<p id="demoNote" class="explain">点上方角色色块单独改 S 和 V。换色调、色轮、主色或方案时重建色组。</p>
+<div class="sep"><h2><i>3</i>确定视觉动线</h2>
+<div id="layouts" class="row" style="display:grid;grid-template-columns:repeat(3,1fr)"><button>垂直</button><button>放射</button><button>交叉</button><button>曲线</button><button>圆弧</button><button>中心纵深</button></div>
+<p id="flow" class="note"></p></div>
+<p id="legibility"></p>
+<p class="explain">读数比较字色和纯底的相对亮度。灰阶预览仅供目检，图形和文字仍需按最终尺寸复核。</p>
+</section>
+<section>
+<div id="preview" class="art"></div>
+<div class="row tools"><button id="gray">灰阶检查</button><button id="json">保存色板</button><button class="save" id="download">保存 SVG</button></div>
+<p class="artnote">海报内容为练习文案。色板保存为 JSON，SVG 保留可编辑文字。灰阶开关只影响预览。</p>
+</section>
+</div>
+<div class="fine">先把宣传内容说清楚，再用颜色强调一个动作。若两块颜色一起抢眼，试着只降低辅色的饱和度，或把点缀色收回到图形中心。把文字放在干净的底上。</div>
+</main><script>
+const $=s=>document.querySelector(s);
+if(window.top!==window.self)$('main').className='embedded'
+const wheels=[
+[[0,14,30,45,60,88,124,178,222,258,286,331],['红','橙红','橙','黄橙','黄','黄绿','绿','蓝绿','蓝','蓝紫','紫','红紫']],
+[[0,30,60,90,120,150,180,210,240,270,300,330],['红','橙','黄','黄绿','绿','春绿','青','天蓝','蓝','蓝紫','品红','玫红']]];
+const combos=[
+['单色 · Monochromatic',[0,0,0,0],'同一色相拉开深浅与纯度。适合安静的作品，注意让形体从底色里分离。'],
+['相似色 · Analogous',[0,-1,1,-1],'从相邻三格取色。中间一色统领，偏暖或偏冷的一端接住焦点。'],
+['互补色 · Complementary',[0,6,6,0],'用正对的一格作为互补色。先缩小它的面积，再决定需要多鲜艳。'],
+['分裂互补 · Split Complementary',[0,5,7,5],'跳过正对色，改用它两边的邻色。一个做支撑，一个只在停顿处出现。'],
+['三元色 · Triadic',[0,4,8,4],'每隔四格取一点。适合多声部内容，避免给三个颜色相同的面积与强度。'],
+['四元色 · Tetradic',[0,2,6,8],'两对互补色构成矩形。选一种做底，其余用于次形、焦点和小范围呼应。']];
+const roles=['主色','辅色','点缀色','呼应色'],toneNames=['浅','纯','深','灰'],profiles=[[[23,98],[48,79],[82,77],[20,62]],[[83,87],[74,98],[89,99],[39,99]],[[85,43],[62,79],[82,100],[32,97]],[[27,32],[27,69],[53,91],[11,84]]];
+const flows=['让一组竖向形体围住中心，先看主体再向下读展期。适合秩序感强的发布与展览。','围绕同一中心改变射线长度，留出标题和日期的安静区域。焦点先聚拢再向外展开。','两股斜线在中心相遇。保持一组连续、另一组较轻，避免交叉处变成摸不清层次的色块。','长短线沿曲线起伏，方向不断变化。让较大的弯折停在焦点，避免把小字也扭成难读的曲线。','让弧线围住一处主体，开口给标题留出余地。外圈决定包围的力度，内圈负责把视线送到圆心。','一层层缩小的框把视线带向远处的小圆。若只记得透视，先减弱最外一层的明暗反差。'];
+let wheel=0,base=8,scheme=2,tone=2,layout=1,role=0,sv=[],demo=-1;
+const angles=()=>combos[scheme][1].map(d=>(d+base+12)%12)
+function hsv(h,s,v){s/=100;v/=100;return '#'+[5,3,1].map(n=>{const k=(n+h/60)%6;return Math.round(255*v*(1-s*Math.max(0,Math.min(k,4-k,1)))).toString(16).padStart(2,'0')}).join('').toUpperCase()}
+function lum(hex){return [1,3,5].map(i=>parseInt(hex.slice(i,i+2),16)/255).map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4).reduce((s,v,i)=>s+v*[.2126,.7152,.0722][i],0)}
+function contrast(c,b){let a=lum(c),z=lum(b);return (Math.max(a,z)+.05)/(Math.min(a,z)+.05)}
+function makeData(){
+let entries=angles().map((i,j)=>{let h=wheels[wheel][0][i],[s,v]=sv[j];return {role:roles[j],h,s,v,hex:hsv(h,s,v)}})
+const bg=entries[0].hex,ink=contrast('#FFFFFF',bg)>contrast('#000000',bg)?'#FFFFFF':'#000000';
+return {wheel:wheel?'HSV':'RYB (approximate digital swatches)',scheme:combos[scheme][0],tone:demo>=0?'讲解示范':sv.some((pair,j)=>pair.some((x,k)=>x!==profiles[tone][j][k]))?'自定义':toneNames[tone],colors:entries,ink,contrast:+contrast(bg,ink).toFixed(2),layout:['垂直','放射','交叉','曲线','圆弧','中心纵深'][layout]}}
+function pressed(sel,idx){Array.from($(sel).children).forEach((b,i)=>b.setAttribute('aria-pressed',i===idx))}
+function bind(sel,fn){Array.from($(sel).children).forEach((b,i)=>b.onclick=()=>fn(i))}
+function circle(x,y,r,c){return '<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'"/>'}
+function colorWheel(){
+const picks=angles();let svg='';
+for(let i=0;i<12;i++){
+let h=wheels[wheel][0][i],sel=picks.includes(i),rot=i*30
+svg+='<g data-i="'+i+'" role="button" aria-label="'+wheels[wheel][1][i]+'" aria-pressed="'+(base===i)+'" tabindex="0" transform="rotate('+rot+' 150 150)"><path d="M114.4 13.6 A141 141 0 0 1 185.6 13.6 L172.2 64.83 A88 88 0 0 0 127.8 64.83Z" fill="'+hsv(h,85,96)+'"/>'
+if(sel)svg+=circle(150,36,base===i?11:8,'#fff')+circle(150,36,base===i?7.5:5,'#131513')
+svg+='</g>'}
+let ids=[...new Set(picks)].sort((a,b)=>a-b)
+if(ids.length>1)svg+='<polygon points="'+ids.map(i=>[150+79*Math.sin(i*Math.PI/6),150-79*Math.cos(i*Math.PI/6)].join(',')).join(' ')+'" stroke="#4d4c47" stroke-width="1.7" fill="none"/>'
+$('#wheel').innerHTML=svg+circle(150,150,32,makeData().colors[0].hex)
+document.querySelectorAll('[data-i]').forEach(g=>{g.onclick=()=>{base=+g.dataset.i;reset()};g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();g.onclick();document.querySelector('[data-i="'+base+'"]').focus()}}})
+$('#baseLabel').textContent=wheels[wheel][1][base]+'　/　数字色相 '+wheels[wheel][0][base]+'°'
+$('#model').textContent=wheel?'数字 HSV 每格 30°。纯蓝 240° 的对面是黄 60°。其他色相按实际 H 加 180°，超过一圈就减去 360°。':'传统红黄蓝按十二个色名等分。蓝对橙，红对绿，黄对紫。转换到屏幕用近似色样，实际 HSV 角度不等分。'
+$('#why').textContent=combos[scheme][2]
+}
+
+function poster(d){
+const [bg,a,b,c]=d.colors.map(x=>x.hex),ink=d.ink
+const txt=(x,y,s,v,anchor='start',w=600,f='Arial, Microsoft YaHei, PingFang SC, sans-serif',sp=0)=>'<text x="'+x+'" y="'+y+'" font-size="'+s+'" text-anchor="'+anchor+'" font-weight="'+w+'" letter-spacing="'+sp+'" font-family="'+f+'" fill="'+ink+'">'+v+'</text>'
+const line=y=>'<path d="M45 '+y+'H755" stroke="'+ink+'" stroke-width="2"/>'
+let svg='<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000"><title>折光 · 光与色彩研究展</title><rect width="800" height="1000" fill="'+bg+'"/>'+txt(43,65,23,'南岸设计馆')+txt(756,65,21,'EXHIBITION   06','end')+line(90)+txt(36,244,151,'折光','start',900,undefined,-7)+txt(754,174,50,'Refraction','end',400,'Georgia, serif')+txt(753,233,25,'光 与 色 彩 研 究 展','end',400)+line(841)+txt(42,930,77,'06.07 — 08.11','start',500,'Georgia, serif',-3)+txt(754,901,24,'西厅  /  二层','end')+txt(754,942,20,'10:00 – 18:00','end')+'<g id="geometry" transform="translate(400 555)">'
+if(layout===1){
+for(let i=0;i<60;i++){
+const length=213+48*Math.cos(i*Math.PI/6),rot=i*6
+svg+='<path fill="'+(i%5===0?c:a)+'" transform="rotate('+rot+')" d="M-3 -90 Q-18 -145 -11 -'+length+' L9 -'+(length-4)+' Q-1 -135 2 -90Z"/>'}
+svg+=circle(0,0,80,b)+circle(0,0,36,bg)+circle(0,0,15,c)
+}else if(layout===0){
+for(let i=-11;i<=11;i++){
+let l=Math.round(85+158*Math.cos(i*Math.PI/24)),x=27*i;
+svg+='<rect x="'+(x-10)+'" y="'+(-l)+'" width="20" height="'+2*l+'" rx="10" fill="'+(i%4===0?c:a)+'"/>'}
+svg+=circle(0,0,91,bg)+circle(0,0,77,b)+circle(0,0,16,c)
+}else if(layout===3){
+for(let i=-10;i<=10;i++){
+ const k=i*11
+ svg+='<path d="M-324 '+(95+k)+' C-90 '+(-470+k)+' 90 '+(470+k)+' 324 '+(-95+k)+'" fill="none" stroke="'+(i%4===0?c:a)+'" stroke-width="7"/>'
+}
+svg+=circle(0,0,83,bg)+circle(0,0,66,b)+circle(0,0,24,c)
+}else if(layout===4){
+for(let i=0;i<11;i++){
+ let r=253-i*15,x=.66*r,y=-Math.sqrt(r*r-x*x);
+ svg+='<path d="M'+x+' '+y+' A'+r+' '+r+' 0 1 1 '+(-x)+' '+y+'" stroke="'+(i%4===0?c:a)+'" stroke-width="10" fill="none" transform="rotate('+((i-5)*5)+')"/>'
+}
+svg+=circle(0,0,90,b)+circle(0,0,31,bg)
+}else if(layout===5){
+for(let i=0;i<13;i++){
+ const r=Math.pow(.87,i),w=612*r,h=484*r,x=63*(1-r)-w/2,y=-38*(1-r)-h/2;
+ svg+='<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="none" stroke="'+(i%4===0?c:a)+'" stroke-width="'+(21*r)+'"/>'
+}
+svg+=circle(52,-32,32,b)
+}else{
+for(let j of [-1,1]){
+svg+='<g transform="rotate('+j*55+')">'
+for(let i=-5;i<=5;i++){
+let h=316-Math.abs(i)*14
+svg+='<rect x="'+(16*i-6)+'" y="'+(-h)+'" width="12" height="'+h*2+'" fill="'+(j===1?a:c)+'"/>'}
+svg+='</g>'}
+svg+=circle(0,0,80,b)+circle(0,0,28,bg)
+}
+return svg+'</g></svg>'}
+function render(){
+const d=makeData();colorWheel()
+pressed('#wheels',wheel);pressed('#tones',demo<0&&d.tone!=='自定义'?tone:-1);pressed('#layouts',layout)
+$('#strategy').value=scheme
+$('#swatches').innerHTML=d.colors.map((r,i)=>'<button aria-pressed="'+(role===i)+'"><b style="background:'+r.hex+'"></b><span>'+r.role+'<br><code>'+r.hex+'</code></span></button>').join('')
+bind('#swatches',i=>{role=i;render();$('#swatches').children[i].focus()})
+$('#roleTitle').textContent='正在调整'+roles[role]+'　H '+d.colors[role].h+'°'
+$('#sat').value=sv[role][0];$('#val').value=sv[role][1]
+$('#sOut').textContent=sv[role][0]+'%';$('#vOut').textContent=sv[role][1]+'%'
+$('#flow').textContent=flows[layout]
+$('#preview').innerHTML=poster(d)
+$('#legibility').textContent='文字 '+d.ink+'　对比度 '+d.contrast.toFixed(2)+'∶1'
+$('#demoNote').textContent=demo<0?'点击色块单独改 S 和 V。切换方案会重建色组。预设名称指主色，辅色和点缀色可另调。':(['第一步　选 H 90°、S 100、V 30 的浓绿。','第二步　只把 S 降到 20，绿色柔和但偏暗。','第三步　保持 S 20，将 V 提到 55。'][demo]+' 片中数值只用于主色。')
+$('#demo').textContent=['下一步 · 降饱和','下一步 · 提亮','再看一次'][demo]||'重做片中调绿'
+}
+function reset(){demo=-1;role=0;sv=profiles[tone].map(p=>p.slice());render()}
+$('#strategy').innerHTML=combos.map((c,i)=>'<option value="'+i+'">'+c[0]+'</option>').join('')
+$('#strategy').onchange=e=>{scheme=+e.target.value;reset()}
+bind('#wheels',i=>{wheel=i;reset()});bind('#tones',i=>{tone=i;reset()});bind('#layouts',i=>{layout=i;render()})
+;['#sat','#val'].forEach((s,k)=>$(s).oninput=e=>{demo=-1;sv[role][k]=+e.target.value;render()})
+$('#reset').onclick=reset
+$('#demo').onclick=()=>{demo=(demo+1)%3;role=0;wheel=1;base=3;scheme=0;tone=3;sv=profiles[tone].map(p=>p.slice());sv[0]=[[100,30],[20,30],[20,55]][demo];render()}
+$('#gray').onclick=()=>{const now=$('#preview').classList.toggle('gray');$('#gray').setAttribute('aria-pressed',now);$('#gray').textContent=now?'恢复彩色':'灰阶检查'}
+function save(name,type,content){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([content],{type}));a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),30000)}
+$('#download').onclick=()=>save('refraction.svg','image/svg+xml',poster(makeData()))
+$('#json').onclick=()=>save('palette.json','application/json',JSON.stringify(makeData(),null,2))
+reset()
+</script></body></html>

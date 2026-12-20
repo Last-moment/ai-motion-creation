@@ -3,11 +3,12 @@
 [简体中文](README.md) · **English**　｜　**Home** · [Projects](projects/README.en.md) · [Skills](skills/README.en.md) · [Downloads](downloads/README.en.md)
 
 [![Production tools](https://img.shields.io/badge/Tools-Python%20%2F%20AE%20%2F%20Blender%20%2F%20ComfyUI-3655b3?style=flat-square)](#projects)
+[![Graphic design skills](https://img.shields.io/badge/Skills-Graphic%20Design-b74726?style=flat-square)](skills/README.en.md#graphic-design)
 [![Motion design skills](https://img.shields.io/badge/Skills-Motion%20Design-167d6c?style=flat-square)](skills/README.en.md)
 [![Art and documentation license](https://img.shields.io/badge/Art%20%26%20Docs-CC%20BY--NC%204.0-8753aa?style=flat-square)](LICENSES/CC-BY-NC-4.0.txt)
 [![Code license](https://img.shields.io/badge/Code-PolyForm%20Noncommercial%201.0.0-b34737?style=flat-square)](LICENSES/PolyForm-Noncommercial-1.0.0.txt)
 
-Explore ten AI-assisted projects and nine standalone skills. Choose a project for its files and setup notes, or find a skill by design task.
+Explore ten AI-assisted projects and ten standalone skills. Choose a project for its files and setup notes, or find a skill by design task.
 
 [Cryogenic project ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14-Source.zip) · [Cryogenic film with audio](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14.mp4) · [magical, very magical world project ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Source.zip) · [Silent film](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-silent.mp4) · [Track visuals and light core ZIP](downloads/projects/round-18-design-studies.zip?raw=true) · [Bilibili profile](https://space.bilibili.com/526305383)
 
@@ -30,13 +31,21 @@ Explore ten AI-assisted projects and nine standalone skills. Choose a project fo
 
 [Selection and installation](skills/README.en.md) · [Download packages](downloads/README.en.md#skills) · All skill instructions are in Chinese.
 
+### Graphic design
+
+| Skill | Purpose |
+| --- | --- |
+| [design-visual-tension](skills/design-visual-tension/SKILL.md) | Choose colors and composition for posters and covers. Test reading order, visual weight and type hierarchy. |
+| [design-chrome-cobalt-light-core](skills/design-chrome-cobalt-light-core/SKILL.md) | Design a key visual with neutral chrome, cobalt accents and a white light core. |
+| [design-constructed-collage](skills/design-constructed-collage/SKILL.md) | Arrange silhouettes and negative space, then reflow posters and covers for different formats. |
+
+### Motion design and production
+
 | Skill | Purpose |
 | --- | --- |
 | [motion-design-judgment](skills/motion-design-judgment/SKILL.md) | Review a cut or compare versions and prioritize changes by region and frame range. |
 | [longscroll-collage-motion](skills/longscroll-collage-motion/SKILL.md) | Plan a continuous horizontal layout, viewport stops and transitions between screens. |
 | [ae-motion-craft](skills/ae-motion-craft/SKILL.md) | Build an editable After Effects project, composite Blender passes and check the delivery. |
-| [design-chrome-cobalt-light-core](skills/design-chrome-cobalt-light-core/SKILL.md) | Design a key visual with neutral chrome, cobalt accents and a white light core. |
-| [design-constructed-collage](skills/design-constructed-collage/SKILL.md) | Arrange silhouettes and negative space, then reflow posters and covers for different formats. |
 | [compose-graphic-motion](skills/compose-graphic-motion/SKILL.md) | Animate layers, readouts, masks and local transitions within an established shot. |
 | [direct-rhythm-pv](skills/direct-rhythm-pv/SKILL.md) | Plan shots, framing, camera moves and speed across cuts to match musical sections. |
 | [ice-motion-design](skills/ice-motion-design/SKILL.md) | Animate type and fixed windows, layer frost and export camera paths for After Effects. |

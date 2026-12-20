@@ -30,15 +30,25 @@
 
 ## Skill
 
-[选用与安装](../skills/README.md) · [九个独立包的 SHA-256](skills/SHA256SUMS.txt)
+[选用与安装](../skills/README.md) · [十个独立包的 SHA-256](skills/SHA256SUMS.txt)
+
+### 平面设计
+
+| Skill | 独立下载 | 大小 | 典型交付 |
+| --- | --- | --- | --- |
+| [design-visual-tension](../skills/design-visual-tension/SKILL.md) | [design-visual-tension.zip](skills/design-visual-tension.zip?raw=true) | 1.80 MB | 配色方案、31 组对照练习与可编辑 SVG |
+| [design-chrome-cobalt-light-core](../skills/design-chrome-cobalt-light-core/SKILL.md) | [chrome-light-core.zip](skills/chrome-light-core.zip?raw=true) | 4.70 KB | 主视觉、材质与光照分层方案 |
+| [design-constructed-collage](../skills/design-constructed-collage/SKILL.md) | [design-constructed-collage.zip](skills/design-constructed-collage.zip?raw=true) | 49.1 KB | 静态版面、多比例成图与分层稿 |
+
+`design-visual-tension.zip` 含离线实作网页。课堂截图从本地读取，下载包不含课程视频或截图。
+
+### 动效设计与制作
 
 | Skill | 独立下载 | 大小 | 典型交付 |
 | --- | --- | --- | --- |
 | [motion-design-judgment](../skills/motion-design-judgment/SKILL.md) | [motion-design-judgment.skill](skills/motion-design-judgment.skill?raw=true) | 71.8 KB | 带帧号的审片意见与验证方法 |
 | [longscroll-collage-motion](../skills/longscroll-collage-motion/SKILL.md) | [longscroll-collage-motion.skill](skills/longscroll-collage-motion.skill?raw=true) | 3.80 KB | 长卷缩图、视口表与接缝检查 |
 | [ae-motion-craft](../skills/ae-motion-craft/SKILL.md) | [ae-motion-craft.skill](skills/ae-motion-craft.skill?raw=true) | 84.0 KB | 可编辑合成、渲染检查与工程收集 |
-| [design-chrome-cobalt-light-core](../skills/design-chrome-cobalt-light-core/SKILL.md) | [chrome-light-core.zip](skills/chrome-light-core.zip?raw=true) | 4.70 KB | 主视觉、材质与光照分层方案 |
-| [design-constructed-collage](../skills/design-constructed-collage/SKILL.md) | [design-constructed-collage.zip](skills/design-constructed-collage.zip?raw=true) | 49.1 KB | 静态版面、多比例成图与分层稿 |
 | [compose-graphic-motion](../skills/compose-graphic-motion/SKILL.md) | [compose-graphic-motion.zip](skills/compose-graphic-motion.zip?raw=true) | 43.6 KB | 图层动作表、关键帧与局部预览 |
 | [direct-rhythm-pv](../skills/direct-rhythm-pv/SKILL.md) | [direct-rhythm-pv.zip](skills/direct-rhythm-pv.zip?raw=true) | 60.2 KB | 分镜表、音乐切点与运镜方案 |
 | [ice-motion-design](../skills/ice-motion-design/SKILL.md) | [ice-motion-design.zip](skills/ice-motion-design.zip?raw=true) | 2.17 MB | 逐帧 CSV、AE 空对象与五套 LUT |

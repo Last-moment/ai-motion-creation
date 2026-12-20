@@ -8,13 +8,23 @@ The Cyaegha update adds examples to direct-rhythm-pv, compose-graphic-motion, de
 
 ## Choose by task
 
+### Graphic design
+
+| Skill | Purpose | Typical output | Download |
+| --- | --- | --- | --- |
+| [design-visual-tension](design-visual-tension/SKILL.md) | Choose colors and composition for posters and covers. Test reading order, visual weight and type hierarchy. | Color palettes, 31 comparison exercises and editable SVG studies | [ZIP](../downloads/skills/design-visual-tension.zip?raw=true) |
+| [design-chrome-cobalt-light-core](design-chrome-cobalt-light-core/SKILL.md) | Design a key visual with neutral chrome, cobalt accents and a white light core. | A key visual with a material and lighting plan | [ZIP](../downloads/skills/chrome-light-core.zip?raw=true) |
+| [design-constructed-collage](design-constructed-collage/SKILL.md) | Arrange silhouettes and negative space, then reflow posters and covers for different formats. | Still layouts, alternate formats and layered artwork | [ZIP](../downloads/skills/design-constructed-collage.zip?raw=true) |
+
+For the new skill, extract the [ZIP](../downloads/skills/design-visual-tension.zip?raw=true) and open `assets/atlas.html` in a browser. The Chinese lesson notes, practical examples and side-by-side exercises work offline. To view the corresponding course frames, select a matching local video or individual screenshots. The page keeps them in memory until you reload or close it.
+
+### Motion design and production
+
 | Skill | Purpose | Typical output | Download |
 | --- | --- | --- | --- |
 | [motion-design-judgment](motion-design-judgment/SKILL.md) | Review a cut or compare versions and prioritize changes by region and frame range. | Review notes with frame references and checks | [.skill](../downloads/skills/motion-design-judgment.skill?raw=true) |
 | [longscroll-collage-motion](longscroll-collage-motion/SKILL.md) | Plan a continuous horizontal layout, viewport stops and transitions between screens. | A scroll overview, viewport plan and seam checks | [.skill](../downloads/skills/longscroll-collage-motion.skill?raw=true) |
 | [ae-motion-craft](ae-motion-craft/SKILL.md) | Build an editable After Effects project, composite Blender passes and check the delivery. | Editable compositions, render checks and collected assets | [.skill](../downloads/skills/ae-motion-craft.skill?raw=true) |
-| [design-chrome-cobalt-light-core](design-chrome-cobalt-light-core/SKILL.md) | Design a key visual with neutral chrome, cobalt accents and a white light core. | A key visual with a material and lighting plan | [ZIP](../downloads/skills/chrome-light-core.zip?raw=true) |
-| [design-constructed-collage](design-constructed-collage/SKILL.md) | Arrange silhouettes and negative space, then reflow posters and covers for different formats. | Still layouts, alternate formats and layered artwork | [ZIP](../downloads/skills/design-constructed-collage.zip?raw=true) |
 | [compose-graphic-motion](compose-graphic-motion/SKILL.md) | Animate layers, readouts, masks and local transitions within an established shot. | Layer timing, keyframes and preview clips | [ZIP](../downloads/skills/compose-graphic-motion.zip?raw=true) |
 | [direct-rhythm-pv](direct-rhythm-pv/SKILL.md) | Plan shots, framing, camera moves and speed across cuts to match musical sections. | A storyboard, musical cut points and camera plan | [ZIP](../downloads/skills/direct-rhythm-pv.zip?raw=true) |
 | [ice-motion-design](ice-motion-design/SKILL.md) | Animate type and fixed windows, layer frost and export camera paths for After Effects. | CSV tracks, AE nulls and five LUTs | [ZIP](../downloads/skills/ice-motion-design.zip?raw=true) |
@@ -30,7 +40,7 @@ For layout, graphic animation and music direction, the “magical, very magical 
 2. For folder installation, extract the file and copy the complete named directory into your tool’s skills location. The folder must contain `SKILL.md` at its top level. Keep all bundled guides, scripts and interface files together.
 3. Invoke the skill by name. A text-only task needs no extra software. For scripted checks, install only the dependencies listed for the selected tool and run from the skill folder.
 
-[Check all nine SHA-256 digests](../downloads/skills/SHA256SUMS.txt).
+[Check all ten SHA-256 digests](../downloads/skills/SHA256SUMS.txt).
 
 ## Usage and licensing
 
