@@ -9,13 +9,13 @@
 
 Explore nine AI-assisted projects and eight standalone skills. Choose a project for its files and setup notes, or find a skill by design task.
 
-[V14 project ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14-Source.zip) · [V14 film with audio](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14.mp4) · [R13 project ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Source.zip) · [R13 silent film](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-silent.mp4) · [Round 18 image ZIP](downloads/projects/round-18-design-studies.zip?raw=true) · [Bilibili profile](https://space.bilibili.com/526305383)
+[Cryogenic project ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14-Source.zip) · [Cryogenic film with audio](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14.mp4) · [R13 project ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Source.zip) · [R13 silent film](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-silent.mp4) · [Round 18 image ZIP](downloads/projects/round-18-design-studies.zip?raw=true) · [Bilibili profile](https://space.bilibili.com/526305383)
 
 ## Projects
 
 | Project | Tools | Contents |
 | --- | --- | --- |
-| [Cryogenic V14 · Music video excerpt](projects/cryogenic-v14/README.en.md) | Python / C++ / After Effects | A 29.13-second film with audio, a camera rig, layered PSDs and an ice motion skill |
+| [Cryogenic · Music video excerpt](projects/cryogenic-v14/README.en.md) | Python / C++ / After Effects | A 29.13-second film with audio, a camera rig, layered PSDs and an ice motion skill |
 | [magical, very magical world 片段测试](projects/iris-vii-r13/README.en.md) | Python / OpenGL | A 38.7-second silent animation, two cover layouts and three skills |
 | [Looking for Edge of Ground](projects/looking-for-edge-of-ground/README.md) (Chinese) | After Effects / Blender / ComfyUI | A music video project, 3D scenes and 25 proxy sequences |
 | [GAME CHANGER · Layered project](projects/game-changer/README.md) (Chinese) | After Effects | Editable UI and type layers, PNG sequences and production notes |

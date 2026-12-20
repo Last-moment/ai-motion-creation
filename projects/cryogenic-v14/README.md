@@ -1,4 +1,4 @@
-# 《Cryogenic》片段测试 V14
+# 《Cryogenic》片段测试
 
 **简体中文** · [English](README.en.md)　｜　[首页](../../README.md) · [项目](../README.md) · [Skill](../../skills/README.md) · [下载](../../downloads/README.md)
 
@@ -14,13 +14,13 @@
 
 | 文件或目录 | 获取位置 | 内容与用途 | 使用注意 |
 | --- | --- | --- | --- |
-| [Cryogenic-V14-Source.zip](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14-Source.zip) | Release 附件 | 完整工程 · 成片、图版、源码、分镜、AE 控制脚本、封面与 Skill | 完整解压，保留目录结构 |
-| [Cryogenic-V14.mp4](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14.mp4) | Release 附件 | 带声成片 · 29.133 秒，1920 × 1080、30 fps | 已调色，含 AAC 双声道音轨 |
-| [Cryogenic-V14-Covers.zip](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14-Covers.zip) | Release 附件 | 16∶9 和 4∶3 两款封面，各含原尺寸 PNG 与 JPEG 预览 | 两版分别构图 |
+| [完整工程 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14-Source.zip) | Release 附件 | 完整工程 · 成片、图版、源码、分镜、AE 控制脚本、封面与 Skill | 完整解压，保留目录结构 |
+| [带声成片 MP4](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14.mp4) | Release 附件 | 带声成片 · 29.133 秒，1920 × 1080、30 fps | 已调色，含 AAC 双声道音轨 |
+| [双比例封面 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14-Covers.zip) | Release 附件 | 16∶9 和 4∶3 两款封面，各含原尺寸 PNG 与 JPEG 预览 | 两版分别构图 |
 | [ice-motion-design.zip](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/ice-motion-design.zip) | Release 附件 | 独立 Skill · 六套运动控制器、离线曲线页与五套 LUT | 工程包已包含，可单独安装 |
 | [SHA256SUMS.txt](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/SHA256SUMS.txt) | Release 附件 | 核对以上四个附件的 SHA-256 | 解压前校验 |
 
-只想看成片，下载 MP4 即可。编辑时使用 **Cryogenic-V14-Source.zip**。GitHub 自动提供的 “Source code” 是整个仓库的快照。已克隆仓库时，可直接从本目录开始。
+只看成片可直接下载 MP4。要编辑工程，请下载上表中的**完整工程 ZIP**，把所有文件解压到同一目录。GitHub 自动提供的 “Source code” 是整个仓库的快照。已克隆仓库时，可直接从本目录开始。
 
 | 时间与格式 | 定剪 |
 | --- | --- |

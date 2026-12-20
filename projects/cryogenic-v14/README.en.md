@@ -1,4 +1,4 @@
-# Cryogenic V14 · Music video excerpt
+# Cryogenic · Music video excerpt
 
 [简体中文](README.md) · **English**　｜　[Home](../../README.en.md) · [Projects](../README.en.md) · [Skills](../../skills/README.en.md) · [Downloads](../../downloads/README.en.md)
 
@@ -14,13 +14,13 @@ This study sets 13 shots to “Cryogenic” by Camellia feat. Petra Gurin. It in
 
 | File or folder | Location | Contents and use | Notes |
 | --- | --- | --- | --- |
-| [Cryogenic-V14-Source.zip](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14-Source.zip) | Release asset | Complete project with the film, artwork, source, shot list, AE rig, covers and skill | Extract the entire folder and keep its structure |
-| [Cryogenic-V14.mp4](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14.mp4) | Release asset | Film with audio · 29.133 seconds, 1920 × 1080 at 30 fps | Graded picture with stereo AAC |
-| [Cryogenic-V14-Covers.zip](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14-Covers.zip) | Release asset | 16∶9 and 4∶3 covers, each with a full-size PNG and JPEG preview | Each layout has its own composition |
+| [Complete project ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14-Source.zip) | Release asset | Complete project with the film, artwork, source, shot list, AE rig, covers and skill | Extract the entire folder and keep its structure |
+| [Film with audio (MP4)](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14.mp4) | Release asset | Film with audio · 29.133 seconds, 1920 × 1080 at 30 fps | Graded picture with stereo AAC |
+| [Cover art ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14-Covers.zip) | Release asset | 16∶9 and 4∶3 covers, each with a full-size PNG and JPEG preview | Each layout has its own composition |
 | [ice-motion-design.zip](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/ice-motion-design.zip) | Release asset | Standalone skill with six motion rigs, an offline viewer and five LUTs | Also in the project bundle |
 | [SHA256SUMS.txt](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/SHA256SUMS.txt) | Release asset | SHA-256 checksums for the four files above | Verify before extracting |
 
-For playback, download the MP4. To edit the film, extract **Cryogenic-V14-Source.zip**. GitHub’s “Source code” downloads are snapshots of the entire repository. In a clone, start in this directory.
+For playback, download the MP4. To edit the film, download the **Complete project ZIP** and extract the entire folder. GitHub’s “Source code” downloads are snapshots of the entire repository. In a clone, start in this directory.
 
 | Timing and format | Final cut |
 | --- | --- |

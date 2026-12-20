@@ -1,4 +1,4 @@
-# Cryogenic V14 的编辑与核验
+# 《Cryogenic》编辑与核验
 
 [返回项目说明](../README.md) · [English overview](../README.en.md) · [AE 运镜台](../output/Control/README.md)
 

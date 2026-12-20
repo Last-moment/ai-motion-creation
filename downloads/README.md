@@ -8,10 +8,10 @@
 
 | 项目 | 文件与格式 | 大小 | 用途 | 校验 |
 | --- | --- | --- | --- | --- |
-| [《Cryogenic》片段测试 V14](../projects/cryogenic-v14/README.md) | [工程 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14-Source.zip) | 215 MB | 成片、源码、分层素材、AE 运镜台、封面和 Skill | [SHA-256](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/SHA256SUMS.txt) |
-| [《Cryogenic》片段测试 V14](../projects/cryogenic-v14/README.md) | [带声 MP4](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14.mp4) | 33.7 MB | 29.13 秒，1920 × 1080、30 fps，AAC 双声道 | [SHA-256](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/SHA256SUMS.txt) |
-| [《Cryogenic》片段测试 V14](../projects/cryogenic-v14/README.md) | [封面 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14-Covers.zip) | 28.4 MB | 16∶9 与 4∶3 的 PNG 原图和 JPEG 预览 | [SHA-256](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/SHA256SUMS.txt) |
-| [《Cryogenic》片段测试 V14](../projects/cryogenic-v14/README.md) | [独立 Skill ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/ice-motion-design.zip) | 2.17 MB | 六套运动控制器、离线曲线页和五套 LUT | [SHA-256](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/SHA256SUMS.txt) |
+| [《Cryogenic》片段测试](../projects/cryogenic-v14/README.md) | [工程 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14-Source.zip) | 215 MB | 成片、源码、分层素材、AE 运镜台、封面和 Skill | [SHA-256](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/SHA256SUMS.txt) |
+| [《Cryogenic》片段测试](../projects/cryogenic-v14/README.md) | [带声 MP4](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14.mp4) | 33.7 MB | 29.13 秒，1920 × 1080、30 fps，AAC 双声道 | [SHA-256](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/SHA256SUMS.txt) |
+| [《Cryogenic》片段测试](../projects/cryogenic-v14/README.md) | [封面 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14-Covers.zip) | 28.4 MB | 16∶9 与 4∶3 的 PNG 原图和 JPEG 预览 | [SHA-256](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/SHA256SUMS.txt) |
+| [《Cryogenic》片段测试](../projects/cryogenic-v14/README.md) | [独立 Skill ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/ice-motion-design.zip) | 2.17 MB | 六套运动控制器、离线曲线页和五套 LUT | [SHA-256](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/SHA256SUMS.txt) |
 | [magical, very magical world 片段测试](../projects/iris-vii-r13/README.md) | [工程 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Source.zip) | 88.9 MB | 源码、图版、三份 Skill 和离线对照页 | [SHA-256](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/SHA256SUMS.txt) |
 | [magical, very magical world 片段测试](../projects/iris-vii-r13/README.md) | [无声 MP4](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-silent.mp4) | 43.6 MB | 38.7 秒，1920 × 1080、30 fps | [SHA-256](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/SHA256SUMS.txt) |
 | [magical, very magical world 片段测试](../projects/iris-vii-r13/README.md) | [封面 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Covers.zip) | 19.9 MB | 16∶9 与 4∶3 的 PNG 和 JPEG | [SHA-256](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/SHA256SUMS.txt) |
@@ -25,7 +25,7 @@
 | [Camellia 歌曲设计练习](../projects/camellia-wallpapers/README.md) | [壁纸 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/camellia-wallpapers/camellia-wallpapers.zip) | 12.3 MB | 五张 1600 × 900 的 PNG | — |
 | [Camellia 歌曲设计练习](../projects/camellia-wallpapers/README.md) | [第十八轮成图 ZIP](projects/round-18-design-studies.zip?raw=true) | 7.28 MB | 四张曲目主视觉和一张光核试做 | [SHA-256](projects/SHA256SUMS.txt) |
 
-V14 和 R13 的校验表分别涵盖各自的四个附件。Camellia 的校验表仅适用于第十八轮成图。
+《Cryogenic》和《magical, very magical world》的校验表各涵盖四个附件。Camellia 的校验表仅适用于第十八轮成图。
 
 ## Skill
 

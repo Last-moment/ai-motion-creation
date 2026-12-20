@@ -1,4 +1,4 @@
-# Cryogenic V14 的 AE 运镜台
+# 《Cryogenic》AE 运镜台
 
 [返回项目说明](../../README.md) · [English overview](../../README.en.md) · [分镜表](../../edit/Cryogenic.csv)
 
@@ -7,7 +7,7 @@
 ## 打开与检查
 
 1. 完整解压工程。保持 `art/`、`output/Cels/` 和 `output/Control/` 的相对位置。单独下载 JSX 会缺素材。
-2. 在 After Effects 中选择「文件 > 脚本 > 运行脚本文件」，打开 `Control.jsx`。脚本在当前工程中新建 `CRYOGENIC  /  V14` 文件夹并打开总时间线。脚本不自动保存工程，可通过一次撤销移除导入。
+2. 在 After Effects 中选择「文件 > 脚本 > 运行脚本文件」，打开 `Control.jsx`。脚本会在当前工程中新建以 `CRYOGENIC` 开头的文件夹，并打开总时间线。脚本不自动保存工程，可通过一次撤销移除导入。
 3. 总时间线默认播放[带声参考](film.mp4)。开启 C05、C06、C08–09 或 C10 的对应图层查看运镜。每段最上面有默认关闭的参考层，可开启对照。C03 和 C04 在项目面板中单独打开。
 4. 进入 `Controls` 下的 `View` 或 `Eye`。调节绿松石色的 `XY` 空对象改变位置，调节蓝色的 `Z` 空对象改变缩放。这里的 Z 表示画面缩放，不代表三维相机焦距。
 

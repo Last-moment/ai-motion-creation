@@ -6,7 +6,7 @@
 
 | 项目 | 仓库内可查看 | 如何开始 |
 | --- | --- | --- |
-| [《Cryogenic》片段测试 V14](cryogenic-v14/README.md) | 源码、镜头表、分层图版、成片、AE 运镜台和封面 | 先看[带声短片](cryogenic-v14/output/Control/film.mp4)，或按[运镜台说明](cryogenic-v14/output/Control/README.md)调整镜头 |
+| [《Cryogenic》片段测试](cryogenic-v14/README.md) | 源码、镜头表、分层图版、成片、AE 运镜台和封面 | 先看[带声短片](cryogenic-v14/output/Control/film.mp4)，或按[运镜台说明](cryogenic-v14/output/Control/README.md)调整镜头 |
 | [magical, very magical world 片段测试](iris-vii-r13/README.md) | 源码、着色器、图版、封面和离线对照页 | 在本机打开[入场对照](iris-vii-r13/docs/entry.html)，或按说明渲染 |
 | [《大地の閾を探して》](looking-for-edge-of-ground/README.md) | 软件依赖、目录和代理说明 | 解压后用 AE 2024 打开全片合成 |
 | [《GAME CHANGER》图层版](game-changer/README.md) | 图层说明和[制作记录](game-changer/制作记录.md) | 打开 AE 主合成，保留点阵渲染设置 |
