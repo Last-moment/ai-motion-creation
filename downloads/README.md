@@ -36,11 +36,11 @@
 
 | Skill | 独立下载 | 大小 | 典型交付 |
 | --- | --- | --- | --- |
-| [design-visual-tension](../skills/design-visual-tension/SKILL.md) | [design-visual-tension.zip](skills/design-visual-tension.zip?raw=true) | 1.80 MB | 配色方案、31 组对照练习与可编辑 SVG |
+| [design-visual-tension](../skills/design-visual-tension/SKILL.md) | [design-visual-tension.zip](skills/design-visual-tension.zip?raw=true) | 6.98 MB | 配色方案、31 组对照练习与可编辑 SVG |
 | [design-chrome-cobalt-light-core](../skills/design-chrome-cobalt-light-core/SKILL.md) | [chrome-light-core.zip](skills/chrome-light-core.zip?raw=true) | 4.70 KB | 主视觉、材质与光照分层方案 |
 | [design-constructed-collage](../skills/design-constructed-collage/SKILL.md) | [design-constructed-collage.zip](skills/design-constructed-collage.zip?raw=true) | 49.1 KB | 静态版面、多比例成图与分层稿 |
 
-`design-visual-tension.zip` 含离线实作网页。课堂截图从本地读取，下载包不含课程视频或截图。
+`design-visual-tension.zip` 含离线实作网页，内嵌 162 幅用于设计分析的课程截图，其中有 14 幅案例局部。包内不含课程视频或音频。
 
 ### 动效设计与制作
 

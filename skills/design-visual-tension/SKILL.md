@@ -122,7 +122,7 @@ description: 为海报、广告主视觉、封面及品牌平面物料选配色�
 
 ## 按需展开
 
-- 公开版的 [课堂笔记](assets/atlas.html#class-composition-3) 包含五节课的讲解和画面观察。离线实作与对照练习可直接使用。想查看原片画面时，在浏览器中选择课程，读取本地对应版本的视频按时间取帧，或在指定时间点逐张添加 JPG、PNG、WebP。只在当前页面处理，刷新或关闭后清除。截图和课程视频均不随包分发。六幅人物实作是同人设计练习，角色相关权利归原权利人。
+- 解压后在浏览器打开 [课堂画面](assets/atlas.html#class-composition-3)，可离线阅读五节课的 62 段讲解、放大或并排比较 162 幅课程截图（含 14 幅案例局部），并跳到相关练习。包内不含课程视频或音频。课堂截图用于设计分析，原课程与图中作品的权利归各自权利人。六幅人物实作为同人设计练习。
 
 - 需要直观对照或可编辑底稿时，打开 [五个模块的对照实验](assets/atlas.html)。可直接跳到 [色彩基础](assets/atlas.html#color)、[六种配色](assets/atlas.html#palette)、[构图美学](assets/atlas.html#layout)、[视觉动线](assets/atlas.html#flow)、[审美判断](assets/atlas.html#rei)。网页只供选法、试排与核对，常规制作直接使用对应手册。
 

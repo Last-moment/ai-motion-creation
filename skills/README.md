@@ -16,7 +16,7 @@
 | [design-chrome-cobalt-light-core](design-chrome-cobalt-light-core/SKILL.md) | 用中性铬、钴蓝和白色光核设计主视觉与材质分层。 | 主视觉、材质与光照分层方案 | [ZIP](../downloads/skills/chrome-light-core.zip?raw=true) |
 | [design-constructed-collage](design-constructed-collage/SKILL.md) | 组织主体、剪影与负形，为不同画幅重排海报和封面。 | 静态版面、多比例成图与分层稿 | [ZIP](../downloads/skills/design-constructed-collage.zip?raw=true) |
 
-使用 [平面设计包](../downloads/skills/design-visual-tension.zip?raw=true) 时，解压后打开 `assets/atlas.html`，即可离线阅读讲解、查看实作图、并排比较两版设计。课堂截图由你在本地载入，可按课程选择视频自动取帧，也可逐张选择图片。刷新或关闭网页后清除。
+解压[平面设计包](../downloads/skills/design-visual-tension.zip?raw=true)，用浏览器打开 `assets/atlas.html`，即可离线查看 62 段讲解、162 幅课程截图和 31 组对照练习。点图可放大，同一段中的画面可并排比较。包内不含课程视频或音频。
 
 ### 动效设计与制作
 

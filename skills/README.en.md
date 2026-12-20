@@ -16,7 +16,7 @@ The Cyaegha update adds examples to direct-rhythm-pv, compose-graphic-motion, de
 | [design-chrome-cobalt-light-core](design-chrome-cobalt-light-core/SKILL.md) | Design a key visual with neutral chrome, cobalt accents and a white light core. | A key visual with a material and lighting plan | [ZIP](../downloads/skills/chrome-light-core.zip?raw=true) |
 | [design-constructed-collage](design-constructed-collage/SKILL.md) | Arrange silhouettes and negative space, then reflow posters and covers for different formats. | Still layouts, alternate formats and layered artwork | [ZIP](../downloads/skills/design-constructed-collage.zip?raw=true) |
 
-For the new skill, extract the [ZIP](../downloads/skills/design-visual-tension.zip?raw=true) and open `assets/atlas.html` in a browser. The Chinese lesson notes, practical examples and side-by-side exercises work offline. To view the corresponding course frames, select a matching local video or individual screenshots. The page keeps them in memory until you reload or close it.
+Extract the [graphic design ZIP](../downloads/skills/design-visual-tension.zip?raw=true) and open `assets/atlas.html` in a browser. The offline workbook includes 62 lesson notes, 162 course screenshots and 31 comparison exercises. Enlarge any screenshot or compare two frames from the same segment. Course videos and audio are not included.
 
 ### Motion design and production
 

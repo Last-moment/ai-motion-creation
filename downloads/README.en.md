@@ -36,11 +36,11 @@ The checksum files for “Cryogenic” and “magical, very magical world” eac
 
 | Skill | Package | Size | Typical output |
 | --- | --- | --- | --- |
-| [design-visual-tension](../skills/design-visual-tension/SKILL.md) | [design-visual-tension.zip](skills/design-visual-tension.zip?raw=true) | 1.80 MB | Color palettes, 31 comparison exercises and editable SVG studies |
+| [design-visual-tension](../skills/design-visual-tension/SKILL.md) | [design-visual-tension.zip](skills/design-visual-tension.zip?raw=true) | 6.98 MB | Color palettes, 31 comparison exercises and editable SVG studies |
 | [design-chrome-cobalt-light-core](../skills/design-chrome-cobalt-light-core/SKILL.md) | [chrome-light-core.zip](skills/chrome-light-core.zip?raw=true) | 4.70 KB | A key visual with a material and lighting plan |
 | [design-constructed-collage](../skills/design-constructed-collage/SKILL.md) | [design-constructed-collage.zip](skills/design-constructed-collage.zip?raw=true) | 49.1 KB | Still layouts, alternate formats and layered artwork |
 
-The graphic design workbook in `design-visual-tension.zip` loads course frames locally. Course videos and screenshots are excluded.
+The offline workbook in `design-visual-tension.zip` includes 162 course screenshots for design analysis, including 14 detail views. Course videos and audio are not included.
 
 ### Motion design and production
 
