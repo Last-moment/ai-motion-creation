@@ -18,14 +18,14 @@
 | [magical, very magical world 片段测试](../projects/iris-vii-r13/README.md) | [Skill 合集 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Skills.zip) | 151 KB | 平面拼贴、图形动效和音乐分镜 | [SHA-256](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/SHA256SUMS.txt) |
 | [《大地の閾を探して》](../projects/looking-for-edge-of-ground/README.md) | [工程 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/looking-for-edge-of-ground-20261127/Looking_for_Edge_of_Ground_20261127.zip) | 1.84 GB | AE、Blender 与 25 套代理序列 | — |
 | [《GAME CHANGER》图层版](../projects/game-changer/README.md) | [工程 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/game-changer-ae-layered/GAME_CHANGER_AE_layered.zip) | 21.4 MB | 可编辑图层、序列、音频和报告 | — |
-| [《Exoplanetary Mirage》动态设计小样 v6](../projects/exoplanetary-mirage/README.md) | [工程 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/exoplanetary-mirage-v6/Exoplanetary_Mirage_v6.zip) | 1.11 GB | AE 小样、素材和六个字体文件 | — |
-| [《rollback/Q》动态设计复刻练习](../projects/rollback-q/README.md) | [收集包 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/rollback-q-v12/collected_v12.zip) | 60.1 MB | v12 工程、516 个素材文件和重建数据 | — |
+| [《Exoplanetary Mirage》动态设计小样](../projects/exoplanetary-mirage/README.md) | [工程 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/exoplanetary-mirage-v6/Exoplanetary_Mirage_v6.zip) | 1.11 GB | AE 小样、素材和六个字体文件 | — |
+| [《rollback/Q》动态设计复刻练习](../projects/rollback-q/README.md) | [收集包 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/rollback-q-v12/collected_v12.zip) | 60.1 MB | AE 工程、516 个素材文件和重建数据 | — |
 | [《Limen》阈限场景工程](../projects/limen/README.md) | [场景 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/limen-blender-project/Limen_Blender_project.zip) | 10.7 MB | 三个 Blender 场景及说明 | — |
 | [《翠杜》提示词与工作流](../projects/cuidu/README.md) | [工作流 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/cuidu-project-20261115/CuiDu_Prompts_Workflows.zip) | 100 KB | 提示词、七份 JSON 模板和说明 | — |
 | [Camellia 歌曲设计练习](../projects/camellia-wallpapers/README.md) | [壁纸 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/camellia-wallpapers/camellia-wallpapers.zip) | 12.3 MB | 五张 1600 × 900 的 PNG | — |
-| [Camellia 歌曲设计练习](../projects/camellia-wallpapers/README.md) | [第十八轮成图 ZIP](projects/round-18-design-studies.zip?raw=true) | 7.28 MB | 四张曲目主视觉和一张光核试做 | [SHA-256](projects/SHA256SUMS.txt) |
+| [Camellia 歌曲设计练习](../projects/camellia-wallpapers/README.md) | [主视觉与光核练习 ZIP](projects/round-18-design-studies.zip?raw=true) | 7.28 MB | 四张曲目主视觉和一张光核试做 | [SHA-256](projects/SHA256SUMS.txt) |
 
-《Cryogenic》和《magical, very magical world》的校验表各涵盖四个附件。Camellia 的校验表仅适用于第十八轮成图。
+《Cryogenic》和《magical, very magical world》的校验表各涵盖四个附件。Camellia 的校验表仅适用于主视觉与光核练习包。
 
 ## Skill
 

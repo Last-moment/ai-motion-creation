@@ -17,11 +17,14 @@ The last shot starts at F1126. The two layouts use the scene at F1169, not an up
 
 ## 重新出图 / Reprint
 
-在仓库根目录运行。The default output is a sibling directory of the checkout.
+在工程目录用 PowerShell 执行。以下命令把原图和预览分别写入不同目录。
 
-```shell
-python project/covers13.py --height 2160 --scale 2 --out ../IRIS_R13_PRINTS/png
-python project/covers13.py --height 1080 --scale 2 --out ../IRIS_R13_PRINTS/web
+Run these PowerShell commands in the project folder to keep the full-size prints and previews in separate folders.
+
+```powershell
+$covers = (Get-Item -Path "./project/covers*.py").FullName
+python $covers --height 2160 --scale 2 --out ../iris-output/covers/png
+python $covers --height 1080 --scale 2 --out ../iris-output/covers/web
 ```
 
 各次输出同名 PNG。需要同时保留两套时，分别指定不同的 `--out`。高度不超过 1080 时还会输出 JPEG。可指定 `--ratio 16x9` 或 `--ratio 4x3`。显存不足时先试 1080，再降低超采样倍数。

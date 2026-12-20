@@ -19,7 +19,7 @@
 
 如果分镜和相机轨迹已经确定，用 `compose-graphic-motion` 调整图层。需要按音乐重排镜头时选 `direct-rhythm-pv`。只需比较成片时选 `motion-design-judgment`。需要现成的运动曲线、霜纹或调色表时选 `ice-motion-design`。
 
-同时需要平面拼贴、图形动效和音乐分镜时，可下载 R13 的[三份制作 Skill 合集](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Skills.zip)。独立包和合集保留各自发布时的说明。
+同时需要平面拼贴、图形动效和音乐分镜时，可下载《magical, very magical world》的[三份制作 Skill 合集](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Skills.zip)。独立包和合集保留各自发布时的说明。
 
 ## 安装与使用
 

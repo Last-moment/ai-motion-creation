@@ -18,14 +18,14 @@ Choose a file to download it or a project title for setup notes. Keep the folder
 | [magical, very magical world 片段测试](../projects/iris-vii-r13/README.en.md) | [Skill bundle ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Skills.zip) | 151 KB | Layout, graphic animation and direction | [SHA-256](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/SHA256SUMS.txt) |
 | [Looking for Edge of Ground](../projects/looking-for-edge-of-ground/README.md) (Chinese) | [Project ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/looking-for-edge-of-ground-20261127/Looking_for_Edge_of_Ground_20261127.zip) | 1.84 GB | AE, Blender and 25 proxy sequences | — |
 | [GAME CHANGER · Layered project](../projects/game-changer/README.md) (Chinese) | [Project ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/game-changer-ae-layered/GAME_CHANGER_AE_layered.zip) | 21.4 MB | Editable layers, sequences, audio and a report | — |
-| [Exoplanetary Mirage · Motion study v6](../projects/exoplanetary-mirage/README.md) (Chinese) | [Project ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/exoplanetary-mirage-v6/Exoplanetary_Mirage_v6.zip) | 1.11 GB | AE study, assets and six font files | — |
-| [rollback/Q · Motion design remake](../projects/rollback-q/README.md) (Chinese) | [Collected ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/rollback-q-v12/collected_v12.zip) | 60.1 MB | v12 project, 516 assets and rebuild data | — |
+| [Exoplanetary Mirage · Motion study](../projects/exoplanetary-mirage/README.md) (Chinese) | [Project ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/exoplanetary-mirage-v6/Exoplanetary_Mirage_v6.zip) | 1.11 GB | AE study, assets and six font files | — |
+| [rollback/Q · Motion design remake](../projects/rollback-q/README.md) (Chinese) | [Collected ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/rollback-q-v12/collected_v12.zip) | 60.1 MB | AE project, 516 assets and rebuild data | — |
 | [Limen · Liminal scenes](../projects/limen/README.md) (Chinese) | [Scene ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/limen-blender-project/Limen_Blender_project.zip) | 10.7 MB | Three Blender scenes and notes | — |
 | [Cuidu · Prompts and workflows](../projects/cuidu/README.md) (Chinese) | [Workflow ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/cuidu-project-20261115/CuiDu_Prompts_Workflows.zip) | 100 KB | Prompts, seven JSON templates and a guide | — |
 | [Camellia Song Design Studies](../projects/camellia-wallpapers/README.md#english) | [Wallpaper ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/camellia-wallpapers/camellia-wallpapers.zip) | 12.3 MB | Five 1600 × 900 PNGs | — |
-| [Camellia Song Design Studies](../projects/camellia-wallpapers/README.md#english) | [Round 18 ZIP](projects/round-18-design-studies.zip?raw=true) | 7.28 MB | Four track visuals and one light core study | [SHA-256](projects/SHA256SUMS.txt) |
+| [Camellia Song Design Studies](../projects/camellia-wallpapers/README.md#english) | [Visual studies ZIP](projects/round-18-design-studies.zip?raw=true) | 7.28 MB | Four track visuals and one light core study | [SHA-256](projects/SHA256SUMS.txt) |
 
-The checksum files for “Cryogenic” and “magical, very magical world” each cover four assets. The Camellia checksum file covers only the Round 18 archive.
+The checksum files for “Cryogenic” and “magical, very magical world” each cover four assets. The Camellia checksum file covers only the visual studies ZIP.
 
 ## Skills
 

@@ -10,11 +10,11 @@ Project titles link to setup notes. The table lists what you can browse here. Ge
 | [magical, very magical world 片段测试](iris-vii-r13/README.en.md) | Source, shaders, plates, covers and an offline viewer | Open the [offline comparison](iris-vii-r13/docs/entry.html#en) locally or render the project |
 | [Looking for Edge of Ground](looking-for-edge-of-ground/README.md) (Chinese) | Software requirements, folders and proxy notes | Extract the ZIP and open the main composition in AE 2024 |
 | [GAME CHANGER · Layered project](game-changer/README.md) (Chinese) | Layer map and [production notes](game-changer/制作记录.md) | Open the main composition and keep the pixel rendering settings |
-| [Exoplanetary Mirage · Motion study v6](exoplanetary-mirage/README.md) (Chinese) | Folder layout, fonts and plug-ins | Check fonts, plug-ins and footage links after extraction |
+| [Exoplanetary Mirage · Motion study](exoplanetary-mirage/README.md) (Chinese) | Folder layout, fonts and plug-ins | Check fonts, plug-ins and footage links after extraction |
 | [rollback/Q · Motion design remake](rollback-q/README.md) (Chinese) | [Reconstruction scripts and notes](rollback-q/rollback-replica/README.md) | Open the collected project or set up a local rebuild |
 | [Limen · Liminal scenes](limen/README.md) (Chinese) | Camera list and [scene notes](limen/说明.txt) | Choose a Blender scene by its camera setup |
 | [Cuidu · Prompts and workflows](cuidu/README.md) (Chinese) | Workflow list and input requirements | Prepare models and nodes, then pick a template by input type |
-| [Camellia Song Design Studies](camellia-wallpapers/README.md#english) | Track list and two sets of images | Choose the wallpaper set or Round 18 studies |
+| [Camellia Song Design Studies](camellia-wallpapers/README.md#english) | Track list and two sets of images | Choose the wallpapers or the track visuals and light core study |
 
 ## Usage and licensing
 

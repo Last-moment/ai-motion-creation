@@ -9,7 +9,7 @@
 
 这里收录 9 个 AI 辅助创作项目和 8 份可独立安装的 Skill。选择项目查看工程文件和使用方法，或按设计任务查找 Skill。
 
-[Cryogenic 工程 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14-Source.zip) · [Cryogenic 带声成片](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14.mp4) · [R13 工程 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Source.zip) · [R13 无声成片](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-silent.mp4) · [第十八轮成图 ZIP](downloads/projects/round-18-design-studies.zip?raw=true) · [B 站主页](https://space.bilibili.com/526305383)
+[Cryogenic 工程 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14-Source.zip) · [Cryogenic 带声成片](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14.mp4) · [magical, very magical world 工程 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Source.zip) · [无声成片](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-silent.mp4) · [曲目主视觉与光核练习 ZIP](downloads/projects/round-18-design-studies.zip?raw=true) · [B 站主页](https://space.bilibili.com/526305383)
 
 ## 项目
 
@@ -19,11 +19,11 @@
 | [magical, very magical world 片段测试](projects/iris-vii-r13/README.md) | Python / OpenGL | 38.7 秒无声动画、双比例封面与三份制作 Skill |
 | [《大地の閾を探して》](projects/looking-for-edge-of-ground/README.md) | After Effects / Blender / ComfyUI | PV 主工程、三维场景与 25 套代理序列 |
 | [《GAME CHANGER》图层版](projects/game-changer/README.md) | After Effects | 可编辑的界面与文字图层、PNG 序列和制作记录 |
-| [《Exoplanetary Mirage》动态设计小样 v6](projects/exoplanetary-mirage/README.md) | After Effects | 动态设计小样、配套素材与六个字体文件 |
+| [《Exoplanetary Mirage》动态设计小样](projects/exoplanetary-mirage/README.md) | After Effects | 动态设计小样、配套素材与六个字体文件 |
 | [《rollback/Q》动态设计复刻练习](projects/rollback-q/README.md) | After Effects | 非官方复刻工程、重建脚本与拆解记录 |
 | [《Limen》阈限场景工程](projects/limen/README.md) | Blender | 泳池馆与后室的三个场景、机位和内嵌贴图 |
 | [《翠杜》提示词与工作流](projects/cuidu/README.md) | ComfyUI / H3 | 两份分镜提示词文档和七份工作流模板 |
-| [Camellia 歌曲设计练习](projects/camellia-wallpapers/README.md) | 代码渲染 | 五张曲目壁纸与第十八轮补充设计练习 |
+| [Camellia 歌曲设计练习](projects/camellia-wallpapers/README.md) | 代码渲染 | 五张曲目壁纸、四张曲目主视觉与一张光核练习 |
 
 ## Skill
 

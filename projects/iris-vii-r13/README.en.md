@@ -14,13 +14,13 @@ This unofficial animation test covers 02:42–03:21 of Camellia’s *magical, ve
 
 | File or folder | Location | Contents and use | Notes |
 | --- | --- | --- | --- |
-| [IRIS-VII-R13-Source.zip](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Source.zip) | Release asset | Editable project · Source, plates, masks, timing data, three skills and an offline comparison | Extract the entire folder |
-| [IRIS-VII-R13-silent.mp4](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-silent.mp4) | Release asset | Silent film · 38.7 seconds, 1920 × 1080 at 30 fps | No audio track |
-| [IRIS-VII-R13-Covers.zip](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Covers.zip) | Release asset | Cover set · 16∶9 and 4∶3 layouts | Full-size PNG and JPEG preview for each |
-| [IRIS-VII-R13-Skills.zip](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Skills.zip) | Release asset | Three production skills · Layout, graphic animation and music direction | Install separately or use the copies in the project ZIP |
+| [Complete project ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Source.zip) | Release asset | Editable project · Source, plates, masks, timing data, three skills and an offline comparison | Extract the entire folder |
+| [Silent film (MP4)](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-silent.mp4) | Release asset | Silent film · 38.7 seconds, 1920 × 1080 at 30 fps | No audio track |
+| [Cover art ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Covers.zip) | Release asset | Cover set · 16∶9 and 4∶3 layouts | Full-size PNG and JPEG preview for each |
+| [Three-skill bundle (ZIP)](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Skills.zip) | Release asset | Three production skills · Layout, graphic animation and music direction | Install separately or use the copies in the project ZIP |
 | [SHA256SUMS.txt](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/SHA256SUMS.txt) | Release asset | Checksums · SHA-256 for the four assets above | Check before extracting |
 
-For offline editing, extract **IRIS-VII-R13-Source.zip**. It includes the artwork and data needed for rendering. GitHub’s automatic “Source code” downloads contain a repository snapshot. Supply a local recording if you want sound.
+For offline editing, extract the **Complete project ZIP**. It includes the artwork and data needed for rendering. GitHub’s automatic “Source code” downloads contain a repository snapshot. Supply a local recording if you want sound.
 
 | Timeline | Animation test |
 | --- | --- |
@@ -43,11 +43,12 @@ Each skill works separately. Copy its complete folder, including the guides, scr
 
 ## Reproduce
 
-Run these commands from the folder containing this page. The file checks and entry-speed test use only the Python 3.11+ standard library.
+Run these PowerShell commands from the folder containing this page. The file checks and entry-speed test use only the Python 3.11+ standard library.
 
-```shell
+```powershell
 python tools/check_release.py --strict
-python project/make13.py verify
+$build = (Get-Item -Path "./project/make*.py").FullName
+python $build verify
 python -I ../../skills/direct-rhythm-pv/scripts/compare_entry.py --selftest
 ```
 
@@ -56,26 +57,30 @@ The renderer was tested on Windows x64, CPython 3.13 and OpenGL 4.1. These Power
 ```powershell
 py -3.13 -m venv ../iris-env
 $py = "../iris-env/Scripts/python.exe"
+$build = (Get-Item -Path "./project/make*.py").FullName
+$dest = "../iris-output"
 & $py -m pip install -r project/requirements-studio.txt
-& $py project/make13.py stills --frames 808,884,1055,1064,1092,1093,1169
-& $py project/make13.py preview
-& $py project/make13.py all
+& $py $build stills --dest $dest --frames 808,884,1055,1064,1092,1093,1169
+& $py $build preview --dest $dest
+& $py $build all --dest $dest
 ```
 
-The output is `../IRIS_R13_OUT/IRIS_VIIR13.mp4`. Pass `--dest` to use another directory. The default movie has no audio stream. To add a local recording without rendering again, use the command below. If you downloaded the silent MP4, set `--video` to the path of that file.
+These commands write to `../iris-output/`. The silent film starts with `IRIS` and the draft is `preview.mp4`. Set `$dest` to change the output directory. To add music to a downloaded MP4, replace the first line below with `$film = "../film.mp4"` using your local file path.
 
 ```powershell
-& $py project/make13.py dub --video "../IRIS_R13_OUT/IRIS_VIIR13.mp4" --music "../song.flac"
+$film = (Get-Item -Path "$dest/IRIS*[0-9].mp4").FullName
+& $py $build dub --video $film --music "../song.flac" --dest $dest
 ```
 
-The default source region starts at 162 seconds and lasts 39 seconds. For a prepared 39 s cut use `--offset 0`. The new file is `IRIS_VIIR13_local.mp4`. The command copies the compressed video packets. See [editing notes](docs/editing.md), [verification](docs/verification.md) and [material notes](NOTICE.md).
+The default source region starts at 162 seconds and lasts 39 seconds. For a prepared 39 s cut use `--offset 0`. The new filename ends in `_local.mp4`. The command copies the compressed video packets. See [editing notes](docs/editing.md), [verification](docs/verification.md) and [material notes](NOTICE.md).
 
 ## Cover prints
 
 [16∶9](covers/IRIS-VII-R13-16x9.jpg) · [4∶3](covers/IRIS-VII-R13-4x3.jpg) · [Layouts and printing](docs/covers.md)
 
 ```powershell
-& $py project/covers13.py --height 2160 --scale 2
+$covers = (Get-Item -Path "./project/covers*.py").FullName
+& $py $covers --height 2160 --scale 2 --out "../iris-output/covers"
 ```
 
 The two PNG prints measure 3840 × 2160 and 2880 × 2160. The scale, arc, postmark and title baseline are positioned separately in each layout.

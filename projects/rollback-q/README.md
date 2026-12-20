@@ -8,15 +8,15 @@
 
 | 文件或目录 | 获取位置 | 内容与用途 | 使用注意 |
 | --- | --- | --- | --- |
-| [collected_v12.zip](https://github.com/novahanser/ai-motion-creation/releases/download/rollback-q-v12/collected_v12.zip) | Release 附件 | 第 12 版 AE 工程、素材、重建数据和收集报告 | 直接编辑时下载此包 |
-| `rollback_replica_v12.aep` | 工程包内 | 编辑 `RB_MAIN` 主合成 | 使用 After Effects 2024 |
+| [AE 收集包 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/rollback-q-v12/collected_v12.zip) | Release 附件 | AE 工程、素材、重建数据和收集报告 | 直接编辑时下载此包 |
+| `rollback_replica_*.aep` | 工程包内 | 编辑 `RB_MAIN` 主合成 | 使用 After Effects 2024 |
 | `(Footage)/` | 工程包内 | 收集后的 516 个素材文件 | 换设备时可在此处重连 |
 | `_rebuild/project_collected.json`、`收集报告.txt` | 工程包内 | 核对重建 JSON、素材引用和收集结果 | 保留了收集时的本地路径 |
 | [rollback-replica/](rollback-replica/README.md) | 仓库 | 重建脚本、工具和拆解记录 | 需另备图版和依赖，字体索引在本机生成 |
 
 ## 打开与检查
 
-1. 完整解压 `collected_v12.zip`，保留目录结构。在 AE 中打开 `rollback_replica_v12.aep`。
+1. 完整解压收集包，保留目录结构。在 AE 中打开文件名以 `rollback_replica_` 开头的主工程。
 2. 进入主合成 `RB_MAIN`，核对 1920 × 1080、24 fps、约 11.33 秒的画面。若提示缺失素材，请定位到 `(Footage)/`。
 3. 原收集报告显示，收集时缺失素材为 0，工程使用 AE 自带效果，无第三方插件或字体依赖。换设备后仍需检查素材和效果。
 

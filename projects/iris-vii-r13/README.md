@@ -14,13 +14,13 @@
 
 | 文件或目录 | 获取位置 | 内容与用途 | 使用注意 |
 | --- | --- | --- | --- |
-| [IRIS-VII-R13-Source.zip](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Source.zip) | Release 附件 | 可编辑工程 · 源码、图版、遮罩、时间表、三份 Skill 和离线对照页 | 完整解压，保留目录结构 |
-| [IRIS-VII-R13-silent.mp4](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-silent.mp4) | Release 附件 | 无声成片 · 38.7 秒，1920 × 1080、30 fps | 无音轨 |
-| [IRIS-VII-R13-Covers.zip](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Covers.zip) | Release 附件 | 双比例封面 · 16∶9 和 4∶3 两种版面 | 每版含全尺寸 PNG 和 JPEG 预览 |
-| [IRIS-VII-R13-Skills.zip](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Skills.zip) | Release 附件 | 三份制作 Skill · 平面拼贴、图形动效与音乐分镜 | 可分别安装，工程包已包含 |
+| [完整工程 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Source.zip) | Release 附件 | 可编辑工程 · 源码、图版、遮罩、时间表、三份 Skill 和离线对照页 | 完整解压，保留目录结构 |
+| [无声成片 MP4](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-silent.mp4) | Release 附件 | 无声成片 · 38.7 秒，1920 × 1080、30 fps | 无音轨 |
+| [双比例封面 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Covers.zip) | Release 附件 | 双比例封面 · 16∶9 和 4∶3 两种版面 | 每版含全尺寸 PNG 和 JPEG 预览 |
+| [三份制作 Skill 合集 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Skills.zip) | Release 附件 | 三份制作 Skill · 平面拼贴、图形动效与音乐分镜 | 可分别安装，工程包已包含 |
 | [SHA256SUMS.txt](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/SHA256SUMS.txt) | Release 附件 | 校验表 · 核对以上四个附件的 SHA-256 | 解压前校验 |
 
-离线编辑请完整解压 **IRIS-VII-R13-Source.zip**。渲染需要的图版和数据都在包内。GitHub 自动提供的 “Source code” 是仓库快照。需要带声预览时，请在本机配回自己有权使用的音乐。
+离线编辑请完整解压 上表中的**完整工程 ZIP**。渲染需要的图版和数据都在包内。GitHub 自动提供的 “Source code” 是仓库快照。需要带声预览时，请在本机配回自己有权使用的音乐。
 
 | 时间与格式 | 定剪 |
 | --- | --- |
@@ -43,11 +43,12 @@
 
 ## 最短复现路径
 
-在本页所在的工程目录执行以下命令。文件校验与入场测速自检只使用 Python 3.11 或更新版本的标准库。
+在本页所在的工程目录用 PowerShell 执行以下命令。文件校验与入场测速自检只使用 Python 3.11 或更新版本的标准库。
 
-```shell
+```powershell
 python tools/check_release.py --strict
-python project/make13.py verify
+$build = (Get-Item -Path "./project/make*.py").FullName
+python $build verify
 python -I ../../skills/direct-rhythm-pv/scripts/compare_entry.py --selftest
 ```
 
@@ -56,28 +57,32 @@ python -I ../../skills/direct-rhythm-pv/scripts/compare_entry.py --selftest
 ```powershell
 py -3.13 -m venv ../iris-env
 $py = "../iris-env/Scripts/python.exe"
+$build = (Get-Item -Path "./project/make*.py").FullName
+$dest = "../iris-output"
 & $py -m pip install -r project/requirements-studio.txt
-& $py project/make13.py stills --frames 808,884,1055,1064,1092,1093,1169
-& $py project/make13.py preview
-& $py project/make13.py all
+& $py $build stills --dest $dest --frames 808,884,1055,1064,1092,1093,1169
+& $py $build preview --dest $dest
+& $py $build all --dest $dest
 ```
 
-输出在 `../IRIS_R13_OUT/`。定剪文件名为 `IRIS_VIIR13.mp4`。可追加 `--dest` 指定其他输出目录。默认没有音轨。使用已有纯画面版快速配回自己的音乐，无需重新渲染图像。
+上面的命令将文件写入 `../iris-output/`。无声定剪的文件名以 `IRIS` 开头，预览为 `preview.mp4`。修改 `$dest` 可更换输出目录。已有无声成片时，可以直接配回自己的音乐，无需重渲画面。
 
-若直接使用已下载的无声成片，把下方 `--video` 后的文件名改为下载的 MP4 路径即可。
+若使用下载的无声成片，把下方第一行换成 `$film = "../film.mp4"`，路径按实际文件位置填写。
 
 ```powershell
-& $py project/make13.py dub --video "../IRIS_R13_OUT/IRIS_VIIR13.mp4" --music "../song.flac"
+$film = (Get-Item -Path "$dest/IRIS*[0-9].mp4").FullName
+& $py $build dub --video $film --music "../song.flac" --dest $dest
 ```
 
-完整歌曲默认从 162 秒取 39 秒。自备 39 秒片段请追加 `--offset 0`。输出 `IRIS_VIIR13_local.mp4`。配音时视频流直接复制。详见 [时间与声音](docs/editing.md)、[复验记录](docs/verification.md) 和 [使用说明](NOTICE.md)。
+完整歌曲默认从 162 秒取 39 秒。自备 39 秒片段请追加 `--offset 0`。输出文件名以 `_local.mp4` 结尾。配音时视频流直接复制。详见 [时间与声音](docs/editing.md)、[复验记录](docs/verification.md) 和 [使用说明](NOTICE.md)。
 
 ## 片尾印版
 
 [16∶9](covers/IRIS-VII-R13-16x9.jpg) · [4∶3](covers/IRIS-VII-R13-4x3.jpg) · [版面参数与重印](docs/covers.md)
 
 ```powershell
-& $py project/covers13.py --height 2160 --scale 2
+$covers = (Get-Item -Path "./project/covers*.py").FullName
+& $py $covers --height 2160 --scale 2 --out "../iris-output/covers"
 ```
 
 宽幅与紧凑版分别输出 3840 × 2160 和 2880 × 2160 PNG。两种版面分别设定弧线、刻度、邮戳和标题基线。

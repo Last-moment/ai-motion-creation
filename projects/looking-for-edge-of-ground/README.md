@@ -8,7 +8,7 @@
 
 | 文件或目录 | 获取位置 | 内容与用途 | 使用注意 |
 | --- | --- | --- | --- |
-| [Looking_for_Edge_of_Ground_20261127.zip](https://github.com/novahanser/ai-motion-creation/releases/download/looking-for-edge-of-ground-20261127/Looking_for_Edge_of_Ground_20261127.zip) | Release 附件 | 轻量工程包，约 1.84 GB | 完整解压，保留目录结构 |
+| [轻量工程 ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/looking-for-edge-of-ground-20261127/Looking_for_Edge_of_Ground_20261127.zip) | Release 附件 | 轻量工程包，约 1.84 GB | 完整解压，保留目录结构 |
 | `大地の閾_全片.aep` | 工程包内 | 全片主合成，1920 × 1080、30 fps | 使用 After Effects 2024 |
 | `(源文件)/三维/` | 工程包内 | 两份 AE 子工程、六个场景及贴图依赖 | 场景使用 Blender 5.2 |
 | `代理序列.csv` | 工程包内 | 列出代理序列的目录和帧号 | 恢复原画质时按表替换 |

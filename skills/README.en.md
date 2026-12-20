@@ -19,7 +19,7 @@ Each skill works independently. Select a name to read its instructions in Chines
 
 Choose `compose-graphic-motion` to adjust layers along a fixed camera path, `direct-rhythm-pv` to time shots and camera moves to music, or `motion-design-judgment` to compare two edits. Choose `ice-motion-design` for ready-to-edit trajectories, frost or LUTs.
 
-For layout, graphic animation and music direction, R13 also offers a [three-skill bundle](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Skills.zip). Each package includes the instructions from its release.
+For layout, graphic animation and music direction, the “magical, very magical world” project includes a [three-skill bundle](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Skills.zip). Each package includes the instructions from its release.
 
 ## Install
 

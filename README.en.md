@@ -9,7 +9,7 @@
 
 Explore nine AI-assisted projects and eight standalone skills. Choose a project for its files and setup notes, or find a skill by design task.
 
-[Cryogenic project ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14-Source.zip) · [Cryogenic film with audio](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14.mp4) · [R13 project ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Source.zip) · [R13 silent film](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-silent.mp4) · [Round 18 image ZIP](downloads/projects/round-18-design-studies.zip?raw=true) · [Bilibili profile](https://space.bilibili.com/526305383)
+[Cryogenic project ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14-Source.zip) · [Cryogenic film with audio](https://github.com/novahanser/ai-motion-creation/releases/download/cryogenic-v14/Cryogenic-V14.mp4) · [magical, very magical world project ZIP](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-Source.zip) · [Silent film](https://github.com/novahanser/ai-motion-creation/releases/download/iris-vii-r13/IRIS-VII-R13-silent.mp4) · [Track visuals and light core ZIP](downloads/projects/round-18-design-studies.zip?raw=true) · [Bilibili profile](https://space.bilibili.com/526305383)
 
 ## Projects
 
@@ -19,11 +19,11 @@ Explore nine AI-assisted projects and eight standalone skills. Choose a project 
 | [magical, very magical world 片段测试](projects/iris-vii-r13/README.en.md) | Python / OpenGL | A 38.7-second silent animation, two cover layouts and three skills |
 | [Looking for Edge of Ground](projects/looking-for-edge-of-ground/README.md) (Chinese) | After Effects / Blender / ComfyUI | A music video project, 3D scenes and 25 proxy sequences |
 | [GAME CHANGER · Layered project](projects/game-changer/README.md) (Chinese) | After Effects | Editable UI and type layers, PNG sequences and production notes |
-| [Exoplanetary Mirage · Motion study v6](projects/exoplanetary-mirage/README.md) (Chinese) | After Effects | A motion study, source assets and six font files |
+| [Exoplanetary Mirage · Motion study](projects/exoplanetary-mirage/README.md) (Chinese) | After Effects | A motion study, source assets and six font files |
 | [rollback/Q · Motion design remake](projects/rollback-q/README.md) (Chinese) | After Effects | An unofficial remake, reconstruction scripts and analysis |
 | [Limen · Liminal scenes](projects/limen/README.md) (Chinese) | Blender | Three pool and backroom scenes with camera setups and packed textures |
 | [Cuidu · Prompts and workflows](projects/cuidu/README.md) (Chinese) | ComfyUI / H3 | Two shot prompt documents and seven workflow templates |
-| [Camellia Song Design Studies](projects/camellia-wallpapers/README.md#english) | Rendered in code | Five track-inspired wallpapers and the Round 18 studies |
+| [Camellia Song Design Studies](projects/camellia-wallpapers/README.md#english) | Rendered in code | Five wallpapers, four track visuals and a light core study |
 
 ## Skills
 
